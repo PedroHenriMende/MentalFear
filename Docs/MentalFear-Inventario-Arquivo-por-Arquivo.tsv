@@ -1,0 +1,1141 @@
+﻿Caminho relativo original	Bytes	SHA-256	Referência na cena Cardboard	Referência na prévia Unity	Caminho no relatório do build Android	Entrega
+.gitignore	417	01376a111b514adfd548dc9edc32d355b9397d5f460a1202c327f8d68c59d770				ZIP — projeto Unity
+Assets/_Recovery.meta	172	da7dcd30473bd5c5f3c85605badc661b9fdbc82a76b7430a432535bc0f4d665e				ZIP — projeto Unity
+Assets/_Recovery/0.unity	2250709	6ebe217ef622b397da112dde9cef66c1d016d2013010caf9da3ea7e7f0b8b54f				ZIP — projeto Unity
+Assets/_Recovery/0.unity.meta	155	b1cba77a41d3154ac6b132e2a5b0d4c74f4cdbec187a3a4e3aa1d9bd4b8b05c3				ZIP — projeto Unity
+Assets/DefaultVolumeProfile.asset	20482	12d7fc7be4c9d8ee7806c7509e8dc41edc554110086228acbf08bbade9599b20			sim	ZIP — projeto Unity
+Assets/DefaultVolumeProfile.asset.meta	189	050b6c31a5d4bfe9592dc4c804732e231e9074b77340031f615efe6532fac08b				ZIP — projeto Unity
+Assets/Plugins.meta	172	46b6c5e98dee682704fe201fbf1e7f2c7e815290c3c99470a4525f9f8aa79373				ZIP — projeto Unity
+Assets/Plugins/Android.meta	172	52f47acd935c690a9a6c236abb4866ca47825e576282ec0cc5448c45392b1c82				ZIP — projeto Unity
+Assets/Plugins/Android/gradleTemplate.properties	194	f17d60ddc4142561b46f9e56aed60ac3cc6b7eb002a63cf8ec2b024ad8037d6e				ZIP — projeto Unity
+Assets/Plugins/Android/gradleTemplate.properties.meta	155	1682adc7eadb1829a47cb33efb9374a0fbe099508efd1e317ec78c58a39fa3c8				ZIP — projeto Unity
+Assets/Plugins/Android/mainTemplate.gradle	1412	128b0e3f119726cf83479f9ef10475102cee93b69b91ac8eb6f9d50b1f661d4f				ZIP — projeto Unity
+Assets/Plugins/Android/mainTemplate.gradle.meta	155	12fe484f138eb5a3bf6f7831aaf21baf2d94cc1247cdf18731c51d3feb9d50e9				ZIP — projeto Unity
+Assets/Quarto13.meta	169	b24b3b4027162a3d539908feaaef7f290029d66ca9359a8e0e890b42d6622299				ZIP — projeto Unity
+Assets/Quarto13/Art.meta	172	be65a6ae1ac1beee574e4cfe044cee643b4d8591e45e9cf58d025c58f6a68ce9				ZIP — projeto Unity
+Assets/Quarto13/Art/BracoNecroterio.fbx	310140	623790eaec4a8a73194de2c3b3fa1906fa7e81738eaff06c4b02b0d8853ba14b	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Art/BracoNecroterio.fbx.meta	2891	e22baa72ba0300d2927a8ab10d2ebddd764d2abd55f99caf5879f63fa185ce0a				ZIP — projeto Unity
+Assets/Quarto13/Art/Helena.meta	172	685cb59077562effdb201ee905ad1c9c2042585e18f9f6ee3b878b12b4da7689				ZIP — projeto Unity
+Assets/Quarto13/Art/Helena/Algodao-Normal.jpg	678670	9b79709806511b62567fb007ff61009c3b194bb0d0821fbaee3faf1b2bff0318	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Art/Helena/Algodao-Normal.jpg.meta	3009	bf676c4bcae97df95c6f87497934e7d94fe19462288fd9b8e412a1286385e6bd				ZIP — projeto Unity
+Assets/Quarto13/Art/Helena/Infinite-Level_02_Tangent_SmoothUV.jpg	146793	36925e51ad9b324b94e8faf4692da1b4132809f2762bb8d5bd549ffd215d4ca6				ZIP — projeto Unity
+Assets/Quarto13/Art/Helena/Infinite-Level_02_Tangent_SmoothUV.jpg.meta	3009	2a5d59dff0ad2e1e24b6f90497fb011b29ee6c8b04079ba380c82e5d65fe27af				ZIP — projeto Unity
+Assets/Quarto13/Art/Helena/LeePerrySmith_License.txt	364	7cf4da43a6ae6d32f7f7d063fe129a19468af6f4fe7c53b937f83959709fcb50				ZIP — projeto Unity
+Assets/Quarto13/Art/Helena/LeePerrySmith_License.txt.meta	158	67c6b7b73a0648bb4ecca3c22d9e83559925134b11164a66cdcf5595acb574c4				ZIP — projeto Unity
+Assets/Quarto13/Art/Helena/Map-COL.jpg	148269	e976d73b31407f8d0967412bf468019ed26a5d5a32cf5811aabff7e816458a65				ZIP — projeto Unity
+Assets/Quarto13/Art/Helena/Map-COL.jpg.meta	3009	af900f333aad00a99be7c9a928e9e1917c287e28bb076090b3f2f4c36117fadb				ZIP — projeto Unity
+Assets/Quarto13/Art/Helena/Rosto.obj	2331859	d76796d30381da2ab4a613da74184316661b61d2a6f380f8fd2897ae60426c3d				ZIP — projeto Unity
+Assets/Quarto13/Art/Helena/Rosto.obj.meta	2891	d4953774067716b571f07a38b91a852e14e02e28cf0672fadc8e5574fb14ad38				ZIP — projeto Unity
+Assets/Quarto13/Audio.meta	169	67291449c5f869e2090c906d2813341fc58a98747b1ff01552a7cf0d3f1a3b6e				ZIP — projeto Unity
+Assets/Quarto13/Audio/avo.wav	555216	0d2e7411c43b84705e8019261da68f322e35106917b0185efd584f9394d8d9d1				ZIP — projeto Unity
+Assets/Quarto13/Audio/avo.wav.meta	485	5ebf6cd5997743c47cb32d8aab6651f7acacedb1702ac9eec3e6d8d7cfd7213c				ZIP — projeto Unity
+Assets/Quarto13/Audio/ocupado.wav	89580	0cf20750f1f59fecfa119be54709657a10e38ad29844302f4bcc477f1a885fdf				ZIP — projeto Unity
+Assets/Quarto13/Audio/ocupado.wav.meta	485	42776cea41adf83a0bfcb443924b0a9506c148a235feae7c3f6c7275e4ff2f62				ZIP — projeto Unity
+Assets/Quarto13/Audio/recado.wav	597716	a8a497bad740bfb7aabfb19741dc612a941ab177b18ffc350dac8082c53812d0				ZIP — projeto Unity
+Assets/Quarto13/Audio/recado.wav.meta	485	c981d89b51beea38c0c013733d2f8c75ad307efa1da4dcea3467533d0a0bb7fb				ZIP — projeto Unity
+Assets/Quarto13/Editor.meta	169	1f68f9f6e33de2edb4ac056f6aabc9941eb82b8fbba936dc26a5b1249c5a2a0f				ZIP — projeto Unity
+Assets/Quarto13/Editor/MFActors.cs	679	38f9e651b4f022ee44086fcb9eb17b5acce6bffa40df757d6347197da39f33d7				ZIP — projeto Unity
+Assets/Quarto13/Editor/MFActors.cs.meta	59	92d77babb223c91ae486c811d6d5b4423cd8796ce5d17c0cb69197d50ec07dcf				ZIP — projeto Unity
+Assets/Quarto13/Editor/MFBlueDoor.cs	5260	6c13b1b7ce3ea89797075d20b7edaf1ea48f3b573b07cc48cbf8c96fc6001087				ZIP — projeto Unity
+Assets/Quarto13/Editor/MFBlueDoor.cs.meta	59	e8c9eae867d0fd13d04c17abad0796ad16caca2b58400825eeae51a531567c24				ZIP — projeto Unity
+Assets/Quarto13/Editor/MFFreeprops.cs	9502	feb8110802a0d06d4e12ec4723c02221d5876e5db8150360801ced8e289c0fe8				ZIP — projeto Unity
+Assets/Quarto13/Editor/MFFreeprops.cs.meta	59	77febcc796a2a3c762c5d99d2cc73cfa0c638204b4f11e40dbe9b0ad838093b7				ZIP — projeto Unity
+Assets/Quarto13/Editor/Quarto13Android.cs	10684	586cf9561619d0e020262318b14debf6848865cab1f776b1d104b38e53f9433b				ZIP — projeto Unity
+Assets/Quarto13/Editor/Quarto13Android.cs.meta	240	a16ebc8d0792b3f8d2ddd9391ba86db29a203ea92de34bf1f146801cc79f85d6				ZIP — projeto Unity
+Assets/Quarto13/Editor/Quarto13Art.cs	24823	8ef8bc9b38725bf6fe9ed2411402a1b988b411e3a0ce80c3ee64d3f5723379f1				ZIP — projeto Unity
+Assets/Quarto13/Editor/Quarto13Art.cs.meta	240	857498a92ffbb091c18cd5d49b3ac034a0dad6b36c2c646c3f6d4a35f3017036				ZIP — projeto Unity
+Assets/Quarto13/Editor/Quarto13Audio.cs	7082	a2130b3347de5245967946c912e6e18eef092535e42963c5a3f084f45b2ce0ad				ZIP — projeto Unity
+Assets/Quarto13/Editor/Quarto13Audio.cs.meta	240	860e5805790f52693817bc488a81fddcbde82ed1e5271736c9ee7814dcd265fd				ZIP — projeto Unity
+Assets/Quarto13/Editor/Quarto13ReviewCapture.cs	6433	f997dfca0a6f7aefa4065f7ac480edee900156a5b909aaa9ea21518cb18cfc6e				ZIP — projeto Unity
+Assets/Quarto13/Editor/Quarto13ReviewCapture.cs.meta	59	aa8fa38a1f93f96a330d31d779597bb9a0045b2c47b09642c55a045cb7edcd2a				ZIP — projeto Unity
+Assets/Quarto13/Editor/Quarto13Scene.cs	55987	c50995297b1d31fbef37c4802b7b81764f823e1b555bfc672a2d7a287c85a157				ZIP — projeto Unity
+Assets/Quarto13/Editor/Quarto13Scene.cs.meta	240	0f6ce839d73d33ca37689e496be7290f7a91c20c1c8500c6f777e2267a36960d				ZIP — projeto Unity
+Assets/Quarto13/Editor/Quarto13StoreInstall.cs	19506	6a0419dfd6263740dd5dfc9dc375bec36d2295ea07df9eceaa93c28233c56691				ZIP — projeto Unity
+Assets/Quarto13/Editor/Quarto13StoreInstall.cs.meta	59	9b9fb919b148b52842b51ac177c666723241760ab6e9b747cf447fe90d0b58b9				ZIP — projeto Unity
+Assets/Quarto13/Editor/Quarto13StorePlayTest.cs	18783	75305461fbf7cf4393e582851beb1da3c8541f28cc23b663dbf44c7f62e32abd				ZIP — projeto Unity
+Assets/Quarto13/Editor/Quarto13StorePlayTest.cs.meta	59	a63a0ba1c425f0eab185d7155ff20f38b32f0005def5541b84b86599a9fcdda6				ZIP — projeto Unity
+Assets/Quarto13/Editor/Quarto13StoreProps.cs	9246	3cdcfaaa4abab9a91abd00fd0e90307eb934c86ef3373e266a1a2b3c2bee76d4				ZIP — projeto Unity
+Assets/Quarto13/Editor/Quarto13StoreProps.cs.meta	240	cbaac21ef74f32529a71d662ff11f30bc0e16a20873bbe448a3c73d97836b922				ZIP — projeto Unity
+Assets/Quarto13/Generated.meta	172	d92b5c64e519a6639f900b723aa7fbee63f0302822303cbfe43db15fd5c4959d				ZIP — projeto Unity
+Assets/Quarto13/Generated/Acabamento_Azulejo.asset	525325	02985cf192aa575faf41b25a49466dbd1fa1fea1f5d202f0eab42df061f87d4e				ZIP — projeto Unity
+Assets/Quarto13/Generated/Acabamento_Azulejo.asset.meta	188	becc3476e0a28ff5627caa46adf2a1a0b6f47326dc064bc894a5ce16b2e6bc79				ZIP — projeto Unity
+Assets/Quarto13/Generated/Acabamento_Metal.asset	525323	f38aa8df1fbd232f452f6e09e81b74ee072974405abe8a252a31a2dda2e84b6b	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/Acabamento_Metal.asset.meta	188	07d479ebfad5055b317820e36029278da01e515344b4e3094c10d08264bc82ff				ZIP — projeto Unity
+Assets/Quarto13/Generated/Acabamento_Reboco.asset	525324	30cf6d31063526b1a35421083f8899c4ac5650a3cdb3dfbf057e8a4f31ac1986				ZIP — projeto Unity
+Assets/Quarto13/Generated/Acabamento_Reboco.asset.meta	188	bf6c1596db3b93e000124c31d0b91082daaa9444d7d3ccfb4df2cf0736f6e45f				ZIP — projeto Unity
+Assets/Quarto13/Generated/Acabamento_Terrazzo.asset	525326	b645772e29dc62d138033e8c477e2323c235b9cc5d4f4bc783cd09111b5e17d1				ZIP — projeto Unity
+Assets/Quarto13/Generated/Acabamento_Terrazzo.asset.meta	188	62de370676270054f0eb0a94ad80856336ab193388778317fa154ceac4b0b619				ZIP — projeto Unity
+Assets/Quarto13/Generated/ambiente.wav	529244	82bb451a3f76e0f9cb81ab9ad1457e13a9273e85f038b4fddfdf3770738904c1				ZIP — projeto Unity
+Assets/Quarto13/Generated/ambiente.wav.meta	485	65dd3d50e8e66879283a768e4616102ed53b61cc63655b4303c9eee8cba35ff8				ZIP — projeto Unity
+Assets/Quarto13/Generated/Azulejo_0.76x0.55.mat	3934	c2961fdb0a8d3a66e684ef97497d954875b8f0c67262f445344ec660324f9037				ZIP — projeto Unity
+Assets/Quarto13/Generated/Azulejo_0.76x0.55.mat.meta	188	b93187493263cbd15163f3b0db9363a2a2f236b232e15e62ba634d41092a2114				ZIP — projeto Unity
+Assets/Quarto13/Generated/Azulejo_4.06x0.55.mat	3933	14b7ca10ff61c38ba8be8e6ba0c820213c60cb89bc71aa556be7d480e9a3930a				ZIP — projeto Unity
+Assets/Quarto13/Generated/Azulejo_4.06x0.55.mat.meta	188	674d4dc052ea6240119d6187762f67866dcc1625d7b5c1c6ea9e090af2920e3c				ZIP — projeto Unity
+Assets/Quarto13/Generated/Azulejo_4.62x0.55.mat	3934	0303f248089bdbddad05e516a0419fc0cc8f45fd59c5cf53e77bbd061a1420bd				ZIP — projeto Unity
+Assets/Quarto13/Generated/Azulejo_4.62x0.55.mat.meta	188	0cb6aa0fd6aa37e2bec5c8a5a058f0c0c5c6ae0935db381d6828720d9bf2bbfc				ZIP — projeto Unity
+Assets/Quarto13/Generated/Azulejo_4.79x0.55.mat	3933	18662fc65993d48b01bf9d79e0331bb09a70ecaf1425f5d00a8ebff0106994bc				ZIP — projeto Unity
+Assets/Quarto13/Generated/Azulejo_4.79x0.55.mat.meta	188	43d4c92054cfd93b27c1e724fede92b82051826659e01b8da4609eca6f7e6fed				ZIP — projeto Unity
+Assets/Quarto13/Generated/Azulejo_5.31x0.55.mat	3935	331820ff583b7ac37fb531309618e6cf0edff02a7d5e7c428d141fb43f279dec				ZIP — projeto Unity
+Assets/Quarto13/Generated/Azulejo_5.31x0.55.mat.meta	188	25499ff955d2dd9284fc660f5c3b8ac5dad93e6af9272b761cb10b62d7711c0b				ZIP — projeto Unity
+Assets/Quarto13/Generated/Azulejo_5.42x0.59.mat	3930	9545ca19847072e343c9eb0166126b31e57310f02fff07e92f5df3c499c22648				ZIP — projeto Unity
+Assets/Quarto13/Generated/Azulejo_5.42x0.59.mat.meta	188	a3600afdb6b85e147b6197f2499a510bc645a0f839eefc010ab867854f3e1042				ZIP — projeto Unity
+Assets/Quarto13/Generated/Azulejo_7.39x0.55.mat	3935	4b2dba70e6959136c51d44c107c340996976d1e09c13eb297e8f5c8341551bbf				ZIP — projeto Unity
+Assets/Quarto13/Generated/Azulejo_7.39x0.55.mat.meta	188	b876bfbc614c3d09e99dfc4020bb00c101702645633e45c7ed1c00fc1e62fa50				ZIP — projeto Unity
+Assets/Quarto13/Generated/Aço escurecido.mat	3845	9e4839bde28dcd083eb7c8f24f8f77fa4c39e0159e2d40d1334e4cd6eea7dfbf	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/Aço escurecido.mat.meta	188	900ef7f7f802b8560c885f7f2f8864a7ce2d6a8558b3e96ea7c34eb0450ae998				ZIP — projeto Unity
+Assets/Quarto13/Generated/batidas.wav	27826	d56979ae712dd871b81fdec496480a0a8e512e823e53e4336fa88401aa84d277	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/batidas.wav.meta	485	8fe2ed352afafb95435054c17b9065873cd094b5fdc9b2c06c5cb50d85b70a6b				ZIP — projeto Unity
+Assets/Quarto13/Generated/Borracha.mat	3833	db609c72c3b5d93d8a4bf897e68455c327dbfd930ec441f644704c04984e61d6	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/Borracha.mat.meta	188	91ecc8615e30b35f33af2d2e1809c3d4f18981500ab10b59948ac8ac20a08012				ZIP — projeto Unity
+Assets/Quarto13/Generated/buu.wav	37528	30bc3bc63d9a8ed4aeb9d112f3194359723dbf4256059d1965b4db4d9ef46191				ZIP — projeto Unity
+Assets/Quarto13/Generated/buu.wav.meta	485	48e01851415d859440b8676994ec7f5d4c2c64a1efe652c9893661de5985faa0				ZIP — projeto Unity
+Assets/Quarto13/Generated/campainha.wav	68398	2e6d643c42ef79fd166a9920f394c9ec88c97c6e73caad8650c8d1079005e1b2	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/campainha.wav.meta	485	9de786b1491960ae84dcd8842ca9cf9d1880a6a434d88d228eb1fbb6f0510e44				ZIP — projeto Unity
+Assets/Quarto13/Generated/Casaco de Helena.mat	3927	bf70d35371a35969f2fa3549bfcb16b4d43e0c7a0c110d7255f4c0a95a1ef352	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/Casaco de Helena.mat.meta	188	84e6dfc697083e1955e71f92049148ab44409cc30ed5d704d1ea2d0d0220c56c				ZIP — projeto Unity
+Assets/Quarto13/Generated/corneta.wav	59578	5cae553d6dfef250cc74a8e3426c4a5e05ebf30903445a489a98e1008234083f	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/corneta.wav.meta	485	209f1a780f743b48216e301f3325caf4fac55ee6bb0841e1d7218fd853e5e0aa				ZIP — projeto Unity
+Assets/Quarto13/Generated/danca_consultorio.wav	179088	bc8b275ed8d807f01758fc5a8273bb8c723c594ded820e643082e44b44883d3d	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/danca_consultorio.wav.meta	485	ff88396eb2e9c62b9935a66f3b86a0e91027da8e2e0ce4197c5098a637b5bfc2				ZIP — projeto Unity
+Assets/Quarto13/Generated/Equipamento bege.mat	3839	0ee533b156b3d177fe5d8437ec6ceef23627dd33f9b7ddeda0ebe4d5ea448dd4	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/Equipamento bege.mat.meta	188	032da3e48fe5d9d02ef470c3d52a4ca07a062fe1183fba63b78976caaa4e275d				ZIP — projeto Unity
+Assets/Quarto13/Generated/Estatica.asset	25601	806e2d15a16956f136d1583eb5c4a5806d76237dc9577828d8d5c34060c5bf30	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/Estatica.asset.meta	188	48a1a40b86d88ae9f040d4cd29c5ec35b6bbf0d2a663d8a5908eb2be94ee9277				ZIP — projeto Unity
+Assets/Quarto13/Generated/estatica.wav	66194	72c5ac5be3381bf1129c8420c808843295a6c7c2174e25579ed0a3a189558908	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/estatica.wav.meta	485	bf967726aeab2b5a5ac570a2799b2d9441a0018edd2a897e533d01ad298bc1f0				ZIP — projeto Unity
+Assets/Quarto13/Generated/Fade preto.mat	1939	48cd48c9dd769804525c2aed75088d075188f17f4d31b5bb67a9799a711ccf88	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/Fade preto.mat.meta	188	ab076dd8bf8fa22e933d55a269401ad85a26b64ddc38d56ec66f35866bc6a02b				ZIP — projeto Unity
+Assets/Quarto13/Generated/Faixa de emergência.mat	1939	e16d9496d4cea9c3d504ba6121c408183b86e1356f949705fbce00f4e741586b	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/Faixa de emergência.mat.meta	188	16846a18baa707f13f92921605ff03d2795d19dcf4c921cf7da2a68c01e3f96e				ZIP — projeto Unity
+Assets/Quarto13/Generated/gaveta.wav	88244	3df965d439613dd897641a17c44626449961022636faa824d32b567288f35e13	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/gaveta.wav.meta	485	4c3e21bf188683121c9d0103764257f8dc313fa844ac6a03826fa8ba118d5b25				ZIP — projeto Unity
+Assets/Quarto13/Generated/grito.wav	45906	33f5ddd6fcecacbd617e3325a000cff2d36ec0085b21d3622c74c6eac8e92386	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/grito.wav.meta	485	027c39694c892562f353e77a7d3bc4f0b02cd254c2dcd50e93d254cd8413f413				ZIP — projeto Unity
+Assets/Quarto13/Generated/Latão oxidado.mat	3843	1c69cdb913115e92412d8e79c1265ca2890dc44918594c15551b0d5e49362347	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/Latão oxidado.mat.meta	188	fa42a1fc0cccd3d9592e31c5e490ba9e7748a1b069412e66dc1d976d5b4e7155				ZIP — projeto Unity
+Assets/Quarto13/Generated/Latão.mat	1926	68f2480dae09112d6c1669376f9b27052760fada77c77c41a20a118be21fb96f	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/Latão.mat.meta	188	15704833ad39ad02c0d30536813d609a5e8bba993b15e0729139a7f0f745ecfb				ZIP — projeto Unity
+Assets/Quarto13/Generated/Legenda estéreo.mat	3048	738183e0a8a097ab17ea21ceb6aee33734d153b0e63503a0123f4d0adb1d1839	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/Legenda estéreo.mat.meta	188	91c6d556d60294d3296e0a8d038e6a9e749cb5f57eb5ec738ea2989f31c502f5				ZIP — projeto Unity
+Assets/Quarto13/Generated/maos_na_parede.wav	97064	afa80052fd27e6f2fd9955efe7bc734ee55db86948c470c79536cdd6a8fa7d20	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/maos_na_parede.wav.meta	485	5dbe5b0aa15d830e216542b00d405644a5c5d77c64b018b786c077663030a26c				ZIP — projeto Unity
+Assets/Quarto13/Generated/Marfim de sinalização.mat	1944	3876d0a0ea73e53be96898c3c490ee3f2d22a881ecf9a3d057d085f47ce39905	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/Marfim de sinalização.mat.meta	188	b1b96a16454992b8928103ff278286df59e1b6ef57102acacbdf2ea253b56e76				ZIP — projeto Unity
+Assets/Quarto13/Generated/Metal_0.23x0.07.mat	3935	65c30fae7a184bb686b97f373ce7c872417e3140d02ba09b5e574d40dd0ad2b2				ZIP — projeto Unity
+Assets/Quarto13/Generated/Metal_0.23x0.07.mat.meta	188	ccc14d801ddc9d49de97d9112cb227119998a390c6c9e123df66242c64992c50				ZIP — projeto Unity
+Assets/Quarto13/Generated/Metal_0.24x0.17.mat	3934	147e7a5ac67d0aceb89b179c0f4e358275c4ab900cf6049e57f29e23820c0748	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/Metal_0.24x0.17.mat.meta	188	250640dbbac13905c5cf844a91a117c08c3cc7812909f14f89a1d04a30ea4f92				ZIP — projeto Unity
+Assets/Quarto13/Generated/Metal_0.29x0.52.mat	3953	51ea34bba09726bbcefb1d7e47cf174968192c26a9a8d79f48450a7bd91a8ec6	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/Metal_0.29x0.52.mat.meta	188	d399435e016d5b95945055a41e29d72400dac2f6fda2b45a7f1708f36a25f30b				ZIP — projeto Unity
+Assets/Quarto13/Generated/Metal_0.63x0.17.mat	3932	446be4e7cd55dcf9a93e2ac481fcd86722bd3599be906a14b8fc469023fc25a2				ZIP — projeto Unity
+Assets/Quarto13/Generated/Metal_0.63x0.17.mat.meta	188	550eaabb090fcdfba7ed10656a998d9db96e743035868f76f1ac78a1dc938b11				ZIP — projeto Unity
+Assets/Quarto13/Generated/MF carla-rigged-001-rigged-3d-business-women URP.mat	4020	406943b3c7936c21357ff0746bc60599a5c5f9529749e43b0c19c9eb2df81419	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/MF carla-rigged-001-rigged-3d-business-women URP.mat.meta	188	7fcb740a7a1d6d4f4ef1db50f39c496c35229e4882c907fbb84f5d7bd0afd311				ZIP — projeto Unity
+Assets/Quarto13/Generated/MF creepy-teen-girl URP.mat	3928	131f9303df8a81f6eb46bda779801d8aab9dcc5c5002e76afd9aa851ae1aa08f	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/MF creepy-teen-girl URP.mat.meta	188	10ede932d306e66f3949dc62e922580c042137e798fc05b425d49e3edc533624				ZIP — projeto Unity
+Assets/Quarto13/Generated/MF doctor-horror-hospital Body.mat	4002	e3266d584934d22598c239b6ea9370523e233546f96465fb49a5e89ef8ca3150				ZIP — projeto Unity
+Assets/Quarto13/Generated/MF doctor-horror-hospital Body.mat.meta	188	5e536f7f22ee752c2a299794a2ff7f65028766d8dee5722e617c70d73fa6d65c				ZIP — projeto Unity
+Assets/Quarto13/Generated/MF doctor-horror-hospital Bottom.mat	4004	5c17e4d8c6a3b2fd07fbdfc7dfb8a0957b89e5d49a42b101953854efc001e112				ZIP — projeto Unity
+Assets/Quarto13/Generated/MF doctor-horror-hospital Bottom.mat.meta	188	2a10baafaf8469e6bb424d82a171cdc8281a2cc90b427c72f2aca7e58e1e8cd3				ZIP — projeto Unity
+Assets/Quarto13/Generated/MF doctor-horror-hospital Hat.mat	4000	b03018c7d8931dd81bce061338fe4207f3acd3d14e84d6a175deef65941def47				ZIP — projeto Unity
+Assets/Quarto13/Generated/MF doctor-horror-hospital Hat.mat.meta	188	b4bc10bd281ede9370db3846c0fa07180ff75339ed407b84dc04023a01880616				ZIP — projeto Unity
+Assets/Quarto13/Generated/MF doctor-horror-hospital Mask.mat	4002	654c8114f90126599bf335f9cf63e63a1aeba0f655049724556659eff68bb243				ZIP — projeto Unity
+Assets/Quarto13/Generated/MF doctor-horror-hospital Mask.mat.meta	188	b145c17284f5dd820698536029584ac816a4343712932fbfc74171a79ac5c378				ZIP — projeto Unity
+Assets/Quarto13/Generated/MF doctor-horror-hospital Shoes.mat	4003	331cddedcee01cbbf20aa7e9291003ae88a3212f380dcd89decb2db5b81a994c				ZIP — projeto Unity
+Assets/Quarto13/Generated/MF doctor-horror-hospital Shoes.mat.meta	188	1e00284b1cc0e13d72b64a1b4a5641b54e9810f9a9fddad75443c21caad4372f				ZIP — projeto Unity
+Assets/Quarto13/Generated/MF doctor-horror-hospital Top.mat	4001	09c003d772b30073660361d45c7ac38852c14fdf21aa2afa96395dc48431266b				ZIP — projeto Unity
+Assets/Quarto13/Generated/MF doctor-horror-hospital Top.mat.meta	188	8f072103e8996675f5077e04b60e6d9f0a8c02842ccc99412cc8a76f296d2feb				ZIP — projeto Unity
+Assets/Quarto13/Generated/MF horror-girl material0000.mat	3960	672cbfccd4d4f58ccbde3ca5172ffbcf0bae7cb8e9f4184934601e8ee9fe3459	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/MF horror-girl material0000.mat.meta	188	15eaaf2b812176eff40606c5a495e91d5a8d7e8190ad759f218535f4949e06fd				ZIP — projeto Unity
+Assets/Quarto13/Generated/MF horror-girl material0002.mat	3996	b2608f2a1f4960b416e8f39c775f274a5054ee79498bb11940d58f9a4efac4ed	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/MF horror-girl material0002.mat.meta	188	f647ac8043fc115f3636d2e69067519df6abc4b204826b823e6705f503e5c461				ZIP — projeto Unity
+Assets/Quarto13/Generated/MF horror-girl material0003.mat	3999	3334e7ebf4ed8b49e325d628f09210bf75b2e0230dda336b779872144afb6f11	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/MF horror-girl material0003.mat.meta	188	13821732dd518fc49deaece812ed376775a2430b5a85ad0bfa3c4e3d1ced1d46				ZIP — projeto Unity
+Assets/Quarto13/Generated/MF horror-girl material0004.mat	3931	e966fcc8a0202629258f4e095b177f85ea6ce2cc0f2152324f80104f8a6d2480	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/MF horror-girl material0004.mat.meta	188	07cc715fff8f4be73e53c43826d0c8dd71c397d648a142d01e07247f57d1f9a6				ZIP — projeto Unity
+Assets/Quarto13/Generated/MF horror-girl material0005.mat	3998	f9982e45753feecb9e3b4062547b06112228eda2262b69bc23ee7f965ef3712f	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/MF horror-girl material0005.mat.meta	188	90bde87e4bd64aa693ceda3fb7384bd56c00db5818c95a70805f6fe443e93349				ZIP — projeto Unity
+Assets/Quarto13/Generated/MF horror-girl material0006.mat	3998	4f9e8aac3416f1f5e600f427028a9600f1a557db932fd5670ee39785db71fdcb	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/MF horror-girl material0006.mat.meta	188	f24420ceabb8a0080d5eaf89133edc519ca89d0d9d0a472d35e50920ea4a78c9				ZIP — projeto Unity
+Assets/Quarto13/Generated/MF horror-girl material0008.mat	3960	23e9c33a28b2a4360b3db4b755b769ff9922f8b8c4beed001f37495665ed596d	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/MF horror-girl material0008.mat.meta	188	3830f43a928700dce0f2f00b3d5c21e19a73a5b4622303e0819f5e1362b82d6e				ZIP — projeto Unity
+Assets/Quarto13/Generated/MF horrormask URP.mat	3989	48445f4c38d0876e207ed895edde7b531b404a518ee5900b96d8435cc0d8cb7d	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/MF horrormask URP.mat.meta	188	c8fe76b0ead611bcf01710c128c9fea6b04896f8c7210b2bf638d95380704c6b				ZIP — projeto Unity
+Assets/Quarto13/Generated/MF hospital-door-old-free URP.mat	4000	02cd9ffbd58ca21f74da70e8a43a92cfe77a8fb2e3198d9bde438cb8be36bd42	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/MF hospital-door-old-free URP.mat.meta	188	8dc4fa482f78c4fc9afefc00bef6f51e03e9642eaaadcb4ac881bb182a059a2a				ZIP — projeto Unity
+Assets/Quarto13/Generated/MF hospital-stuff URP.mat	3863	7065139c6e476b4f56e2e85309b5d8848241729315b7095906f8d9ca31c0a436	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/MF hospital-stuff URP.mat.meta	188	521c05675c851b8e47819c5e39ade782553dcd8ed6b77a2bed1c3e73d909d1f8				ZIP — projeto Unity
+Assets/Quarto13/Generated/MF Lençol Quarto 13.mat	3935	df80f737a30f3aa38cff98060b8dbfee2dab854e57d0e346dae8f774b7b5d958				ZIP — projeto Unity
+Assets/Quarto13/Generated/MF Lençol Quarto 13.mat.meta	188	f7bb36355d0ee61052d81fee14ba0f3f34278b16c906c477365d7a49855c0bbb				ZIP — projeto Unity
+Assets/Quarto13/Generated/MF medical-cart URP.mat	3990	b3747f89fd74aa113764a622b298b5443caa0c4e7fcf2c5dd7c66a834298977b	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/MF medical-cart URP.mat.meta	188	1d4aa4ea5017076a2a69636bf030d83c53abe8f63c0159967a68b745a46f67ef				ZIP — projeto Unity
+Assets/Quarto13/Generated/MF murder-the-clown-jumpscare URP.mat	3937	ba51731ff020a209550743a03468bc4a81de37546078bd0a6401e756f0c358d4	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/MF murder-the-clown-jumpscare URP.mat.meta	188	18745d05e17bf787b4c9dbcccfac8e5e07c7d4af9f77999af6cec788a224e034				ZIP — projeto Unity
+Assets/Quarto13/Generated/MF nathan-animated-003-walking-3d-man URP.mat	3946	9631a2486b27b03f0af13a07b863a428407568c3dd08b95f0762268bd014340c	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/MF nathan-animated-003-walking-3d-man URP.mat.meta	188	886daf08fb94143a44e64ce9c953a2f35eec92dfda61d88f4df5858ea38b464a				ZIP — projeto Unity
+Assets/Quarto13/Generated/MF NPC boca.mat	3858	3741d43dfeb1f68c81885e5ab1a4ffc0d47583b9cc6434e45a89910a00ad8982				ZIP — projeto Unity
+Assets/Quarto13/Generated/MF NPC boca.mat.meta	188	3a997a74213b821f59e64a61c48e49e22266c68e35d55e5c6526a975a6cc1f39				ZIP — projeto Unity
+Assets/Quarto13/Generated/MF NPC cabelo.mat	3859	ee527617a7bfbb963c8f2b5e982f4e9682710a449d849f421c87bedfe9bb2cbd				ZIP — projeto Unity
+Assets/Quarto13/Generated/MF NPC cabelo.mat.meta	188	c3bfb8a6a87c9c77262480bd2b3185287508fc8bf72d82a1b3c7d9eb3152ef81				ZIP — projeto Unity
+Assets/Quarto13/Generated/MF NPC pele AF806B.mat	3864	37b6149e5a58eb022087df9bbb7f8dd368389447802283fa9f49a9e136e91ee6				ZIP — projeto Unity
+Assets/Quarto13/Generated/MF NPC pele AF806B.mat.meta	188	b2f1573c629809a4a0c44038c54a3e7dcb5f9b4c06010d5079e953596ae74f72				ZIP — projeto Unity
+Assets/Quarto13/Generated/MF NPC pele B28F7D.mat	3864	26b28fa9a6bd8e6733aedacb26d2f22df3c69e35d4c55f65e2904f9d71af169f				ZIP — projeto Unity
+Assets/Quarto13/Generated/MF NPC pele B28F7D.mat.meta	188	9bd04c0752fae1bc51b7870d928b889775112ac9adc309e2f10d878b1950d9fa				ZIP — projeto Unity
+Assets/Quarto13/Generated/MF NPC uniforme 789D92.mat	3936	05240d4e8ae053fd28e7d8ea97dcea33e569f7eaf04ac6c5ecfc535bc0ba1f60				ZIP — projeto Unity
+Assets/Quarto13/Generated/MF NPC uniforme 789D92.mat.meta	188	1cdb07ddae0c9473c2bb9c5387861e38d3ada6c66d711f5de62be38ce1b2f1f5				ZIP — projeto Unity
+Assets/Quarto13/Generated/MF NPC uniforme CDD0B9.mat	3932	e141756b9e9c22369f63729f96801d34a4aff50ad54f9d050981a0000be42020				ZIP — projeto Unity
+Assets/Quarto13/Generated/MF NPC uniforme CDD0B9.mat.meta	188	c79477dbf2d0ded4339487f5818d4517abd3eef70bb6863e360b5da4901d0217				ZIP — projeto Unity
+Assets/Quarto13/Generated/MF Porta azul - aço.mat	3870	59894ab1edd1255987a66f969e869b0bff59d8f4679c1cf84d37f6f54e0199d5	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/MF Porta azul - aço.mat.meta	188	aceb3fd370f4638770eeb99617a10362f509cc60a3a022678e021b91a8be7ab0				ZIP — projeto Unity
+Assets/Quarto13/Generated/MF Porta azul - desgaste.asset	2098198	046f19d62e25383afb7e80610dc8e899f5016798fae1d263be5654e002320a22	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/MF Porta azul - desgaste.asset.meta	188	d385da9ee8c46464dcc1bee6414979807a6596f66398ccc0014591c7b0c1d07d				ZIP — projeto Unity
+Assets/Quarto13/Generated/MF Porta azul - esmalte.mat	3927	ed85d31104f9df23f35eb6fbd3be587ed9c51f4ba9df86e64cd7474961ef493d	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/MF Porta azul - esmalte.mat.meta	188	94746ccacc6f733c6eca731bbf1404e119f9d11f0f1b1c21e74505a7bcbcc8a2				ZIP — projeto Unity
+Assets/Quarto13/Generated/MF Porta azul - vidro.mat	3974	718bf04fbc77490a7bb141a12fa7a1b989a07b423ccad49f541c2d671ef85905	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/MF Porta azul - vidro.mat.meta	188	f1e8ffc41d4a3f0039c3843cb8bbbfba76cafdb8716a04de38cececb11cba740				ZIP — projeto Unity
+Assets/Quarto13/Generated/MF Retrato do plantão.mat	3998	3ef3b522b792935245c7a4d6dbb95414e249e9ae3e5f10688d1cfbe288ac6095				ZIP — projeto Unity
+Assets/Quarto13/Generated/MF Retrato do plantão.mat.meta	188	94047ef2a1fe6abf7f4c7fd8c55d51319d568169fa43382296d61111aaa91d89				ZIP — projeto Unity
+Assets/Quarto13/Generated/MF vintage-wheelchair URP.mat	4077	3159319a7c849279e898ab01d70709aae800d8b23af2efae53992f8329a00655	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/MF vintage-wheelchair URP.mat.meta	188	99e4045e6014645c09b430af52470e837afc0205c56e86225ee85f1a216a2630				ZIP — projeto Unity
+Assets/Quarto13/Generated/monitor.wav	54286	ad530916e20a9bb445ae4cbdb756eb0d8e7ec43712374018b23fa5e3b9accf47	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/monitor.wav.meta	485	b316c8118577e50918d893dce581b5b435fae908370351cfddfa489d66587cea				ZIP — projeto Unity
+Assets/Quarto13/Generated/ossos.wav	41938	8d6b7d2b41b8bd032c16810a47602345d41c3dd27038ebcf766c232788624490				ZIP — projeto Unity
+Assets/Quarto13/Generated/ossos.wav.meta	485	ce90f0f1e71ad823f2c3154a5036c21500c8090cae3dd1417d19effae1a52c09				ZIP — projeto Unity
+Assets/Quarto13/Generated/Pano claro.mat	1922	6618fb2131b67646eefbada9e7fbd6210a4a6cf38ec882308325681c40a35b05	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/Pano claro.mat.meta	188	f02f40c8e1bfffc12989eed673eb77fa35160a98d3a23ef45a656f0af263e8b9				ZIP — projeto Unity
+Assets/Quarto13/Generated/Parede.mat	3830	7c8132fe0df1d0c521e85e3015224afec2466cb5d2e4f3e6531290c4819ce659	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/Parede.mat.meta	188	1fece5fe1a0b528d6326dc3173d990888ca8d7bceda73f73b968bc2b35fef459				ZIP — projeto Unity
+Assets/Quarto13/Generated/Pele das mãos do necrotério.mat	3882	198ed94af5abf3f96d3f72e98b02be25753eda00efdffaea53ddadbbecbd2912	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/Pele das mãos do necrotério.mat.meta	188	71eff2ce62051f5705d0c08000a80f13298687c714125c60faf3d799144e9905				ZIP — projeto Unity
+Assets/Quarto13/Generated/Piso.mat	3821	13140fe34bc82e40d10c3336cf759905db3177dd979397b4fdeaf9165d7c289f	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/Piso.mat.meta	188	6296d1ed27c8d147b9bbc125e13230fed3a05cbd1863389218a0936c13158573				ZIP — projeto Unity
+Assets/Quarto13/Generated/Placa • Friso.mat	1987	25442720489a146a0969d5a2545ad1c498c1b9ada85bb1eca0e737bef78ba51c	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/Placa • Friso.mat.meta	188	370377d7ee09696690aab3668be0d27c1914fac40912fac488995f26c95e2bda				ZIP — projeto Unity
+Assets/Quarto13/Generated/Placa • Fundo.mat	1990	aaf922ce2c65cdb5b4f32ade1fdb157bd93da293c68e5f5b90c1e567002c624a	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/Placa • Fundo.mat.meta	188	6d6524dd2fa16295086327db22fd7693812c3c676a3117f96d315a1d4af340b0				ZIP — projeto Unity
+Assets/Quarto13/Generated/porta.wav	48554	6711349fc911762fdadc3cf5c8492c11dab7715ce8843735f3be82788f28b8e2	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/porta.wav.meta	485	030deeea282121e03cb244b34d8f97028f08657e0c23c8c72f69d47cb5ddfc2f				ZIP — projeto Unity
+Assets/Quarto13/Generated/Quarto13_Renderer.asset	1894	429120e276205e6c381d77fb320bcc75e695d6e1a71baff434e7221d593f1f18			sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/Quarto13_Renderer.asset.meta	189	18f07efb5c38f9088ff1f41122273405446e6b23ba730130bcb535547987c52a				ZIP — projeto Unity
+Assets/Quarto13/Generated/Quarto13_URP.asset	4690	a2eb3d506cbd13a132bf85dd0b57acc3295a194c3d08fd7cdeec70a6a5fc057d			sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/Quarto13_URP.asset.meta	189	8543043f50e3241d83a764c8f6050c3b4cadb9869ceea4c28b5ccd87abb865dc				ZIP — projeto Unity
+Assets/Quarto13/Generated/Reboco_0.76x1.12.mat	3930	0c3aab27d64449b9bf718984f07ee01373ade0bb49e541430eb81b21c4143dde				ZIP — projeto Unity
+Assets/Quarto13/Generated/Reboco_0.76x1.12.mat.meta	188	d1e4f2745d429ab8973ba2d34642b5478e90f860d5bacf9397daeac448848e8d				ZIP — projeto Unity
+Assets/Quarto13/Generated/Reboco_4.06x1.12.mat	3929	e8e294fb1ab152ec742ea92af237d20de345d7dbcd6443befbf93abffc48a956				ZIP — projeto Unity
+Assets/Quarto13/Generated/Reboco_4.06x1.12.mat.meta	188	192800e237f7b4a812b32a91a43ddc2b71033b2ccfa7f1bdd5105472e7febfaa				ZIP — projeto Unity
+Assets/Quarto13/Generated/Reboco_4.62x1.12.mat	3932	ecb8a6ad3970338421629bc2a4b2bc241b4ba9f2c1f3d51c62b71672deece00a				ZIP — projeto Unity
+Assets/Quarto13/Generated/Reboco_4.62x1.12.mat.meta	188	467cc82fb123a1ff7e693fe6989f90b8ec5df9e03d6a7bb5fe06686accb6c163				ZIP — projeto Unity
+Assets/Quarto13/Generated/Reboco_4.79x1.12.mat	3930	124d0e248fd294fbfcfa3796abff4534d82d489189920948fd6d221cebfb6e37				ZIP — projeto Unity
+Assets/Quarto13/Generated/Reboco_4.79x1.12.mat.meta	188	7766df32c7a29db721bf84415272f7347bc5c0df896ccccc7b5b1a43833670c6				ZIP — projeto Unity
+Assets/Quarto13/Generated/Reboco_5.31x1.12.mat	3931	8009ded18cd0b48611dca7d237b1fca4a6875bab9cb8deb80b883e9dfc4ff0d5				ZIP — projeto Unity
+Assets/Quarto13/Generated/Reboco_5.31x1.12.mat.meta	188	6f604f1fec20dafdef9ac63268e5d2ca8266feddc429fb4379eb3d8be5500c27				ZIP — projeto Unity
+Assets/Quarto13/Generated/Reboco_7.39x1.12.mat	3932	21ec5164a0fa59a4dff81a63049aac05a34d6fbb6a7463dd5df2b7dee30e72cf				ZIP — projeto Unity
+Assets/Quarto13/Generated/Reboco_7.39x1.12.mat.meta	188	71971ba3c5c83967e9411c9bb018880faa02c21a1f792f6ac2e9c531a8dc8ea8				ZIP — projeto Unity
+Assets/Quarto13/Generated/recepcao.wav	529244	2f6510fbda78683b5cb8433bbbb86b5cf1e82eae06612e057f15d2d7b2cc3571	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/recepcao.wav.meta	485	f4ebbe77eb0557f1866ffdb4b031072649241e967da72be92fc8996cc4beac26				ZIP — projeto Unity
+Assets/Quarto13/Generated/Recepção • cabelo castanho.mat	3880	d3114c53ce479d3f4555451390dc793809d203871a6d8b71efaae2c433787fa9				ZIP — projeto Unity
+Assets/Quarto13/Generated/Recepção • cabelo castanho.mat.meta	188	98b1faf5240f5a805de9a61727a11c998e35557a20662dd9141c3205869c8e5d				ZIP — projeto Unity
+Assets/Quarto13/Generated/Recepção • caixilho.mat	3878	4e5e4ec5f65fb94e51903e0496434168e90a102ea587b66002b69e817abb80a7	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/Recepção • caixilho.mat.meta	188	858e007646a4fca683669f8af4ca9b20ac4cb8bf678f751608034c84dfb6cc47				ZIP — projeto Unity
+Assets/Quarto13/Generated/Recepção • calça dos pacientes.mat	3894	a57b726f913ba676b7a690e98274855f0762aa8a504f8c3cf99297fa77eabdc8				ZIP — projeto Unity
+Assets/Quarto13/Generated/Recepção • calça dos pacientes.mat.meta	188	d94b2f1a447d462e587646aa8d36eff43cc139057969476038086505d978888c				ZIP — projeto Unity
+Assets/Quarto13/Generated/Recepção • casaco 536368.mat	3950	d42aa7c8a813f428e51dfe6e585bbc12210f4d9ec83f395b8e9f5467859e52da				ZIP — projeto Unity
+Assets/Quarto13/Generated/Recepção • casaco 536368.mat.meta	188	74256431cc13f8c62d72ecf04675c4f98f59474bbd42bb97a28c7df7c1789cc6				ZIP — projeto Unity
+Assets/Quarto13/Generated/Recepção • casaco 605054.mat	3950	da0116bae6af2c702e930f267a56b0497d05bc9bae0d295fc1e2cf6cb4c95147				ZIP — projeto Unity
+Assets/Quarto13/Generated/Recepção • casaco 605054.mat.meta	188	2341a33a8fe8bba1ccde8d1024eaa2ae916cd072349d71768fd36b486593c786				ZIP — projeto Unity
+Assets/Quarto13/Generated/Recepção • casaco 635448.mat	3951	d96a79e4e65a35ae7bc45f1122db6ecf3c960506c675281466d5a6702918a6c7				ZIP — projeto Unity
+Assets/Quarto13/Generated/Recepção • casaco 635448.mat.meta	188	352844673b86e9c0306baa34e88324e79a5706365608c8e8af36a94e5a01a6c0				ZIP — projeto Unity
+Assets/Quarto13/Generated/Recepção • estofado da espera.mat	3891	080d0d0ffad3d80c8c51bdf90df388b785b31b7522ca36a63a8da3701d14779b	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/Recepção • estofado da espera.mat.meta	188	e6ddb734b723d29808a07b325512cbbb38a4ae71ec0d3aba6d28398e04a36f93				ZIP — projeto Unity
+Assets/Quarto13/Generated/Recepção • forro mineral.mat	3879	49c275389b16802c8aa237bb16604bdc936f65ee16787b092365355a62db1c96	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/Recepção • forro mineral.mat.meta	188	3f363a3108ecb68ab7fdcf306f736836d867816accf7b25c3c451233bf15acec				ZIP — projeto Unity
+Assets/Quarto13/Generated/Recepção • latão da campainha.mat	3895	4fb09d74a78b0d64f9b1ece7cb549abb94d847fa5efda1a6e1a6e2cbc65b9f7e	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/Recepção • latão da campainha.mat.meta	188	84cfa97d1b2a5aa53f1ca9e064b9aee269f46d7a7e603dfa3ec6e47868a581a2				ZIP — projeto Unity
+Assets/Quarto13/Generated/Recepção • madeira escura.mat	3885	51513f39940960fb90fe0f6eb2dde11ca9a83ddd1f1ea5b19aadbb003cd9d7a2	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/Recepção • madeira escura.mat.meta	188	bbeedcae62fd8e06ef7cb7d26a2429c2ae39bf677c59042838dd07871023884c				ZIP — projeto Unity
+Assets/Quarto13/Generated/Recepção • painel verde.mat	3884	1273a02b996a596b763eacb21b9c20e9d4691990dba4454b839165c133924c11	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/Recepção • painel verde.mat.meta	188	065eb03998e34630c68006088b45a61d9a4106c8f1b47b1770245daa8254943c				ZIP — projeto Unity
+Assets/Quarto13/Generated/Recepção • pedra do balcão.mat	3887	b6f39664970dd7865386b246d6bb55cca0875ede4a71748377556fd2d159ef50	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/Recepção • pedra do balcão.mat.meta	188	10d84198ed4ad637341ce662d12dba7199261e7729f4601dd7cf994be27cbd17				ZIP — projeto Unity
+Assets/Quarto13/Generated/Recepção • pele 8B624D.mat	3879	7ed0320c80160604d2ac896141a132b898704193f31f728277cc49fcda8aaf7a				ZIP — projeto Unity
+Assets/Quarto13/Generated/Recepção • pele 8B624D.mat.meta	188	de6df4735a83bddec72806a293b459d944f6c7b4167ca0d828390428fcb1fc33				ZIP — projeto Unity
+Assets/Quarto13/Generated/Recepção • pele A97B63.mat	3880	0f2f6f1b375fe3b40f75d5500bd6f94db3079d823c6d7278a5cee651fbf679a7				ZIP — projeto Unity
+Assets/Quarto13/Generated/Recepção • pele A97B63.mat.meta	188	8654e72229d7b5448511e33eff99a0f6ac4a8f29697ee860f4ddc6fc598ebab1				ZIP — projeto Unity
+Assets/Quarto13/Generated/Recepção • pele D0A388.mat	3878	b3be44dbcc042275f9515fe82a9cac93f1fa8d08f7acaa97ea213b35be971719				ZIP — projeto Unity
+Assets/Quarto13/Generated/Recepção • pele D0A388.mat.meta	188	b1a52b8b631574a51d08d3ade29dceb667a56d39774b3b1640f4bc1a3d17943b				ZIP — projeto Unity
+Assets/Quarto13/Generated/Recepção • piso da entrada.mat	3883	5a7fd5d1c3449028b1f4f76a413901be04a1adb2e03181a28b6a9919e18200bd	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/Recepção • piso da entrada.mat.meta	188	0bc8bcd31270a017ee831747c2ee5929bc75f540d98deb0a6a21d4e870e39047				ZIP — projeto Unity
+Assets/Quarto13/Generated/Recepção • vidro fumê.mat	3885	17ff7562e90eb004bbce801924b855d7e0930aeb3021f6c830ec163b6ab2f65a	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/Recepção • vidro fumê.mat.meta	188	e13d870947786a237ba41a4db54f3cf6c18276d9575cc370960c8df12c1685bf				ZIP — projeto Unity
+Assets/Quarto13/Generated/respiracao_medico.wav	103236	1b7689b62fc34eb3dad8da2eb2fcb063026c8b00662cb566a85c450e2f1993e5				ZIP — projeto Unity
+Assets/Quarto13/Generated/respiracao_medico.wav.meta	485	c9271bc8a21c68f7587e9f3a6e5533a9b5492e8c57efc34d6d9bc9dc6238111d				ZIP — projeto Unity
+Assets/Quarto13/Generated/risada.wav	61782	f7a1aee2c4eea8f925b6faaa41bed55999a5f9cfac7b71379ea386e236f6a3a6				ZIP — projeto Unity
+Assets/Quarto13/Generated/risada.wav.meta	485	ff16b7c9e42b23e95ec4177fbb014b24561888f1cd68266b5a7f2eadf6f45ecb				ZIP — projeto Unity
+Assets/Quarto13/Generated/Ruído TV.mat	2037	82c47bee0cfa5aabb584d231e43e8a03c129acc8601443e2c2771ce0e0ab8d34	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/Ruído TV.mat.meta	188	3400dfdc09b515c8a79d7ffd21b7ec74b7b8f55b811d52e5112c50c6cf9f6a78				ZIP — projeto Unity
+Assets/Quarto13/Generated/Sangue arrastado.asset	700085	699d2f4834e51f651f03697601122b2158098f5eeb1e1628653a0c8e0d84bba7	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/Sangue arrastado.asset.meta	188	0c3368595d6ae3816e15cb52848bd0b42ab3d2ce7d35c175edd7383fdfd85d1f				ZIP — projeto Unity
+Assets/Quarto13/Generated/Sangue arrastado.mat	4013	071c6eb8af498ad5a0537e6b27e386ac5b59eb68460da2d73f6c5be028ebbce3	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/Sangue arrastado.mat.meta	188	8a7679ebd512dc0e03ef1ae4d4119627f0077ace73f558c1aa55283d923f98e4				ZIP — projeto Unity
+Assets/Quarto13/Generated/Sangue respingado.asset	700086	bceadded93c82f039968058018bebe3947feaf2d8c543e915dfd5cdb26b64dcc	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/Sangue respingado.asset.meta	188	f09ba27274e5effd29c99da3f25d5413d2ee2970f8d05be341fc7de88593a5af				ZIP — projeto Unity
+Assets/Quarto13/Generated/Sangue respingado.mat	4014	99ba490275149ce69b8b13adcc161f44b0a8285036ac47d090b8c006706ec029	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/Sangue respingado.mat.meta	188	28276df1ac93ddfe58d01ddd2ed91531710a7fea302d45c56e0d6b15bf3d1e79				ZIP — projeto Unity
+Assets/Quarto13/Generated/Sinalização.mat	1928	4278ff63216b2270d14a7fa387cb04115c6c9e9f8a38b1897efa29550fc5c9e8	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/Sinalização.mat.meta	188	251d0018d1a291980c67988d5ea05f4d6e63842bd394eabdc0349b2f80c20ce9				ZIP — projeto Unity
+Assets/Quarto13/Generated/Sombra.mat	1923	71b3a3a92a16e0af73c838dd94cafaaee403ddce3cf554c745a2732c339f183d	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/Sombra.mat.meta	188	e42dfccf17a8fd55e811f8f1c3eca0ae25ed398ec2447291e8ae867defa3e690				ZIP — projeto Unity
+Assets/Quarto13/Generated/tensao.wav	220544	e554ca3e08b7e0b54546d62ade41ad219ef54af3f9b25566fcb28963ba0e80c5	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/tensao.wav.meta	485	f1e3546cfd6ff00b3d77e419ab0c969ca1ada11d185af5a2f40e502840174af9				ZIP — projeto Unity
+Assets/Quarto13/Generated/Terrazzo_1.43x17.50.mat	3924	277c27352fdc9e80c10aa749150fe5534bd0adbec97e3c28ab2c65592db3e6d7				ZIP — projeto Unity
+Assets/Quarto13/Generated/Terrazzo_1.43x17.50.mat.meta	188	628519d194b97ca3d5b19ac09b01d18e8db9baa88cb0baee393d88398146a23e				ZIP — projeto Unity
+Assets/Quarto13/Generated/Terrazzo_1.60x1.65.mat	3923	2d990fd2b9a263c93dd32d6c6b933084dc162ef2bea992bc83cac8f4223986f7				ZIP — projeto Unity
+Assets/Quarto13/Generated/Terrazzo_1.60x1.65.mat.meta	188	bb2ac08a860bb4c2e52a132ddc5e90e01bcc52cddf3c3c11037a8e8062bdf216				ZIP — projeto Unity
+Assets/Quarto13/Generated/Terrazzo_3.29x4.08.mat	3932	a8c893b7d3d2c599f49fb4f02e2aa6d0471abd034f071cd373743fe3b4bd6cc7				ZIP — projeto Unity
+Assets/Quarto13/Generated/Terrazzo_3.29x4.08.mat.meta	188	0b4b12a66bbb32eb5044a08cf4aeacf8fd96f7118637fe13f9f3cc3ff5c00764				ZIP — projeto Unity
+Assets/Quarto13/Generated/tosse_dupla.wav	37086	b349152db0acae8261273e20af243c7ffce7573623025e328c27b5c208e5aa03				ZIP — projeto Unity
+Assets/Quarto13/Generated/tosse_dupla.wav.meta	485	b086bf506b61182fee1ace07d29c7ddca16d5444a8eb9927594ed42d68ccb31b				ZIP — projeto Unity
+Assets/Quarto13/Generated/tosse_seca.wav	32678	0a8646d76babef113a144ffe8f315cb43ec5816f3d09c5eae578580fdd826381				ZIP — projeto Unity
+Assets/Quarto13/Generated/tosse_seca.wav.meta	485	500da4db8a5eeff15694bb12e7ed8709a40863bcd9339abdb23941f9a6921fbc				ZIP — projeto Unity
+Assets/Quarto13/Generated/Verde hospitalar.mat	3842	6a07e39d84e59857f794c6a8c9f4aca107e708fc1c6784cb3cca858f6fff0c2d	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/Verde hospitalar.mat.meta	188	85628081a9161b85c23d4d562ff357a5def53f4fb12ae786e257dc42cb76d3e0				ZIP — projeto Unity
+Assets/Quarto13/Generated/Vermelho opaco.mat	1926	72b20f6ea49f71a735963f8b13a07ceb05a9e71782f4f70ed0906d3ff897b200				ZIP — projeto Unity
+Assets/Quarto13/Generated/Vermelho opaco.mat.meta	188	fcad02f2e43aed4b672eff0cff53bed1430da9128346c963a8103b90386573c3				ZIP — projeto Unity
+Assets/Quarto13/Generated/Vidro escuro.mat	1926	4256b3ecad5dfa305740f7acbe318db588d4e906ef2a770931472060c7362c97	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/Vidro escuro.mat.meta	188	8b84dc7d2cc5c1fe4eb0f53fceae07cd4734740c42e687b2c91bc5d0fc04810b				ZIP — projeto Unity
+Assets/Quarto13/Generated/Vinil bordô.mat	3844	b5a2a63e154e67586293237f966f8f0074bbd3956c01cb44d02dc60a51934b9d	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/Vinil bordô.mat.meta	188	80d79109f24eda53c5aced3988bf13ce5861c3c4959612c6f8d0af3ffda1049f				ZIP — projeto Unity
+Assets/Quarto13/Generated/zumbido.wav	161008	e4f07f61bf70b72466b474497cc1c7e163bca8484eac52cf7ba7085e88555088	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Generated/zumbido.wav.meta	485	3244f21464126e77db47257071f6b44030c72071f825d2936364f38eb57ba3da				ZIP — projeto Unity
+Assets/Quarto13/Scenes.meta	172	b2bd1e9853eeb533c539f65948f56e47ab456beb682d999018549dc4a1aa6394				ZIP — projeto Unity
+Assets/Quarto13/Scenes/MF_PortaAzul_Piloto.unity	2685316	56100bc8b560019da9aa9a32a2e084da7b40c6702009d558816336a1f2997e37				ZIP — projeto Unity
+Assets/Quarto13/Scenes/MF_PortaAzul_Piloto.unity.meta	155	a41dbc5574645169c903da8d394c5d188703eaf6c9be98a66d9e90a5e28441c8				ZIP — projeto Unity
+Assets/Quarto13/Scenes/Quarto13.unity	2253484	1867c0a1e8636f8212ddb0fc6694eb8fc9e51da6fdfce21f18114489e721220d				ZIP — projeto Unity
+Assets/Quarto13/Scenes/Quarto13.unity.meta	155	f4060c22ebd12528aa2be6d3515bd9b00255293cbead8808aa9a88b26051e92d				ZIP — projeto Unity
+Assets/Quarto13/Scenes/Quarto13Preview.unity	2250909	9e3fcc63f3142917d9d9a6e6c68698079dcf30d30fc2505fc2db5b3123ef46d5				ZIP — projeto Unity
+Assets/Quarto13/Scenes/Quarto13Preview.unity.meta	155	fad28be7df87064271b1f25f256ace91b7a79ea7672800cae49baa5c8aacd10e				ZIP — projeto Unity
+Assets/Quarto13/Scripts.meta	169	00712b7ffca184a20559f3d6e6b65155d527c578293d29b8744dce8b946c27f3				ZIP — projeto Unity
+Assets/Quarto13/Scripts/DoorInteractable.cs	2466	feda5ec5ad42bece1dfffa6563fa90952b93ac7e49af03acfed3002f37a2a311	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Scripts/DoorInteractable.cs.meta	240	3d102dc61068b403c10020fb6b461b4adcfdd2cf9f6af59d005ad2326b5d11f8				ZIP — projeto Unity
+Assets/Quarto13/Scripts/EndingSequence.cs	1442	d6b9d481d110e8f6fcc2e2bf4bb26c3e08e4bf9889abf2ebb5cf046f553e2d0e	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Scripts/EndingSequence.cs.meta	240	84996cd8b3a7e1edc24dffbea5f68d9daebc712c20813ddf7b7f7482273ac274				ZIP — projeto Unity
+Assets/Quarto13/Scripts/FlickerLight.cs	941	1164311d30985b470b0a53cb2501a0bf2c01818ed38aa0c5a23aeac3c0209022	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Scripts/FlickerLight.cs.meta	240	13f661a93d0c8a34aebdfade81eb9e043aabd8aa1844e1b896ac98bced96ef6a				ZIP — projeto Unity
+Assets/Quarto13/Scripts/IntroSequence.cs	2031	7053a6043a8c05d606ef00c4687ad853c4391ffaab81bf942b5b2d7be0ada393	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Scripts/IntroSequence.cs.meta	240	3e2440be75ade44748f95a907f52047e723917b1472ac741d93c061ae2990217				ZIP — projeto Unity
+Assets/Quarto13/Scripts/MFPatrol.cs	1830	a58dbb6e8b3b5afeea90d2dd02dc369cc02595ebb7560f9ed3af665f2799c390	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Scripts/MFPatrol.cs.meta	59	9d5192dd4a3eb4147cf1a99b4a68f71306e22379605842f9ba94febf3d152604				ZIP — projeto Unity
+Assets/Quarto13/Scripts/MFPreviewMouseLook.cs	1332	80ec2d9186962fe92a14bb285baed6c8aeeab6b72c06906cb9dc17d93ba669a0		sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Scripts/MFPreviewMouseLook.cs.meta	59	83e9e0d20429536d5db02dc3f0ae0205d0ccc013c00af06b70bb9fbccf3b6448				ZIP — projeto Unity
+Assets/Quarto13/Scripts/MFWallReach.cs	862	615c8710aaf3a342b273627db671286686ef7b0a82f03552f8d2443431313449	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Scripts/MFWallReach.cs.meta	59	14ebb5a6a41ceb1d5831b3327c79c617e51af72b6f0142ef7b7ed6257e4890fa				ZIP — projeto Unity
+Assets/Quarto13/Scripts/ScareEvent.cs	7098	8f2bee1510893ca2aa915e79514d6add87899a58397044c33aa41a8b66b6433f	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Scripts/ScareEvent.cs.meta	240	5395b69758291ac525fceeef9fe9bcf92de6acf03f4ed4ab518219debfed2e7c				ZIP — projeto Unity
+Assets/Quarto13/Scripts/ScreenFader.cs	870	230f53f765a93dae273c05bee9e1f8816ca0c3cc8f85e5aa38c76d2179532881	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Scripts/ScreenFader.cs.meta	240	f141c9c0a59f3b582123e4ad59a92dbf25a20619b7c1227afbb0cd6848e91911				ZIP — projeto Unity
+Assets/Quarto13/Scripts/SeatedCough.cs	1719	5a4145372c322962074da75229585da292582ed470254f0e958753ef749aa4f0			sim	ZIP — projeto Unity
+Assets/Quarto13/Scripts/SeatedCough.cs.meta	59	8445a24d70e06f3495f76ec0da1e31ef4a195346178a3bba863053902e1c6997				ZIP — projeto Unity
+Assets/Quarto13/Scripts/VRGazeInteractor.cs	5055	951a3b6d24ae9e080ae69a6f12e5d0545b46ccaf1feddd25cd8db3eede5308a5	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Scripts/VRGazeInteractor.cs.meta	240	e05da37ee08e38388b473c9602df435cae0ec17fc74ea56f5ee1d78c72ec91f2				ZIP — projeto Unity
+Assets/Quarto13/Scripts/VRTeleportPoint.cs	561	ecc72c77460fa4f97040e87b7f54390660509d019d647e6d308530b888678c28	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13/Scripts/VRTeleportPoint.cs.meta	240	6ec46d39c48edd9c428ad36d8d5ae204244d813bbe0390ca4498d1dd8a7b4ed6				ZIP — projeto Unity
+Assets/Quarto13Store.meta	172	30fa41530850c1c91c920d7b0eb58b84569ee2ec2f5a42c2067270438a2f2cff				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops.meta	172	b4dc20ee380d20eeb1f87fd37776dd0d766cdcc0b2a8340741086ff772169a6d				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/carla-rigged-001-rigged-3d-business-women.meta	172	6120271864c413d6f262b4f185b2d3db4687ca9ca4cf29f064fc1f91052b1be8				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/carla-rigged-001-rigged-3d-business-women/DancaConsultorio.controller	2043	0643cfa162f6366203c628712c82c6ea2c6ab2aff4ac4734dc636e8f00d8ec2c				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/carla-rigged-001-rigged-3d-business-women/DancaConsultorio.controller.meta	188	f6918cf99b7eabd207d8d86900d8393030bf0ee1cf3c277976e6c156ba591d14				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/carla-rigged-001-rigged-3d-business-women/dance.fbx	1324780	1b4feb8d4741b2ed0b905bb1b1d5ba4c0d11101ac76044e5522c6bb4e9b3d576				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/carla-rigged-001-rigged-3d-business-women/dance.fbx.meta	2891	6207724d2d4a9ed5f703dac987b0412d577d4dd96872ae093cf87b3ce5a8776d				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/carla-rigged-001-rigged-3d-business-women/lying.fbx	579612	dd09dcbcbadfc40f3bf601587efdca0043f3a347af1b23dc4f343ec0e1c45cbe				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/carla-rigged-001-rigged-3d-business-women/lying.fbx.meta	2891	f8319a7b34c3f7ba1380cc76ef2f01df331239d8b849b7d621d29fdcb17feab3				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/carla-rigged-001-rigged-3d-business-women/model.fbx	22686320	e78bc118e14187a4ca55e4a4ffad3920914572162a1c8a157a12f474fdeb94fd				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/carla-rigged-001-rigged-3d-business-women/model.fbx.meta	2891	7bb63dda83af46325556feda1282a6aaf58d42b9727dcd9ec856f4db14ac6ce4				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/carla-rigged-001-rigged-3d-business-women/rp_carla_rigged_001_dif.jpeg	16688514	17b8d1ade20116403dd48f3eb71d3697a36596ca66fe952a81d1f9cb91c86ab6	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/carla-rigged-001-rigged-3d-business-women/rp_carla_rigged_001_dif.jpeg.meta	3009	b74458a2e1bace373aa23a4b3c880af74c751011eb90f3d1a91542f4bff65794				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/carla-rigged-001-rigged-3d-business-women/rp_carla_rigged_001_norm.jpg	50798361	7eee8bf0d0324a5b727ec920616ee2e36c599bd1c5904becb46921c9b5d4477c	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/carla-rigged-001-rigged-3d-business-women/rp_carla_rigged_001_norm.jpg.meta	3009	0b4d5fc209140513b35224b4e026d6ad01c8bb1f6a4835941e1c10aaf3b66110				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/carla-rigged-001-rigged-3d-business-women/seated.fbx	577196	b2c555dacb762d08826f907be2f81da316807de1bde998dffa295b14b6afb2a7	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/carla-rigged-001-rigged-3d-business-women/seated.fbx.meta	2891	0dc973b1913945315441c920a6e7006347e3ea3cd8a4cd4f3af9ee4cc9eeb4e1				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/creepy-teen-girl.meta	172	7d5883b7a6cbf3d7a5d9844ba7156ce0478fb865619683aabc0397d2924fe2d3				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/creepy-teen-girl/gltf_embedded_0.jpeg	3105635	1b32d3ea2f7de3dd64c5b5c17d82f3ccbfeb5a1ff09b3db71f895df976f3cbb3	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/creepy-teen-girl/gltf_embedded_0.jpeg.meta	3009	1dbe140e44de8b654abf903dec91981b8e7fca320aaff1c2da43cb4e3b7347da				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/creepy-teen-girl/gltf_embedded_1@channels=B.jpeg	1281576	b875a90fb833a8d95def8cf494d90ef9f84e2b3e35ea9476586a1574bf639fe0				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/creepy-teen-girl/gltf_embedded_1@channels=B.jpeg.meta	3009	d11c84b9a4695aa912a73c75d18deccd2229cf463d4c292fe2fa267ed713f970				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/creepy-teen-girl/gltf_embedded_1@channels=G.jpeg	1346701	d78967ae41b5cbf039772c0ef78e12fa12a42adc89a3db353a560e973299115b				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/creepy-teen-girl/gltf_embedded_1@channels=G.jpeg.meta	3009	a229d234523fa65a1190fcabaa17e88b0f426d85768f87252b8cb2b49819f97a				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/creepy-teen-girl/gltf_embedded_2.jpeg	4788161	6e8558dd1d267850090af11393ae4704c5432e358b6cc545ed8277a42028d162				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/creepy-teen-girl/gltf_embedded_2.jpeg.meta	3009	b43712a3ebcc8386c0f56b0e91995607bd77c7114ebf0efdcacad557ed92d308				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/creepy-teen-girl/model.fbx	3982012	678ca999539e68485f99b53ed8a5470116dedc5250e7f51997d9ae2446d31e47	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/creepy-teen-girl/model.fbx.meta	2891	0e9ea7c11d5eed3f53e7b5b7b4ae33fb2bdf821ed6c57e6f1913925d094c7afa				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/doctor-horror-hospital.meta	172	cafbc451b892b22e8c09df159a86b97373706b170e094b9287a601a6909bdfad				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/doctor-horror-hospital/Doctor Blender Character Blender_Body_diffuse.png	5185794	4f42ed090a3132e0e61877479482cbceeb14f04ca1cd72d9e497f115edebcbf7				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/doctor-horror-hospital/Doctor Blender Character Blender_Body_diffuse.png.meta	3009	629d20ce95c44bd97b5d095571ee0772372049179660859b63b60977ab019bc1				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/doctor-horror-hospital/Doctor Blender Character Blender_Body_normal.png	3452751	f9a9980b1df6878b9c44d91dad2124d32153543ad0f48501cd875363ed73b1e7				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/doctor-horror-hospital/Doctor Blender Character Blender_Body_normal.png.meta	3009	a59dd33d0f55bb0c9e2c3e287da93ace972da6ef5912d9331cf19fcd5229f4a5				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/doctor-horror-hospital/Doctor Blender Character Blender_Bottom_diffuse.png	1997264	dbc19b170672525f9c3846350186cecfb398093ca95fbbe234f2a09b8d153afe				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/doctor-horror-hospital/Doctor Blender Character Blender_Bottom_diffuse.png.meta	3009	b26c9000e5844965ed805156ee20e363b218f108911a643a0e2cd67244ae4b8c				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/doctor-horror-hospital/Doctor Blender Character Blender_Bottom_normal.png	2570954	e10513169bca79d1183281cc218abb23f2f231c9d68d7508fe104923d56d1761				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/doctor-horror-hospital/Doctor Blender Character Blender_Bottom_normal.png.meta	3009	e3b96dc1f01a753bd6b725551af010bac65bd9c7aa676056410ad79dbf9cbf9e				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/doctor-horror-hospital/Doctor Blender Character Blender_Hat_diffuse.png	1319701	94ccd436dbd8622afc06ffd8b19257a38ad811bc29c4b339c7df90d0483d9789				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/doctor-horror-hospital/Doctor Blender Character Blender_Hat_diffuse.png.meta	3009	7d9dc8bc116f08ad1f432cb717b2956aac0f35e0f6cbc1978529b1cda353f8ae				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/doctor-horror-hospital/Doctor Blender Character Blender_Hat_normal.png	2212225	b5037cf3c23ba50dd8b27139130e3c359e7ae225d0a869725a3a60c03a048763				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/doctor-horror-hospital/Doctor Blender Character Blender_Hat_normal.png.meta	3009	4a46b2a2c535cbdd32c87a9af78002f98766f73f5b1fbd7bcc0407e110a34d8f				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/doctor-horror-hospital/Doctor Blender Character Blender_Mask_diffuse.png	2239004	4ef1e7777c21a3295b881e23247cd0240e76e7f34d4cce13bb6fc17bdd64c5e3				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/doctor-horror-hospital/Doctor Blender Character Blender_Mask_diffuse.png.meta	3009	25ad29c965143b7b84e1e629cd4628bdaee4047702a79e2a2b5a1fa544f3d238				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/doctor-horror-hospital/Doctor Blender Character Blender_Mask_normal.png	2759130	2ca139ee83e05bfaff0b0af19e72fae3d51abf29829e9d580f50fe5611e73458				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/doctor-horror-hospital/Doctor Blender Character Blender_Mask_normal.png.meta	3009	1307892cad7ce7b4f1d69585ef9131584a5f6da1963ef1aa9df8d3efef00a570				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/doctor-horror-hospital/Doctor Blender Character Blender_Shoes_diffuse.png	260799	9539f97079205b4d3dc1170401501240696f779b902227aae3bb51e930c5661c				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/doctor-horror-hospital/Doctor Blender Character Blender_Shoes_diffuse.png.meta	3009	d2c06bf8de62bb49f825323e70475b986a324f55869d041ae391694d770812e9				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/doctor-horror-hospital/Doctor Blender Character Blender_Shoes_normal.png	1564436	568478dcebd5a6f555dfb0037b7cae3eea5d2f39cbb3a7741cae54ad48ab136e				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/doctor-horror-hospital/Doctor Blender Character Blender_Shoes_normal.png.meta	3009	c23fc792a2200258ceefa6ef406a833ffef76ba3d6c419a5a8a9b813598e8c56				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/doctor-horror-hospital/Doctor Blender Character Blender_Top_diffuse.png	1895635	6cbe7e075f97d3e38ab751c949efc3b30c0c105632aa1d8a7e9238d82e177075				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/doctor-horror-hospital/Doctor Blender Character Blender_Top_diffuse.png.meta	3009	63cfc3f13e81fb41bb229a71da38da5b4668a559f63fdf201bb62f3e10c28c4a				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/doctor-horror-hospital/Doctor Blender Character Blender_Top_normal.png	1938307	a07fb788cf4be318b1c23c028dd5e3f2f310cf453c096c7d4af48d9363f9b98c				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/doctor-horror-hospital/Doctor Blender Character Blender_Top_normal.png.meta	3009	b8a6084f21552998f3a2380bdfe0d0c7878d08569b0b790b6b2cfb690a5f7a3c				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/doctor-horror-hospital/model.fbx	618700	70529c76d934fe15732373af1b0f9e63bca9b8e71d43050383c59c262f736570				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/doctor-horror-hospital/model.fbx.meta	2891	8f6e76c7f33f9d7ae07237706ce42731ab34bdcd66f2d586f4ff4254b592169a				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/horror-girl.meta	172	f4063b04a5d88873eabb668348f6936a20a9567273dfad16047b32a126fe1c3c				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/horror-girl/Danca.controller	2027	9f21eb28c2b50550719e5491a65751f098921fd98a16b957eedea17cdaaf2eaa	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/horror-girl/Danca.controller.meta	188	36c65365c6f85bea55eb8456883fa7f26767c36847be78f18f8b79a757841a18				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/horror-girl/material0000_diffuse.png	2703270	d99cce0c84804a0a73b74faaebffc580e8028e27a8fd1bf316076245ffc3331b	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/horror-girl/material0000_diffuse.png.meta	3009	ca51e40f791c3236f73e3343d4e2ef85a34e28beb9b1d0147885ad8de7f19901				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/horror-girl/material0002_diffuse.png	67665	fcf40c615d50e95d689bd3778920aa26b2486adf5cb01caef96ed58332152e4e	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/horror-girl/material0002_diffuse.png.meta	3009	c4def1c03b6d5fc575ec19bd1c2188dd77dcdfec40a26a65f944875a6e382fe8				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/horror-girl/material0002_normal.png	48679	19fe7739e9c853c002ff06b1c35e0ebc683c18c2d3e9a5dfdd3ad54792a244ff	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/horror-girl/material0002_normal.png.meta	3009	72084d48ed536b1cb43bb3a67f0bfb28e5b210e91611a87d20e69a6b69e5f8b5				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/horror-girl/material0003_diffuse.png	1641508	7b7e80467a821a815e3199b51747b5f957a94b5269fc29652d96f333cd5e7458	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/horror-girl/material0003_diffuse.png.meta	3009	a36c77a64036df58d26abc463abd8dcde838d6e73710f98511dfa7c7ca938dfb				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/horror-girl/material0003_normal.png	2413633	3f057026accf95ff83ab0aae26a55399c9b552490afc0c19a4957182a58aca4a	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/horror-girl/material0003_normal.png.meta	3009	4c2781d59cc071a5835d1275f568b2c0bae33782866908172259600a13155342				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/horror-girl/material0004_diffuse.png	160374	d69404904c915d09f2c06fe06f3ba2f362db0c3bc30b29a0c3a8ee8e7e80394a	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/horror-girl/material0004_diffuse.png.meta	3009	40d5c805609a99f58c91ab76e44d9ca5650347c4d2d36c144fc7b9dabd63d064				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/horror-girl/material0005_diffuse.png	502389	046c0486ac1dd2d020936875ecd54391221014404a98a19780c375183d26adf1	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/horror-girl/material0005_diffuse.png.meta	3009	6db6f8623753801cd8da6651932176bb24447d7a8d4b0fa1857c90f7d7abb80f				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/horror-girl/material0005_normal.png	571735	0fcd4773d67e89802485d8963b10763f759013b871997138f40c5751750b0e29	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/horror-girl/material0005_normal.png.meta	3009	1bee538c7e82681a161d302b270c34f0a9ac43b94ae69791aeb5cbf9fc544b8c				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/horror-girl/material0006_diffuse.png	714338	92bbbe5e61e1c85dcd0e35ad1448ab2e0cae38f0c89bf0dcba85895a489771a7	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/horror-girl/material0006_diffuse.png.meta	3009	f9c8fc45f4dc0031b380186f31a1da7585d97da39d73513f3da46eaadf581a38				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/horror-girl/material0006_normal.png	810006	aabdb357ed070ec7180d7fe5dc7521f025367c817a5de8e9e8343d1e4ab652bc	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/horror-girl/material0006_normal.png.meta	3009	546f55f65f13ea3fb85b67530349fcc503f3b6eb4d7aed63fe35a57587e3f888				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/horror-girl/material0008_diffuse.png	182422	6f3c903a6b0180655f9bcb1608d48154f4edc837a5e84ef335673b7242b2aa34	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/horror-girl/material0008_diffuse.png.meta	3009	4f1cbf173f274d28ec73b8119d1b1fb17dad29eacfa1bee0d018eb50deb3b1b6				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/horror-girl/model.fbx	1889324	8f1c89d8f19fb476b54ddc503b6e946f48136abce57539cd16f04499789715fe	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/horror-girl/model.fbx.meta	2891	88497baccd8747eb15df4b993b5f02790a9fef95d83ac54d951bca00b3abb5b8				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/horrormask.meta	172	44c7ec08b164cc71703100c5119792a0f6fc79c48200fd6c285b3959fb3b3a0c				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/horrormask/model.fbx	2009004	bbf992c49f5b9bc6d879409a6f52e0e4a7a5f0903c1e05555c8cf2dca841d66d	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/horrormask/model.fbx.meta	2891	49b1e8c3406a3b11e48dca2e02577dc69c975a8034e63461534ffb74f3048b25				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/horrormask/None_albedo.jpg	3616348	75279df5c8562ce50e2ed10b8852b5b6646d30eff3966f906e613076ca5ec464	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/horrormask/None_albedo.jpg.meta	3009	66750826c26243b40d7dad17efe843b00216feccc0cedde810e81ed02bdf1443				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/horrormask/None_normal.png	26731414	896cf8d6649b2b1df79ffa4cb5c5bebb5768515746e1f8d14cca0b47824063ea	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/horrormask/None_normal.png.meta	3009	fc1de1150682c7caa2b21bb6e8b58a5fc7a304ef619d6e5692afa46d62c60b30				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/hospital-door-old-free.meta	172	b03b45035c56c28d40756a6d0e656978d9ffa3047956f732f80c99616740293d				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/hospital-door-old-free/HospitalDoorV2_Material.001_BaseColor.png	7323264	aebb32e8ec926bb795b2ed687e7b3b1782a21070b542d70d2b3204e22b5957e4	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/hospital-door-old-free/HospitalDoorV2_Material.001_BaseColor.png.meta	3009	b803949d64749303be77a47df1f929b041ed2c123a32850cdf6b9b588bc7d782				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/hospital-door-old-free/HospitalDoorV2_Material.001_Metallic.png	964413	d975f99698dcbb4e087b42b5ee9a276c2cdd4c193d66cae818dd57d206c88115				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/hospital-door-old-free/HospitalDoorV2_Material.001_Metallic.png.meta	3009	fc6bfd7c018ad49f25a06e85f4827af50cbad9ed438e7986ee0b7e96f0764e62				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/hospital-door-old-free/HospitalDoorV2_Material.001_Normal.png	6509235	49e3aa33f0255403b922dcf82be64b15b20c68a95c15c8ab62a72a01fdbe79f0	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/hospital-door-old-free/HospitalDoorV2_Material.001_Normal.png.meta	3009	32e839fe66daa26d11276973812647bd31693929a3cca8b7af95580351274dc6				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/hospital-door-old-free/HospitalDoorV2_Material.001_Opacity.png	58646	7fdecc144e7d6b718486308270b363a42e723b7e48185c5da8fe3a0c70522bad				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/hospital-door-old-free/HospitalDoorV2_Material.001_Opacity.png.meta	3009	483d94f238d12773c81138f53239b70a4aa2b4b28c31d9deb085c95bdbe3a3b4				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/hospital-door-old-free/HospitalDoorV2_Material.001_Roughness.png	4351882	84423b64ccdaee8c599dd58b0d7959dcf31f46d48e2d96c1ac752d7ed76e4871				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/hospital-door-old-free/HospitalDoorV2_Material.001_Roughness.png.meta	3009	797937ff611e72d36c74d4043eba6967c0eca54e94770f87ca85c6b18c6bb8c5				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/hospital-door-old-free/leaf.fbx	182172	e4e7a7054c756479dcf49ae12c7a78a22202b5ba67896242c0143c867a8476be	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/hospital-door-old-free/leaf.fbx.meta	2891	1a8ce9108e655b33db94f758f380d5cd6f287265ae7b5bc33687b11717ccbd56				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/hospital-door-old-free/model.fbx	19670572	3c7921794132f21396a73f6bd43af0ebffa8bf077dc942e36c990089e8cba64f				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/hospital-door-old-free/model.fbx.meta	2891	a93f96035afac16c0f0e37707d33d0c98f9d0f7bda8dd8c81f4d24cc7a1d720a				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/hospital-stuff.meta	172	1691859566018812a1b8908030cddd612ccdfb8d390de33e542d06d69c3aad2a				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/hospital-stuff/model.fbx	108716	ed957ad9d9767e1bdec6eebaa91c4757b42ed8663b060747189a1eb0fcfb167a	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/hospital-stuff/model.fbx.meta	2891	d43c467da8e2b50262c8050bbb089a7f43fdbeae5dbc788cc80f87cea8162554				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/hospital-stuff/patient.fbx	175916	8cefff61e1fd10050e808d6512a4df7d33ece851041224c567ae51246d215e11				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/hospital-stuff/patient.fbx.meta	2891	dc823d9ce4d9d2c0452d83d0a4323cee407b063d2ba7fe2b33b7c89be776f79d				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/medical-cart.meta	172	aca4eb6fe6d0777a5a55687e34f9b31f21254bb1caf1d675044144d09c545933				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/medical-cart/MedicalCart_low_lambert1_BaseColor.tga.png	1863931	fdc544d95cc7cf1251a6224cebc00eb0f20bc02aa394d074451ef78d1fbe7717	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/medical-cart/MedicalCart_low_lambert1_BaseColor.tga.png.meta	3009	7f02b3de776c213c023f26bb330494e1e5509b8932f15784aa3d502dce486649				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/medical-cart/MedicalCart_low_lambert1_Metallic.tga.png	510953	4493ba793813981c530fd2856b95107da574eeda2afb789c9f17bdf2565aa36e				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/medical-cart/MedicalCart_low_lambert1_Metallic.tga.png.meta	3009	d3a6c93f5f35df01455bdf8a7fb386468dc04d3b66313ef5325d9c9d2ec5dad5				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/medical-cart/MedicalCart_low_lambert1_Normal.tga.png	1431916	f2bc5e4273c3c11522cb881b032a7cc35e20cf7b575d42770452d1c80e06be27	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/medical-cart/MedicalCart_low_lambert1_Normal.tga.png.meta	3009	bca7c1c51f06f7f20edc8bf54778e5374d58e451e24a387e57d13c09eaa16108				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/medical-cart/MedicalCart_low_lambert1_Roughness.tga.png	1930033	80c1396a9014ef85f83b7c394f142f5d190db8beda56c411b6302a060cd8420d				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/medical-cart/MedicalCart_low_lambert1_Roughness.tga.png.meta	3009	3a95e8b56658093ad1651b1594caa906a3df276567b022593afa07fc93cf4316				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/medical-cart/model.fbx	923392	736d78e6613bb864cb5c469aafd9f02bade60b3476ef74b8cf3431e2be432d1b	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/medical-cart/model.fbx.meta	2891	803fad4b527dc7d22a9f80f6a593699c9ec76102a00b41546eb64bbea4902e90				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/murder-the-clown-jumpscare.meta	172	b5ef82d59c9cd410a9771551518b7743d09598ad2768a495feaf6268d78b2d75				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/murder-the-clown-jumpscare/Clown_DFS.png	2464211	b9140e6b15eafa7657c5698742b2ebf13210a2b9ed4f2374e65f4e968805f032	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/murder-the-clown-jumpscare/Clown_DFS.png.meta	3009	406dcea6ce3dda8c5077bee5dbcd38a7ec4061693c8d9d48391d55e0c41d7e6e				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/murder-the-clown-jumpscare/murder_the_clown_jumpscare.fbx	1517072	daa28f26036013256d41c17f5be5484ff991131dea16dc8e8a9f71a84e583f0a	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/murder-the-clown-jumpscare/murder_the_clown_jumpscare.fbx.meta	2891	ad714752a9657b3ef81eb23ddbadbae2f1f6ccce436bd52308f47a9cfe720aa2				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/murder-the-clown-jumpscare/SustoTV.controller	2040	9377547629ca84a9ca1b8e4d7b841dfd917b2791350545e57a496f3fd4978ad2	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/murder-the-clown-jumpscare/SustoTV.controller.meta	188	272d2ba74d9bc18932c4e8c082f36351e27852f34feb5e3d0e3d277ab6b3fa33				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/nathan-animated-003-walking-3d-man.meta	172	6b1fcc151aaa51faa77263f3b30153f9ea8941a3025bf619cd7811e06968cfef				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/nathan-animated-003-walking-3d-man/Caminhada.anim	673790	0e5f0d159a1b416166405a62fce41db2d89f0ec6d5fa9fe1f2c5c8bdd43ee373	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/nathan-animated-003-walking-3d-man/Caminhada.anim.meta	188	f275eef724a40fed74e71b6b80f5c160bc30241e9de779b65a40847ac045af4d				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/nathan-animated-003-walking-3d-man/Caminhada.controller	2025	1fa027d2709a573f9b455fe9ce8aa55335a54cb097edd213c8c4d508d02e0cf5	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/nathan-animated-003-walking-3d-man/Caminhada.controller.meta	188	953fce1be80d321ddbc43099972e4dd20adc441ae5c36a36e8eaba9072ea18de				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/nathan-animated-003-walking-3d-man/model.fbx	24692640	9a764c9a39e12d981eee3a489e4816adb18f5eb42a7f78d3b3fbd665528411b2	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/nathan-animated-003-walking-3d-man/model.fbx.meta	2891	2e8ba50fad1a695f1e121cfdd97ffb89f0964a27e82ef25111ec225195df639f				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/nathan-animated-003-walking-3d-man/rp_nathan_animated_003_dif.jpeg	19091890	44969ad705e97138a283bc7f666dc8392ba1ca8cdcf8db01dcd2d81a014c9e52	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/nathan-animated-003-walking-3d-man/rp_nathan_animated_003_dif.jpeg.meta	3009	34d7775d66c38f6a94887e73b74a68f380a6f7bf49dc04bce030d4c2b1005c2f				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/vintage-wheelchair.meta	172	91e11ec341ce6524d29597cf2b7bd5092afd79ff07e41139b852617381989a1d				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/vintage-wheelchair/model.fbx	402156	1bbcc814bd6ed550a55584de788bb53529115a2e8f5359d771605a4d87ed9291	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/vintage-wheelchair/model.fbx.meta	2891	e0d8a0e5d171a1d6d91dfbf3d1cad47e4051b7243900b3437a2b1918d3ec67df				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/vintage-wheelchair/wheelchair_old_Albedo.png	5560469	47277f22a41427c432f79d3ae828e49638b6b2c31a33f25c489112ef42ac1c11	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/vintage-wheelchair/wheelchair_old_Albedo.png.meta	3009	92d40a5f1469370524e82d15541af96c5978e890b88175ff7eccd219ee525753				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/vintage-wheelchair/wheelchair_old_MetallicSmoothness.png	1428717	8bc71433725cbc3670f3751d836a8c704a34a21a4f483d32b3f9f109b4212c3c	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/vintage-wheelchair/wheelchair_old_MetallicSmoothness.png.meta	3009	01820838542a8fdabe2682594ac66cf4546a03b896cd69de4979bfd5f7ab3954				ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/vintage-wheelchair/wheelchair_old_Normal.png	4968758	bce6fda30a8309e4548d7fe2f6bd41610b4b05aa924a568b796931b80220f5d5	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Freeprops/vintage-wheelchair/wheelchair_old_Normal.png.meta	3009	0a97d1d0e5c5c28f529cf97f6919deea49862f637006a7c68570ae300e451a73				ZIP — projeto Unity
+Assets/Quarto13Store/Quarto13_AssetStore.unity	2603031	381ca947669e495b7afb2fd6aee814e4288c515b8591f4c377b6e2e3c5d9b742	sim		sim	ZIP — projeto Unity
+Assets/Quarto13Store/Quarto13_AssetStore.unity.meta	155	4420fd79118f9a05aa0b25866d7ea35a9beeb08e69af4e4196f42ebcbc1d7539				ZIP — projeto Unity
+Assets/Quarto13Store/Quarto13_AssetStore_Preview.unity	2600688	41c72d8e234e74375f15788322c9392eca29d6b29dddf4174d366c5bc7bcf49a		sim		ZIP — projeto Unity
+Assets/Quarto13Store/Quarto13_AssetStore_Preview.unity.meta	155	169345afd4c31dc0cff64dab41e546cde5f34145507d74c5178a65db3eb65250				ZIP — projeto Unity
+Assets/Quarto13Store/Slots.meta	172	70bb0310cd5db28738a2bf49fc972fb5a342f2f500173b44cd7eb2cbab71adbc				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/Acabamento_Azulejo_0.76x0.55.mat	3967	becd7c9d19a4a2d764e9448072e7dacba867e51e9988e83349b52dd7ab9bec54	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Slots/Acabamento_Azulejo_0.76x0.55.mat.meta	188	10549d07f38dcd471bcadc4807d26b6f84b78423b3c1f90cf4fdf6790a9e4aa1				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/Acabamento_Azulejo_3.12x0.55.mat	3964	9863541977cbeda1113b3841d3bb44e4c2bc9fd3e7a4a88e36867647265db7e2	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Slots/Acabamento_Azulejo_3.12x0.55.mat.meta	188	92bc5b2dd74b17f722963248fc7689a4029e2c863663efd01475a389b0c9808f				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/Acabamento_Azulejo_3.51x0.55.mat	3966	dbefb747e1250fbb67b5d30c1fb5340c3f1dadcfaf6455e54c9e2f754e0d89bc	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Slots/Acabamento_Azulejo_3.51x0.55.mat.meta	188	f5459f6cc67c23c5e252140895b8a49dde2216a014be412d3aebba3353c4a0ce				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/Acabamento_Azulejo_4.06x0.55.mat	3964	95c634d5dc59c03f3780c6b60cbd81a674d1c43626a40f187bc46519f17220d1	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Slots/Acabamento_Azulejo_4.06x0.55.mat.meta	188	23d04fe6430e7e9ccb82253eaaddd107e0a323302c577376a9e2e3d24fe11987				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/Acabamento_Azulejo_4.62x0.55.mat	3966	f93f75750a58e88b588ed5bb75a6a38c44f5de4d442f1d799f3595f33587844a	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Slots/Acabamento_Azulejo_4.62x0.55.mat.meta	188	d02f92b6f00a00ffed1eca23cb4f1f15b7986387c1cb5c7876976ad7f6761155				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/Acabamento_Azulejo_4.79x0.55.mat	3964	bf0bea595dd07a70a70aff7922e1a03a0238e6eb1f73141f21bedfc2dbb0d7d8	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Slots/Acabamento_Azulejo_4.79x0.55.mat.meta	188	416e3108cd3c1e7f3c6d25036dba280e36a49e1d89d30366374623c4f5094d80				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/Acabamento_Azulejo_5.31x0.55.mat	3967	d0aacbcaee5d3cbe7ed1f420990d03aef6cc5e48d8408999776b7c2d1c03f39c	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Slots/Acabamento_Azulejo_5.31x0.55.mat.meta	188	6405c56f518574cace3a5b6e6133ad76333f3c7a8bec9c660f1c1bb69ebe6edc				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/Acabamento_Azulejo_5.42x0.59.mat	3962	53f1f7d631ac376ecf151b6b66cf7f122fbe86a00235a1530ef8af3a18bbf03c	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Slots/Acabamento_Azulejo_5.42x0.59.mat.meta	188	64eccb935630e53c156b08d870700ea3bfe3d32172e1e8bc06cb85058d3c62c1				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/Acabamento_Azulejo_7.39x0.55.mat	3966	2610513773e4db8b50a8d940433ef76a098b2be54965e2f3f9ce9218b6b81746				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/Acabamento_Azulejo_7.39x0.55.mat.meta	188	ad51e71dd45cdde7d4d6cbae958cf3f90168f14e430a942968f27990d26033f9				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/Acabamento_Reboco_0.38x1.01.mat	3965	d4be4b604082679527eb824db43066d5847ae891d470bb9d1355f9b20715841c	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Slots/Acabamento_Reboco_0.38x1.01.mat.meta	188	7d6bea530f706673e41b7b7dba54e3733a043b9e7ad383f0b9de67c7d8e6cdc2				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/Acabamento_Reboco_0.76x1.12.mat	3963	591c24edbf6f5a8f79d864b4afe483816d961f226a05bb67db0125e35a11d9f4	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Slots/Acabamento_Reboco_0.76x1.12.mat.meta	188	7a8ac7010462a1803f7348a717095e2353b4f08ba2c1f2d92cbb81c7904c3ff8				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/Acabamento_Reboco_3.12x1.12.mat	3962	80351ecb88720e8b2ce900f113bc45d9f2e59f24a67aa9c24b57a65152eef348	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Slots/Acabamento_Reboco_3.12x1.12.mat.meta	188	c47ccc7dca66c9e5f22fe705cdc21ee0e161bbed08db5d8e690e32bbe2fa2d95				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/Acabamento_Reboco_3.51x1.12.mat	3964	c43f97ef455791836edbcda95cb6a6e8b026f6cd33edff6f8612e6f391509c24	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Slots/Acabamento_Reboco_3.51x1.12.mat.meta	188	acc71f0a2a1352a312f5d732c715484f34217b05a59ae2efb2bfee2ece594aee				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/Acabamento_Reboco_4.06x1.12.mat	3961	948d867ad03e4e95a5929c32a96645b692528bb3fb68a07902c271c2b9c47791	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Slots/Acabamento_Reboco_4.06x1.12.mat.meta	188	e3788c7cf9741f7482ecbc405aeaf2ae5c87de720ef1a39204f55431ee530f68				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/Acabamento_Reboco_4.62x1.12.mat	3964	a2340c11a1ce25e17325eb351e71be48197637e06da0f7da3b9e52f9f601d642	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Slots/Acabamento_Reboco_4.62x1.12.mat.meta	188	69a57b6213682a0426cea982f4007ba9c56f8246a49eb8fb420acf5db042aa37				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/Acabamento_Reboco_4.79x1.12.mat	3962	13541b0155052aa7697a8b6c04478df87f9e21765f6a04e3ee7e4f2a618db0d0	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Slots/Acabamento_Reboco_4.79x1.12.mat.meta	188	5f486a797252ae1312872d502dc368dabe95c8b33be45d80621b0772dcd10f11				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/Acabamento_Reboco_5.31x1.12.mat	3964	f5bbeb2eb66abde1b50596a8c4cb36f74f08499347e45a25144c9cd7ed7256fe	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Slots/Acabamento_Reboco_5.31x1.12.mat.meta	188	c13df30abdb8982c3366b15dc076013f2007c60b78d723c5f8b99b024e234a24				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/Acabamento_Reboco_7.39x1.12.mat	3964	861d5b93ec97538079cace7fb6c76f0fa79f952de6225750fb6e366b5780632b				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/Acabamento_Reboco_7.39x1.12.mat.meta	188	3ca4acdcf8be64bddb56a17e3eab02615f3e8f37f11dbc4051da33e2c41814c6				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/Acabamento_Terrazzo_1.43x17.50.mat	3956	1d53f77f5c5b326658de94fe3929fece5aeba9839ac6ce94690fa10d29530c65	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Slots/Acabamento_Terrazzo_1.43x17.50.mat.meta	188	1a1eb3981bac5c5adff259e3d9d2e5f19268dcea0632c6c0c8d764f0978b6dde				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/Acabamento_Terrazzo_1.60x1.65.mat	3956	5ebfccd4a249d95776b995ca91ee53501cce7e2c9073d9e6cb6d26b32ba2eb51	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Slots/Acabamento_Terrazzo_1.60x1.65.mat.meta	188	08a677ad49ad6ae70a9a519f5acad9df51487bbb448ac9b7fd4171800eb64368				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/Acabamento_Terrazzo_3.29x4.08.mat	3962	abddd9b7b6685818deeb2278a0a91053b1a7a98a6e390fe0c5f6d152ccd4d902	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Slots/Acabamento_Terrazzo_3.29x4.08.mat.meta	188	7647ea777c1c515daad27045aef049a336cd9a324b111758cd3baa45bfee8350				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/ArmarioIndustrial.prefab	3909	5b65feec2aa2fd53d66b68a7a5838b65f739857b00e5eeb3ae17235a5bf72e4c				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/ArmarioIndustrial.prefab.meta	154	8fd54d2571f913d6735fd56389f2921cfd4bad75923ed26b4b0d31b2122431bf				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/ArmarioIndustrialAcabamento.mat	3995	b8827492f3d3530c8f52c2d2097e61d5ed2e3aa591f3691d3f46642d43975543	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Slots/ArmarioIndustrialAcabamento.mat.meta	188	0d3f6d5b5192b701ff25654cecb3714a71cc2bf21c3b1caf35ce4ef3f1b3551d				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/ArmarioPediatria.prefab	3859	47e40577d5e9cabe48b609eb7e3e83f74c8ff47411953abc410cb3f6dccfe2f2				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/ArmarioPediatria.prefab.meta	154	1d9ffd3f6cef67efa7330a31cf99e8d3b38fb4538d33bd95ccd0c9bd3fa6f75a				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/ArmarioPediatriaAcabamento.mat	3996	9ad902ba259bd4641f23fe99b4ea86458db964841c4954c61e4b1b9e10a2d45a	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Slots/ArmarioPediatriaAcabamento.mat.meta	188	8096ce12aeb1ffc948d6d920b1b3709aa5d7c155d26d9d20a0d4e0671f029615				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/BanheiraSanitario.prefab	4332	e79c279ec9cb2692af6009ce60d5be9cf85eb233986adccfa657795d78967c7b				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/BanheiraSanitario.prefab.meta	154	65b205b69d9405267c6b05fa45a159e800f2cb5c220cfd4af77647beeb63a2b2				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/BanheiraSanitarioAcabamento.mat	4079	daf80c8d209106e0d72f716de64f81bccfbeb9b8a157f1741f172ccd5730f2de	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Slots/BanheiraSanitarioAcabamento.mat.meta	188	a7371951b77c0518773542e44a323d5817ac998766ce675e4c6f1cde49c3c092				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/CadeiraPediatria.prefab	3855	5385c89ef934b7b78edb2a40ccb60ded24871da4c037ef40b2ac04b7a7ddd84a				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/CadeiraPediatria.prefab.meta	154	cdce1d8aede937e843e4ff79eee44f9eb0efdfb2dff8395398534daabeff8ce1				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/CadeiraPediatriaAcabamento.mat	3997	fcc4a42be5b36dc163186ab67cfe831dedde5b59112f6af42439d2e6b2f59d8b	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Slots/CadeiraPediatriaAcabamento.mat.meta	188	082357a2638f4a3a51c53ff2fec23f89f2c1525fb808ac3a2b761f08d300f08a				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/CaixaEletrica.prefab	3691	0fd44414e0b152b6fd33175a1c5fd1910b19b0b7e6a4dac36a8ca520e68d70ec				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/CaixaEletrica.prefab.meta	154	1b413cbee61cae758d760bf64f28634857177d397415954ffb541fd4fb1dcd1a				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/CaixaEletricaAcabamento.mat	3994	ea9a36987dce761978c49f76bad4c020761a1b3026ae9673a21748e30e47ba27	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Slots/CaixaEletricaAcabamento.mat.meta	188	c6239421f07abd890848ce36bc861c6fa168e7aaff04edf82831332ed8c6251e				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/CaixaMedica.prefab	3563	2f41cdf6e17c2f8b37d9b1d709ef06459feb7995f2041d6b407efd19dc88c49e				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/CaixaMedica.prefab.meta	154	b556ac86b3f53439cc49dfcda8400bfd848dc5458509be62cdca5bb7a244e700				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/Cama.prefab	3585	46a6559ee7abb8e21c2c65b9e6f1e5fb6bcd632a0e6a118c6285ff101ad20dec				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/Cama.prefab.meta	154	8ddb4947c4b0869a7dbaeb5d5d3745235ef4587c8886f8c8f0b047e4fc9ba2d5				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/CorpoNecroPele.mat	3985	977879983aa4eadb99f6137b238d6cfb187fbbb0cb912c6de647fee05fb82af1	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Slots/CorpoNecroPele.mat.meta	188	67babf328164abf66f35885a2c5ec7e6c395303f985948752869b00cd626ad74				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/EntulhoIndustrial.prefab	3696	f1852b53fa29154bf5e7b7b0cf17d0579da855f10c07c6d1555ddf6bdf0aba86				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/EntulhoIndustrial.prefab.meta	154	8fa179e0981b649bec62e787f89bf4df22cd9c6f4046f017d5fa46fb1b57fa63				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/EntulhoIndustrialAcabamento.mat	3997	3d7c5d1a90e8b44dbfe9b84eff3b01766bc69c65a9e3ebe965b4b4f9483c3409	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Slots/EntulhoIndustrialAcabamento.mat.meta	188	fbe4009461b2ad7b870db89804557a9a147b55e00cbeeed2d953d2539e98e32f				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/ForroCaido.prefab	4095	152593ec5c1742585c9d7e193884485fbdef8f1bfa39a521cecb6b28306cfb13				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/ForroCaido.prefab.meta	154	abc0fe77793dac3c2449044eeb454451937ed67b1e8a490ef464ec30a89b60b6				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/ForroCaidoAcabamento.mat	3990	8f465424733962105a366ddd298cb9479aea9ce0af5d9f839d88cb9f115d8a23	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Slots/ForroCaidoAcabamento.mat.meta	188	ff54af17fe0b83a3c829cd314bfcb97d2f7e76538c775d12ba122eb292bd6b2a				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/ForroCaidoReboco.mat	3987	77dbe0db085360760c46f1a7cd6eecbe5f03f8a30a3793adffd0825a504ba7ee	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Slots/ForroCaidoReboco.mat.meta	188	009ea7ef723a42ef5ebdaf2e53bef3f7c28817fe67856e180c7e5971604bc8b0				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/Luminaria.prefab	3435	66ec97497583f23379f9248de1d7f61bd8ac95ec33a591b2029256df66dbfe35				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/Luminaria.prefab.meta	154	e95da74efdc7de91324aab482b5b64f8fd9c32e1c0c2accf5f24f27214f0b609				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/MacaNecro.prefab	5311	266df63c1b30e4fb7b89f16cd7d210cdafe5759c6afc351861bcac7a744bdc22				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/MacaNecro.prefab.meta	154	71c4f0d5d4cab9ccf3d217571e01014863f6f63a8c21ab1b405919ef901a9a12				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/MacaNecroAcabamento.mat	4072	133829e91e680cd76917d6a6f042e1fcb8f852b1ff44df667af5218d9679d963	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Slots/MacaNecroAcabamento.mat.meta	188	e0e1157df8d90affe30a639119acbfa17272441e1dd63f2266f3bbfb890af771				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/Manequim.prefab	3675	34fad55810b6ed51774658ceb9d07b87802bffe514e0f2e4d0c71e7111a1deaf				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/Manequim.prefab.meta	154	e75506327ccedff073de03b255c2dd224f8315997f402fd767cd470fee468781				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/ManequimPele.mat	3983	908f39cd1474df2fb2bee41c8d6fbc32a4f1a1c857ce0a7abf20452bfb063fbd				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/ManequimPele.mat.meta	188	d28ab1f593321916a0303e12af0915e6b84192105ae4f30e75d4c28393c23523				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/Mutante.prefab	3852	a97bb1db052b922f86d19aded3add7b310dd75cc89b0febad1a8c3067fe74b45				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/Mutante.prefab.meta	154	0849ac76b9a34b37ae3040bfe6220006ed0119ab65d3aaa6382494c22b1d4d1a				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/MutantePele.mat	3980	dc9891872d9d9229e63fa6a6e90ddd63605512e7d04be2fe6c6409fccf887a85				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/MutantePele.mat.meta	188	2682f695dce2cd9c02643d0495cc6adb10a551b5e2aa67590726cc8a0b7a6363				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/PacienteQuarto13.prefab	3880	f18d16893b4a92c77dc79ab6f750eed633f338975e700d3fdec2896c9b6a72fa				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/PacienteQuarto13.prefab.meta	154	140a383ec9e0569b31b0417bd83efa2aa6bde953928d9b13ecf9a47a9683d6ae				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/Palhaco.prefab	4829	ead051e04f8627ff529b47d46dec205a013b26ae418d5728cfb15b540f5f3081				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/Palhaco.prefab.meta	154	a6ed61508e00c693d46e61ee66b1c696f7a135d671dbcacaf7cd6f8ecb112596				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/PalhacoAtaque.controller	2036	7b6d91bda6c512bff598bfddf260c2c388e80a1ef2bf7c542e41e28111bf4b34	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Slots/PalhacoAtaque.controller.meta	188	e4d9d3922111d0a55c9b6602c20b0172a7f4c478e29d2be61ff966fb3d5c5275				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/PalhacoDentes.mat	3829	ae83833865f3abb75e8cd76ff86847108509d12030aa1081e4fdc107e21392a7	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Slots/PalhacoDentes.mat.meta	188	957e1b684016a319c2c7a636506d068baf467eeee0783b89002505eb9abd06f1				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/PalhacoPele.mat	3982	825b86c29e298200e897ff660f1122bfb815f1bbedc3f1aca139ee17f869597b	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Slots/PalhacoPele.mat.meta	188	285f1b979e01cb9396ce4b5cb48d334f22935570c3d97f52a35fce8e0506b599				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/PiaSanitario.prefab	4318	e7f27a2a9ce4b1083e57b5eff18e45fbe1af9c107db824a2f5fdab42867b2d89				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/PiaSanitario.prefab.meta	154	08e150b2518351b3fa2df50a57a40d8469f339e7d9cf55ec6eb6c7cab6dbde90				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/PiaSanitarioAcabamento.mat	4075	e784a801779ecd58a05005290515c2ea5bd27e4a9cfcd7859d69bddcde64ed57	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Slots/PiaSanitarioAcabamento.mat.meta	188	8af73bbbf8535ff7dbd52d9cfcfbddc9c15d3bd15846aa21e753d144f6916ba5				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/Porta.prefab	3555	e92043885d23118c4db8cd2e086fa0be54bde29dea026b8be201f4eed98b6c96				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/Porta.prefab.meta	154	a8463e193e2a1a51f630dc8799b3193eefc2ccaa41da5a810bd3160f15021459				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/PrateleiraSanitario.prefab	4094	c5bc85b5ce32762daa05c7daa18a4d7380cf307f91b23bb885254cb40daf7f7f				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/PrateleiraSanitario.prefab.meta	154	06d4122a1c88ba9821783f5f35860ce89e9e86c8e53af1f007780f305dc506e5				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/PrateleiraSanitarioAcabamento.mat	4081	424d84151361909b117018836aaafb01983ba814b12e03a6e504df6e132be000	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Slots/PrateleiraSanitarioAcabamento.mat.meta	188	42adbe5bf22d6c344bfe1634cdcf16f679a1ee994d23cffa297464ef827857db				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/Tensao.wav	441044	1fc708940ee4994a953ef0de169d4ad4093b3b41a5c210438b7da9425cac6171	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Slots/Tensao.wav.meta	485	99798126f019fa092ebf0983496c4fce737cec85a88da62c767fd02fda876032				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/VasoSanitario.prefab	4331	fe8478cf4904a1663e55cf7b4da6f5b49c73e060c0b07d38f56ec49e4ec6d762				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/VasoSanitario.prefab.meta	154	1ebba5323dc038ed16d8ec11d0a6a38ace9c10be07c93e4b57fde01ef9eaa2ba				ZIP — projeto Unity
+Assets/Quarto13Store/Slots/VasoSanitarioAcabamento.mat	4076	75a6c97e89c6a6ae7aaea3f1f84b1dc0530d6ee3dbc7e4592449818725dbb653	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Slots/VasoSanitarioAcabamento.mat.meta	188	dfc4a18f9a0259be1b81fdc15d90397b2f3d721b0ef7283f93202329414d6304				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors.meta	172	db64cf5c8243e9546ebfc6addddb8cf8c696e8d071d0cc07fb6c782892c73760				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack.meta	172	ceabd2ff891c79cd3aec6dbc3e68787023de73941a06562a42286e925379cffe				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack/Materials.meta	172	7c8dedf00e9b2c823a119907775d196e188a1d64927082c92e25e36bfec33249				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack/Materials/Bathtub.mat	2443	65701a5a02638e7bd3554322e82f7353b0cc8ebf30147cc13864a812c5281cee				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack/Materials/Bathtub.mat.meta	188	d92dd232ffed4ec1b736635cf63fda3391b1450f4a855388e14615d7823429a7				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack/Materials/Shelf.mat	2189	b57b1197dc06a164544144f81787b9598fab3cbebee4e7ceca12b6bfd6f2b149				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack/Materials/Shelf.mat.meta	188	eb917bc3ac8d3d34b03135cd348d6db6df4ea58a00be4066226520f958b653f2				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack/Materials/Sink.mat	2185	5587628b6817a8ee4879ee22af70038aa2139764473343b976f79b1a08e59b87				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack/Materials/Sink.mat.meta	188	c626a0a87f02d99ccececb8aa6d90fc0ad3467f5daabc714e785c1fc46de18ec				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack/Materials/Toilet.mat	2187	4b3960cee6a952a21e18da0ad23427fc41376c47da280eb7a19c9141529fa247				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack/Materials/Toilet.mat.meta	188	528ccd5ec7d6f70a40ed8ec3423841fff59b9be15f3f290ad3033b7cc1ee7180				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack/Meshes.meta	172	61b73e0838465ea494f53ad3ca01cb7b880efb4712153394703cfc021dd231c9				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack/Meshes/Bathtub.FBX	253568	6b862890eb863c1cb13ec56f188046d0b756260c349317a43cc9450272433cdf	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack/Meshes/Bathtub.FBX.meta	2612	4b7055ba85f9c8b26fd2b55105ade075b44330acc2462e4eac83f0dedb68faee				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack/Meshes/Shelf.FBX	109216	3c980589f51c591279d691b459e38c106672b4b3bfcb613600614cb2e84398dd	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack/Meshes/Shelf.FBX.meta	2491	7e0343dbdcdd7d527e41f6b52bb00dcc567fe91f309a22f6bb8416a50a816b71				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack/Meshes/Sink.FBX	205792	f5151d2ebadd7009ccbd075a5498e2a4c87e860464c36f7846f6e4651f9d4e3b	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack/Meshes/Sink.FBX.meta	2961	d8e8b768788bdc7f1bb8a6bc852954c07f9f2b9249e61b1e66f5babe66c9cc19				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack/Meshes/Toilet.FBX	205616	d2829085b619fdf9bbc06626553b08a6aea28c29031e501ef09baf46ee3d9b01	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack/Meshes/Toilet.FBX.meta	2542	cf17350d5f4dea325b4d987a32adba4796ef783677bda707b7c1c6e7e44d6bd2				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack/Prefabs.meta	172	3962414455296d640f69932e655499e37dfacd82e6952b94a2423823c36672b9				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack/Prefabs/Bathtub.prefab	7733	2ca3de4531d94f8d6ed6efc5d9e577b69d8b477574b1ef44b45d6acad0d2d034				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack/Prefabs/Bathtub.prefab.meta	190	604f249540761a2721b2feef79870b12dc3429942eca350bc2a3ac250f2605d3				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack/Prefabs/Shelf.prefab	5447	ca661f5230bbe56dd7f84a396004267d6ace9430e3891e054e9abed426a9a296				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack/Prefabs/Shelf.prefab.meta	190	83a26bbe02cec487d7355a212bd05bcc5f48999ae0996f0c308f6e8f64ce3708				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack/Prefabs/Sink.prefab	7710	9cde8fae893b761269e548fad69646ff5fb0fd34ef6874a8ff5353bbfa787831				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack/Prefabs/Sink.prefab.meta	190	70d9a4d0eb8e2573fafb7b02ca6f88fa41865ea62eb8ad4b55ded8c623a293ec				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack/Prefabs/Toilet.prefab	7684	06764b20f077e3ee90c56b0bace17c02d2a6ec87ec0c4c8f8c4441f0d634e59e				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack/Prefabs/Toilet.prefab.meta	190	b840b35bc721742f8b24be456e9e7a84a8d18897246c30c0f559c4126a68e6b6				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack/Textures.meta	172	b863bfd46e614014880bf8ffbe547c37b4af543582a38ac0cb773a1444a61eb4				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack/Textures/Bathtub.meta	172	f17a31e7301753c6e11ed278570d298bdb6de4a8ee93207d1024dfb0c8c38071				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack/Textures/Bathtub/Bathtub_DefaultMaterial_AlbedoTransparency.png	2304085	a40bafd560078d15eb12e075f69e84b3b8d3779536178e3da935c2f066141ba2	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack/Textures/Bathtub/Bathtub_DefaultMaterial_AlbedoTransparency.png.meta	2115	a6a9d8ed843c0569a554fc06ab88a13ddaf8f41cb87753e6a9df00728f5c814b				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack/Textures/Bathtub/Bathtub_DefaultMaterial_MetallicSmoothness.png	4082595	3eb44739b4970cd491d8f8523af3de26b86f9ce59bafdf73364ebe9f84e3c080	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack/Textures/Bathtub/Bathtub_DefaultMaterial_MetallicSmoothness.png.meta	3009	8f2eacbd8867b49705251800f746bfe81876d2cdba824d5425d30374b772eea8				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack/Textures/Bathtub/Bathtub_DefaultMaterial_Normal.png	2502365	dc075b2f9adf4ff73074dcdd1a96a23643af34b5565d6b11fc041434ab614407	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack/Textures/Bathtub/Bathtub_DefaultMaterial_Normal.png.meta	1831	d90a9174516c186eee3d2a92bdc7e2f6e06da55908fea8592db7389654e2fd80				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack/Textures/Shelf.meta	172	fd78c2780d29021303b081f33be88e215199ea39f41719956edb4413755a2690				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack/Textures/Shelf/Shelf_Material _61_AlbedoTransparency.png	5217448	5ad007e1d6d8e1cee42d4c0f3fecf152176968d7f96b889bf3dc3f756d07777e	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack/Textures/Shelf/Shelf_Material _61_AlbedoTransparency.png.meta	2115	a31ad87f726a6a6b4c1dfe93782f48d343a298bb5873c5cb49484514575d0cf3				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack/Textures/Shelf/Shelf_Material _61_MetallicSmoothness.png	38883	26b366b68bf3b8a8ece239f486b03d79e14854b4819b2f3b7d49c3adceab99ca	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack/Textures/Shelf/Shelf_Material _61_MetallicSmoothness.png.meta	3009	e7f4293a8e417e9b32a068ddd2da51587703113d66cf72f285941601edfa3da8				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack/Textures/Shelf/Shelf_Material _61_Normal.png	4685026	ab512ee63b56ffd464183d7b1afbd65980aa952157f000641d1c30d92d775c50	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack/Textures/Shelf/Shelf_Material _61_Normal.png.meta	1831	bc06e894e6d5d3c3df346226c74497afe620dbd5e2cee256d54133d7a22d1a77				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack/Textures/Sink.meta	172	83da42a12bc2c1ee1764365788494c342eddf8a47239e1ce775714008270fb98				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack/Textures/Sink/Sink_DefaultMaterial_AlbedoTransparency.png	5430629	de0b61473815a2887b903919a6481aad3f8db41aa40612585454cb2670b82ddd	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack/Textures/Sink/Sink_DefaultMaterial_AlbedoTransparency.png.meta	2115	20e696ffde15590836cbca67ebf8737eed64a5b51fef7c079e6d87ba85824b89				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack/Textures/Sink/Sink_DefaultMaterial_MetallicSmoothness.png	8197892	f7fe7a4a29da6221ef79e68883fb7d0411e3677e0bb63e156a8f2ed482de1734	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack/Textures/Sink/Sink_DefaultMaterial_MetallicSmoothness.png.meta	3009	9d774fa16262166b8ec67a17a17e8f0dd71e437d3c9d0bd94f8bdd29d5596d56				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack/Textures/Sink/Sink_DefaultMaterial_Normal.png	2831208	5ea3270321a852cb8f25ca39c33490794b25449eaa652a56e764b5345bcbc431	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack/Textures/Sink/Sink_DefaultMaterial_Normal.png.meta	1831	d494c21064abc6f12e090e934cfd0e969207290ac08332da203f7db1db61be09				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack/Textures/Toilet.meta	172	87a9475bcea733a73dc7cf9d81dd6032aa844cd61b85dcdb84fa8ff4670aac4c				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack/Textures/Toilet/Toilet_DefaultMaterial_AlbedoTransparency.png	3248202	2dc8bae7b671cd09ab6c818b0922b8a9b41f807bf07a01ffb29e9b4df80e3313	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack/Textures/Toilet/Toilet_DefaultMaterial_AlbedoTransparency.png.meta	2115	ab5edebf672786c0f9f757ab7334721085cc686733cfbef4abbf806493be865d				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack/Textures/Toilet/Toilet_DefaultMaterial_MetallicSmoothness.png	4289440	d2ead996baf5fe001e35697c08a5a9aa62b2916b72d52859a7e49a1b277a6cc7	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack/Textures/Toilet/Toilet_DefaultMaterial_MetallicSmoothness.png.meta	3009	8a5831307660e2357a253758192a04f1e91d50e959e798599b00cb90e3250eb8				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack/Textures/Toilet/Toilet_DefaultMaterial_Normal.png	2735943	17c34f1a44fc1c467d4e1ae8e6b9ce7b6967c45893c460ee0917e897ca778827	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/BathroomPack/Textures/Toilet/Toilet_DefaultMaterial_Normal.png.meta	1831	503c9ab7402fd6a93c22d2bb9e3fced7de1c7bf364acac43fdc257a3c5c8c292				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/DeadBody LITE.meta	172	8dfe4450456e200aa5a1359d22726bd52492666457a6cf0c78ab13d61a229ec1				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/DeadBody LITE/Materials.meta	172	76f702d5f7775bba15f2f3640b881053c8f31f1d5d5fd38242a12f4125f50367				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/DeadBody LITE/Materials/Bed.meta	172	0c4c1dc4ecd10fd5adcda1647b315a0d7262c2bff93d643cf488f6f1b2621630				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/DeadBody LITE/Materials/Bed/Bed_S1.mat	4011	f6559d2e89b02987caf8a289d58f1578ae714cdbb3e8549cb61853cc37d96f3b				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/DeadBody LITE/Materials/Bed/Bed_S1.mat.meta	188	05736725f94c0d8c8b23a8b072dd6aabc1b87415fbc7ca8e0216487d3ae182da				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/DeadBody LITE/Materials/Bed/Bed_S2.mat	3959	801832a3d44990d306b1b7ccc8086a095aff0757fd594489690bd801b0165677				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/DeadBody LITE/Materials/Bed/Bed_S2.mat.meta	188	0c6dcff69f0aa9d02a1ef1043beb962a9057d2546f2c3ee70f33305b801d3e35				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/DeadBody LITE/Materials/Bed/Bed_S4.mat	3960	0515900e2eb9347e7ac2561fa5e4edd33f5e4d330d823ea7ae0d4ecaa08083c1				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/DeadBody LITE/Materials/Bed/Bed_S4.mat.meta	188	5d66df8f1d21c23fa4867f508ac2db5f2628c6d1fba9edb48bd434418f50f8f5				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/DeadBody LITE/Materials/Bed/Bed_S5.mat	3960	a518c924281ae923a31e1f15435fb12b604285cdf6813148ef96b6fd70b98482				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/DeadBody LITE/Materials/Bed/Bed_S5.mat.meta	188	e2fceab154b64fced0218a9154a223421aa16cc302b79bdbd19e4fdb5809d3de				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/DeadBody LITE/Materials/Body.meta	172	3702b35143e2a785cdca563ca2920508a9820107f990c525c6889184ac2b17ce				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/DeadBody LITE/Materials/Body/Body 6.mat	3960	971f527c1ad3e4d7c6debb4f1e096394bce5d4812976752a2c201b6ed0e90e55				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/DeadBody LITE/Materials/Body/Body 6.mat.meta	188	d02694c69042a9a34d6c2ef178d046891ea51ad539e476e1191326894a3f4404				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/DeadBody LITE/Meshes.meta	172	57e3c3efed09e7ca1b84cbf64c20000d55bd60331d46494cbf9d5f4c1d9795db				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/DeadBody LITE/Meshes/Bdy.fbx	142224	d1a324ff978a412ed392373a57cdc8f3ed491849950a7e245db590404613d1cb	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/DeadBody LITE/Meshes/Bdy.fbx.meta	10938	95dc1f9fb4e2621715b695a3cff12153e291e11cc26f2e1d49acc2781944e16f				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/DeadBody LITE/Meshes/Bed.fbx	446987	e5c2a8154ef4b319beb2db444317adc3ba131834a16e7a34d72803235c1159ac	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/DeadBody LITE/Meshes/Bed.fbx.meta	2603	e62bcd42fc4b4b682d1154008b41e0c8a25350d7bbfcd5de6836a7d2ce5ed047				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/DeadBody LITE/Prefabs.meta	172	5ad5a2b7522677ab60030a574f23fd60fcdb384dce34f8d8a880d9a25d1bbf37				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/DeadBody LITE/Prefabs/Bed_&_Body.meta	172	422c8438eb463ae50c8198e7e9c97f0eef4c4b8469f310428fc68a0c0f062f09				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/DeadBody LITE/Prefabs/Bed_&_Body/Bed_Body (1).prefab	45220	0972e31da63ad4be26061daeffaaa930cf93b7d7c63c63ff7c632527a26740a0				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/DeadBody LITE/Prefabs/Bed_&_Body/Bed_Body (1).prefab.meta	154	4593ff4678499e9e6923f2b23628f59f41a9efbe11c04da8de0c09e8e94a6594				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/DeadBody LITE/Textures.meta	172	cba5885eb2c72a5f1374480992d587c4cb18acb38c0fcbed447c2e47ae8c3d85				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/DeadBody LITE/Textures/Bed.meta	172	219ca39b24c87363b8e6b23718dc5662c3ed057376cbee7cc3690ff91402f9f7				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/DeadBody LITE/Textures/Bed/S2.meta	172	23515f51945f5db423b00770758ad0e9652d5e0486996402da98ea2009b5dd32				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/DeadBody LITE/Textures/Bed/S2/Bed_Checker_AlbedoTransparency.png	4071912	2d78ba5f5ce106f78a555a4cb4a0b9f9831045aabaada0cb74f2ffe5f82a58a3	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/DeadBody LITE/Textures/Bed/S2/Bed_Checker_AlbedoTransparency.png.meta	2116	2f7617cb880455d395177cfd614fe8797d07148bcc70ca073fb2c2c3ff5aa9e1				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/DeadBody LITE/Textures/Bed/S2/Bed_Checker_MetallicSmoothness.png	2711135	3c786b2b3e892adf53fcd2a023cbe64fffec7992234791550ea60b9932eb0958	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/DeadBody LITE/Textures/Bed/S2/Bed_Checker_MetallicSmoothness.png.meta	3009	b745292a7d98f2ec2078f95e95e2e8c1391dc5e2357bfb39e42f7d0259478742				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/DeadBody LITE/Textures/Bed/S2/Bed_Checker_Normal.png	6399019	250f9d18fbd00ad95f1ce3cb6b437b586fe147835ed061223327b0664c1c7366	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/DeadBody LITE/Textures/Bed/S2/Bed_Checker_Normal.png.meta	2116	5d98017935d4c17531c93686d6fce876d89d53b60bcb13f27da61b3db3a08cd3				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/DeadBody LITE/Textures/Bed/S4.meta	172	37915003874d180da11fec0278783459c6505c14835b6f767dfdd3e502a840fc				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/DeadBody LITE/Textures/Bed/S4/Bed_Checker_AlbedoTransparency.png	5784525	8fee09d8f2f208ac522ecf60d61ccc94a8af6501431f5a315fc5f4d59e23985a				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/DeadBody LITE/Textures/Bed/S4/Bed_Checker_AlbedoTransparency.png.meta	2849	99e2af729dbddfd0d59f43f3854577c2b0869c7b27b8b867ef7c5f5bd95fad07				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/DeadBody LITE/Textures/Bed/S5.meta	172	998b4d7234b5ddd81df762fa677a0df6db17902c2ffb6734c8845b7cb92150e5				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/DeadBody LITE/Textures/Bed/S5/Bed_Checker_AlbedoTransparency.png	6509427	03b80a158c83df9ee0f03c52ab42e014b1948cfd90dc6a0d8974367f53441be1				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/DeadBody LITE/Textures/Bed/S5/Bed_Checker_AlbedoTransparency.png.meta	2849	3521b5bea95c4fa70cc80f773d739cff6014c654b62cdeb1dfaa7763aa827693				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/DeadBody LITE/Textures/Body.meta	172	397a4725576780d00d72cab4fcc5f48580aee5e502799745d7d148472799b993				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/DeadBody LITE/Textures/Body/S1.meta	172	bfbf9b7c181056175b23e097fbd7118045dc8dd36df052db4fc4b8ab55dadd0b				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/DeadBody LITE/Textures/Body/S1/Deadbody_DBody_MetallicSmoothness.png	1537964	198ad928bf5578a231338c4dc990d08c91fca0ddea13dfddb0d2bb6be77750e0				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/DeadBody LITE/Textures/Body/S1/Deadbody_DBody_MetallicSmoothness.png.meta	2849	6a25ec7f6b4bcdcebe526a806f3faef01ebdbd29f52f263bb07b6d2474c179fe				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/DeadBody LITE/Textures/Body/S1/Deadbody_DBody_Normal.png	4608022	4451afc7fd38f16f35342373401d1baa587b779d877722f22e99a573292ba7d5	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/DeadBody LITE/Textures/Body/S1/Deadbody_DBody_Normal.png.meta	2849	98a9d85bc76912f1970a2e3b513b9bc28d17a38267c479441b7891b2e0868651				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/DeadBody LITE/Textures/Body/S6.meta	172	48493e5a85fe55e1021227ca58a6d87054ee352ff38c4c4110351e8f74476539				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/DeadBody LITE/Textures/Body/S6/Deadbody_DBody_AlbedoTransparency.png	2500912	ce5c8f20549e309204be1f3c5f28e5de6ea8c26897ae5c365166929935b8cb62	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/DeadBody LITE/Textures/Body/S6/Deadbody_DBody_AlbedoTransparency.png.meta	2849	ba1121ca44cc3d1d579d64785de1a40190e9c0eebb9e0da2dea4d56b060552d3				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev.meta	172	6f5fadf1976c043c3a36594bdd31a81377b3039bb6c1bf050a59627d41ee5f3d				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack.meta	172	841c5ccd3f88c6b7405562b08bb675f147c8aa0e9faba25d8d00d9dcbafa8353				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Models.meta	172	e62ab504c09404de43b5cc9beb0556e75ef4ea868f8c5fd1de37141943f709d0				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Models/Materials.meta	172	2f3bace2081e40fc19d1871bf206035bc4c955428e39de89259187b213bf3b2d				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Models/Materials/Mat_Bed_Metal_01.mat	4035	8d0a51bb4cb0b49f523f7171603da07e6c665d6becb90524e5e956f59a8aedca	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Models/Materials/Mat_Bed_Metal_01.mat.meta	410	de0bb16f4bf6024dac3fa201ac81856e21e33575d8f6dca97999795cc8cf3f3f				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Models/Materials/Mat_Bed_Metal_01s.mat	4282	eb44463c8afe471840e1566dc6405b6cab46916dfe6b685b03cc772480deb17d	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Models/Materials/Mat_Bed_Metal_01s.mat.meta	411	1b912fb300a05568a5e3c5dc8d016e8ee761d7fb4307fcb2c8b85c633f900b59				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Models/Materials/Mat_Door_01.mat	4065	759ff8bfada42b9d826021ded2ddf92feee9aaebd1406e79a662fcb674f48f2a	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Models/Materials/Mat_Door_01.mat.meta	405	086a9e92c088b1e432509fd460c1314f4a013dfc9e8d5ff29ea050378f0c93ce				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Models/Materials/Mat_Door_01_G.mat	4856	e6cd5706181ef2a9b2f61c839b98a8085cb9de4a4343d9028057ff300db72aaa	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Models/Materials/Mat_Door_01_G.mat.meta	407	10d179878dbc50ae6049358ae61b43e1364fb25f656ec051bbcdc5e6a1316b2e				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Models/Materials/Mat_Lamp.mat	4120	a90a12900e945f45ac1caa9cef81d99b014dfdf05262b2bdc743b4c27fdc16cc	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Models/Materials/Mat_Lamp.mat.meta	402	b3da795b7512b77a304f96066f83ec508471ee44dfea2477df0ce8dfb9a513e5				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Models/Materials/Mat_Med_box_01.mat	4027	c81850a5126ee7f30dd6afacaa99e32e5d33b806d54cae87787437a22c873b97	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Models/Materials/Mat_Med_box_01.mat.meta	408	aff378d53736e12a4c590499fd92122819c7db01e7fa4e341ab8bf501a368342				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Models/SM_Bed_01.FBX	70176	c4f4f1004f23d288ab6aa689ec9a8a7378f266d0a4457be77b3b79be1aa68b3e	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Models/SM_Bed_01.FBX.meta	2784	7a9c5bc0085b715601a507dd0406ea7584bfeb304865881a25ca0fd9a31c8830				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Models/SM_Door_01.obj	53394	29839ee9917daca59e0e216f9e98d425a45970ccdfa45c37873af70a054c3625	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Models/SM_Door_01.obj.meta	2421	2ac92edf154f364cba3a29870648d4b4a3061e8bae7c0b4527d3ee40599c344a				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Models/SM_Lamp.obj	2449	cecf8e73fa30c0ff5e4320ae090913021cbcf4d0a07f1f764a802cb2c403d4e8	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Models/SM_Lamp.obj.meta	2167	13d1f86fe422ebaf183a35f6a6fae638d6e3842535e700643a9ed1fa39521464				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Models/SM_Med_box_01.FBX	27664	746e4e010553eaecb2d98e7e5398c84175f31e3b0ae256e82af9bed60b8737e9	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Models/SM_Med_box_01.FBX.meta	2185	c382d9a7333dc5075d8a496fae2a0ef6df19241da0f9adfa1a91b4b64c094011				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Prefab.meta	172	2231fee77ed97627c7c13b1d227c4cbf7955317e7c5358edaf9552f7ba978c23				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Prefab/P_Bed_01.prefab	2940	d72e2ab9387ce39d9796a82aacf35bc5d2d652c16aeda90405c866ffe713ef4d				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Prefab/P_Bed_01.prefab.meta	395	2961e945f2e7f61bc6ddb6294eac25055cdda679c3f49ac0b4b5af983a382132				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Prefab/P_Door_01_.prefab	7161	135862ebe7205db8a06bbc41ec721e5a6f6dfd9de093b6623bde11fc4989437a				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Prefab/P_Door_01_.prefab.meta	397	fe2d297c6b90258fec57d0ccb95a3edd991ec1104218b8a6374261781434be0d				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Prefab/P_Lamp.prefab	3236	eeb0040890d5318f4973596cccdab29105480f762d62847f32fa3e849350d675				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Prefab/P_Lamp.prefab.meta	393	bfbc474b2f6913d8ed5ceb68c4a466b77da7e22eaaaeb1594041aa7651e4039a				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Prefab/P_Med_box_01.prefab	3130	a8143367ed8f64d6c588a1c0ecb1181df761870a63d98638e5524ff0cd823ece				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Prefab/P_Med_box_01.prefab.meta	399	11eb407d2f7c6c48b53c1355b5561f250bcdd7bd226c1944be21bb21711c5a1f				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Textures.meta	172	1f45253de556ce931142b0e55a340ff2c8aea1fa2ed6516c9f748c26cd7259c4				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Textures/T_Bed_Metal_01.tga	16777260	bf4b1d3e5969826eb7757efbe2df3b456121a2988f833234326ccab10c1bcd78	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Textures/T_Bed_Metal_01.tga.meta	1695	723fcca47483b692084a378ce0e6f3babe3c2101cd23068e99754ec3812c8698				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Textures/T_Bed_Metal_01_M.psd	26035717	488dca78428396dca7b16b5553e1c8d837f60ed2707810b4e536e6225c9bda6d	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Textures/T_Bed_Metal_01_M.psd.meta	1697	4c6248bd41f6d8b13aeac3a620d0c6b22bf5882a0027887bc9b32db667db0522				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Textures/T_Bed_Metal_01_M.tga	16777260	fe08ef03d6066768af470b0c16c58095898828679d6dad9a61fddec449210c5f	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Textures/T_Bed_Metal_01_M.tga.meta	1697	224b65fb2952def9a4fcf2508b9e8d74034ac126e50516d8bc3ea4a99885ffa6				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Textures/T_Bed_Metal_01_N.tga	16777260	c33f42e98aae593e3504324ce9c103910d89f2ab9734c3d89399a60982144022	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Textures/T_Bed_Metal_01_N.tga.meta	1697	3c6b9a73dd77fa8b251ff9eff33770bf0e8fe00330b7bc9593fd20a035a9dcc1				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Textures/T_Door_01_A.tga	12582956	c61951b505f2ba1bf8a57bc0b9e2ee8bc3a64a61a3a5b553e32345be82c35c21	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Textures/T_Door_01_A.tga.meta	1692	b2c818ea44e809e37bf3ecea6ce702a7ef258b27cd033487e82463aae8f9278f				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Textures/T_Door_01_G.png	692192	63f8d6f9097fa11c7d8107c60ae385dbfddd04b4d690bb9adbd5fc683bc21384	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Textures/T_Door_01_G.png.meta	1692	c631a3d07e472e9712c2ab5f43655ab51f0ef46cd4d31d57f73d9623ebc734e3				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Textures/T_Door_01_G_N.png	639210	a1d907c0cc353a4e8d8ff2f05e8a865862c12f984a5fd404a559946976d5af0f	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Textures/T_Door_01_G_N.png.meta	1694	e914bf80e15bdc23aa9a4ec38df936a24c4681b492a05555b06e94ed44f28475				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Textures/T_Door_01_MR.tga	16777260	eac7b2c7ca8906252c8de72477e9944c0cabb42b70d7fef3529e50e673f4a686	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Textures/T_Door_01_MR.tga.meta	1693	e661d6aa1144ff59f1010e3e23108bd69e1694521b23426f8ee4042ae06b9efc				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Textures/T_Door_01_N.tga	12582956	f99635d1d7a24a7095d1aecd82a6f0b946248e27fb8f44b27db69e27cab62438	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Textures/T_Door_01_N.tga.meta	1692	d6b295de8bc63d1008f408f92ba941b6c9f75bd13231e934bf58b8fb71bbdc5c				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Textures/T_Lamp.png	10958015	8eadfaccf66f9601d029c097093b621e05312ebe0e2e5ca4551186c068d6a6a3	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Textures/T_Lamp.png.meta	1687	f150f4f175698b8a2acbc3b5721fd08d2c973e766ced51f5fa4a3b9faa1716c5				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Textures/T_Lamp_E.png	633500	3027966c31732e557a7a3633a475be179d543d9c569645299c37c5380ba96d30	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Textures/T_Lamp_E.png.meta	1689	d72ab7413536d12cd750883962dcc8ca8e2774d6e512aa20b097b210e50ba9cb				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Textures/T_Lamp_M.png	6979865	a4da35ff3581994566b305076f6ef2f2c6f22eff16efd8c11afe34e4cd0ef842	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Textures/T_Lamp_M.png.meta	1689	8c01dea24ad3dd9fd3e24ba5674ecfac9faa40ca9065d86e6cab67d77ca6b053				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Textures/T_Lamp_N.png	15424024	2d3697b0777653f0a0867965fcd836f4b08987c90a7eb365546405cd0cbcaec6	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Textures/T_Lamp_N.png.meta	1689	9597e87642ba2004b2d7e008f6b172ed6da501af8b0e918cb98dcdeb4e74afea				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Textures/T_Med_box_01.tga	16777260	b42c7bad7056f06801a7f9fc94babc41e6e395eda26596dad6017959d3d44acf	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Textures/T_Med_box_01.tga.meta	1693	01b8a50ac51d427d9b66196bb556c24aa924b219f03e73c8e9c7b526e15bb0b9				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Textures/T_Med_box_01_M.tga	16777260	d3b897e683e5c1eb8bff1d50add514d1d8221e66ebe46eee4dac7c6690bcc1f6	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Textures/T_Med_box_01_M.tga.meta	1695	40ad71fc17185f1080029637e9cf28307ea0c21ab54e1ac4588ad30ce21e09b0				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Textures/T_Med_box_01_N.tga	16777260	445794656a6ae43aea506f0983713ef6d0cc1cd8c77157e3267e1a1c63d4ba8f	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Textures/T_Med_box_01_N.tga.meta	1695	c1e2f216a90c41abc384cce8e0b3d41646a86910f7d149b439b78127202ca8c8				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Textures/T_Tile01_C.tga	12582956	11a1bd300566190e7e368455ced9ff4fbe9216fdde2d96ed3956f9310981a0c6	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Textures/T_Tile01_C.tga.meta	1691	f9c0b838ee6b771dce604559f0efa3aeb872735c765197ad80cf7e17970a82ff				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Textures/T_Tile01_N.tga	12582956	cdc0fbbb7a7f9c240c4b331452d7f66f62c75683ef55f49d6dc1d0a277c5d507				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Textures/T_Tile01_N.tga.meta	1691	490955ca30a8fdebbbd66e3eaabb0720c27abc5247fbfcd79ae0aa757a061f29				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Textures/T_Walllime01_C.TGA	6291500	c50fce4a5a1b42aa92cf1f51b45381cb9ac41e87b74b231e5b3fb9c35f7afa76	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Textures/T_Walllime01_C.TGA.meta	1695	5f1d393135505502eb47acaeedf7bef652617268cd449e32b9efc2911d2ebc0b				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Textures/T_Walllime01_N.TGA	6291500	f114192eefd6ed30de4b5e9e073c5a50a6b6116d711b0190784b63d05a0a1a54				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Dnk_Dev/HospitalHorrorPack/Textures/T_Walllime01_N.TGA.meta	1695	b71f7e7b6cf8dcf855cebbc0fdd863f1a3c21a22868a49a6ac38ba716cbe17ad				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Flashlight.meta	172	e667b01b4d1b317280115fe1d3633e7f55fe2f56703728235f577566a6032b7b				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Flashlight/Textures.meta	172	e6c0dfba8e490dcdf433f50148cfcae98529998b79e52e09d913f252493f6b04				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Flashlight/Textures/Flashlight_Cookie.png	103876	58a55a1e8aac1c9cad0880c28826c6bf7886d0b159aec7c7ce9f86293f4ab1d6	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Flashlight/Textures/Flashlight_Cookie.png.meta	3010	69f6c67aaf662e9575621ed41f999f462ee9ad16d53649b525ca6f990764cb62				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Mutant1.meta	172	4f1c048e782fc9bb25f50715b8f7cf5564a817a83722ddd4359e26dfb16711de				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Mutant1/Material.meta	172	9b705bc7a7886c90d68369d11ceb5fd5ddf6fd029d36d8b5c6154fbeb30f6154				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Mutant1/Material/Mutated1_MAT.mat	2405	28574be75add2fb6e5817fee4c9ebd9fb9e915149a6067bacb790ec09807e575				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Mutant1/Material/Mutated1_MAT.mat.meta	188	a78e5751b6c756bbf976d8cc576e65304c85d965b4a033882ded51cee9117c76				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Mutant1/Mesh.meta	172	c980c8f674c5647b6291f1c508d4dfd5e11599e9123c479b5dfbcb3605d9f4a6				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Mutant1/Mesh/Mutated1.fbx	762576	53157c59bea6dfa95dae162417f66b76c9959d47cbaad86578c638f0fd12c17c				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Mutant1/Mesh/Mutated1.fbx.meta	2784	b5a895821df697b8c7dc6ec2d8d873aec792f448c386f39a3ee7b0fbdaebf85d				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Mutant1/Prefab.meta	172	7a58bd56bdfa0894e42539803bdcb5ce4ae16c733dfc2603a44a390d2c59af3f				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Mutant1/Prefab/Mutated1.prefab	2790	0a3b8f81cf8e686cf3154df33000c6e48b259775c890503c31a25247b045e4ca				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Mutant1/Prefab/Mutated1.prefab.meta	154	97d19e5f62ab5dd281cbc781124a5a4b77672ef8d8689df841491eee93b49112				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Mutant1/Textures.meta	172	859d3e9097e3d2d387b2f2cf43c0c73116a61e3f0a37964c36b9672c0c139397				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Mutant1/Textures/Mutant1_BaseColor.png	20125611	f156ff6b42981a4b7a5a5cfa5b8327f6dc94251253f12179b93d865b2cb23846				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Mutant1/Textures/Mutant1_BaseColor.png.meta	2591	3227b36682974ca2318a296f2957790798d1b1cb6521217d1dc85a3f0ff21077				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Mutant1/Textures/Mutant1_MaskMap.png	11842192	f65ae842eded704d55033a54825d1978f740e99edf027ee575d92469f1e1f41d				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Mutant1/Textures/Mutant1_MaskMap.png.meta	2591	fda047b5cf4ffd7fbdb09b61908a36df3fb3f9cfca0abfb2eb8fd554061c86e6				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Mutant1/Textures/Mutant1_Normal.png	17849087	32d259d20bc6ecc613109807064b908b4846bbc6dfbd85fdf13252b112ca1fa3				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Mutant1/Textures/Mutant1_Normal.png.meta	2591	7b611112972b61d509ac2cc288f9a09d0bf868d3ee2b5b33ebb42119bd4c5755				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Paranormal Horror Music Pack Vol 1 - Exploration - Unity.meta	172	eeb7648f723de622dca5c3dd5378a1ca4d4b268a3f0f1a2b612a38494c4337de				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Paranormal Horror Music Pack Vol 1 - Exploration - Unity/Explore_Corridor_Loop.wav	17518528	de322cd0d3c2cb6280d6a85f731f2f3e5918a364ed309a04ceaa27e90547334a	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Paranormal Horror Music Pack Vol 1 - Exploration - Unity/Explore_Corridor_Loop.wav.meta	485	a9b8a7a41a1aac454d281b4e0f67f97a9b1fdf90848880532835100143dee6b3				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames.meta	172	22121a29d153c8f8abbf36b3398c04906e0b91996eb17532c4ae4ce4512bf17a				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool.meta	172	c0f953c2ef420c8ff8e3691be8fc0bde26cfb6cb1d9c4fadff84bf21001ec660				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Architecture.meta	172	4a57c941def5a220e720e3f228f51bb311c3adc6633bf1cdd26b59cf9e84b80c				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Architecture/Materials.meta	172	754b05880e9f0d5b7f7abcef4d0d06d70072dcef34171c2ac89eb11bdb96ea2e				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Architecture/Materials/M_RSG_CeilingTile.mat	5554	f4dac1a552db454b1b14c85b729302cca8cc2632cd07d4fbe81dfad9161e50a3	sim	sim		ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Architecture/Materials/M_RSG_CeilingTile.mat.meta	188	8c716f0ffcbc3443f490ee98a6a80cce95632c14be59508c050f4a09cc8846cd				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Architecture/Textures.meta	172	12cb381461d779c51d4909ac00fed7947c8de1fd6fb95b5ac0fcb557c8351556				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_CeilingTile_BC.png	1754804	75f4303b4a7d7b052226a9eb09fe0a7fc0a5b5c2671f3468a4f7dc2b9d263a27	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_CeilingTile_BC.png.meta	2652	06d9843154489d2563dcbc827f55e581311e7a36861a0d2ecaca55c3afc4807e				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_CeilingTile_MAS.png	367666	96a4a6ac21e6fc82f7f84c8e26775dd36e49f72a0ec82d94736c45759ee3a228	sim	sim		ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_CeilingTile_MAS.png.meta	2652	31181c63fbb6d2555a2738897784ed1fc55c2250c36f98f28e1e2a22e444ef3d				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_CeilingTile_N.png	1819229	12b7e32c0dc4489700e597e8bd393a40d20559b79e46d830ed72c4abf0537224	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_CeilingTile_N.png.meta	2652	c020c7f7330095028b4974d355400f93f798f2d0351f3fa46cc0d85495849196				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Corridor.meta	172	ccc2b57170797fa7f7b8e918befa1e4838148aa3a6992d44ac66259a86646780				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Corridor/Materials.meta	172	0b8f3164aafa974039a53f7d8d3cb4415cb123baaa6200a9e7abc1b81cc69cdc				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Corridor/Materials/M_RSG_DoubleTierLocker.mat	5559	0ec1b36172b0b9e2aa7d60976c5d729afa570f0e18b7fc7518716a2d38e8f199	sim	sim		ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Corridor/Materials/M_RSG_DoubleTierLocker.mat.meta	188	8fe02c5034fd4e3f48546c621bdfeed9c54b3d327b2a67bb383ef5325c4bd356				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Corridor/Models.meta	172	9fe4570e9b4655e23ebd7d1417e14f613a2555b6f8b3db4584f1374e3cca2b50				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Corridor/Models/SM_RSG_DoubleTierLocker.fbx	43724	0f650b4e224644c393c80d31991f0a114780d56afbea0cf69ce9e14ee62d4f72	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Corridor/Models/SM_RSG_DoubleTierLocker.fbx.meta	2977	d56aac443763290383165a58b832a490f4a4f5beb7f762b38e6e28ed460eb247				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Corridor/Prefabs.meta	172	840055a2f445624663fd2442b1077cc432e2d7feb9c40459e78ce5b1c4acb9bb				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Corridor/Prefabs/P_RSG_DoubleTierLocker.prefab	4889	8290cd49ea8f7c272e7a6f48b1e0c5d068c020175b0296654827ac689c2a08f4				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Corridor/Prefabs/P_RSG_DoubleTierLocker.prefab.meta	154	f923d50761439c6c1471dc052ce28c5e83e644b6ab0152a1b14e2bc99bf8299d				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Corridor/Textures.meta	172	c34e2508a85c6796f4a293f6e7b73ec559d2e9a8635bee7df0179554f625ddb5				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Corridor/Textures/T_RSG_DoubleTierLocker_BC.png	2864684	2b44c49c8e23069a3c8f8b8afdefcf85059c3cf6405ce0177973c948c50e4daf	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Corridor/Textures/T_RSG_DoubleTierLocker_BC.png.meta	2652	b0d1b9da62da39382d785a95dac586e8bddb6807af86add8301ab547f3c749cb				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Corridor/Textures/T_RSG_DoubleTierLocker_MAS.png	998863	29c2f957fa0014b80354b5976bae7d4bc34f422c995f7d657b50e6a83c8b7d50	sim	sim		ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Corridor/Textures/T_RSG_DoubleTierLocker_MAS.png.meta	2652	fb67f47311949586242e98b0efa49b9f835ff415f4619955503892f4cea3ab9a				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Corridor/Textures/T_RSG_DoubleTierLocker_N.png	634941	9c1ab812d809a5ecd612435e1b309d0eaa240f091fc046c4d50af074cc8b158f	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Corridor/Textures/T_RSG_DoubleTierLocker_N.png.meta	2652	e2f4068245e9dc863c364af6f6beb41cc53889b67c05c6c4f8f866cf8e916ab5				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Damaged.meta	172	eb9226c70e0ded32593f262c5ef192beb9a02b03c731f6d21b9e67926f6473ca				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Damaged/Models.meta	172	d5552087a933c966cba1d2f7fe9b16c302bb2d21668fcf27849ab2eff7773394				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Damaged/Models/SM_RSG_CeilingRubble.fbx	151996	682d05ed6dce6d8d36acc9148d1b15ace7a00bd091f8e1ba750338eb12ccd95d	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Damaged/Models/SM_RSG_CeilingRubble.fbx.meta	3155	26da0955cdadf963152bbaca187ba63ee56d4faf0309b2e2255f49ebba0987bb				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Damaged/Prefabs.meta	172	234cb2535e54c6c1b0f4bbde77ff8e0c2489357c5bd8bfaa754f0f2b7ee70f0b				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Damaged/Prefabs/P_RSG_CeilingRubble.prefab	5138	66e5ba3197bb524e22eff31c9d2e2d02ee1e5acd998a5bfc60938040bf306856				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Damaged/Prefabs/P_RSG_CeilingRubble.prefab.meta	154	bd4323cd0adb7245ed1872c8a9f077a324fd516f325030e6171f222520ff1705				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Furniture.meta	172	43d795f2b57d496004872b5fb0626cf0b81250a84339c4747fac16aa48f130b2				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Furniture/Materials.meta	172	15253f226967cb38808bce8ad8fd0183abfacfe1493032dcf58e89af5072d25e				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Furniture/Materials/M_RSG_StudentChair.mat	5553	afd126b6301e3bf18888032933e435cb69bc7c5a11f7ed5f5b2c9384266eb066	sim	sim		ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Furniture/Materials/M_RSG_StudentChair.mat.meta	188	d340e57e4e732718c37400953c787bb988e4c7b9487c1fb9c938c145371fe07a				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Furniture/Models.meta	172	615c346af32d40c3d1081ebbeee06f26641f9a786d0292c720c4501fa8d1e596				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Furniture/Models/SM_RSG_StudentChair.fbx	116316	e1e26e3d298f765c5031909f1d777c6badf368b82f8e8d65796fc422b6e2b1dd	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Furniture/Models/SM_RSG_StudentChair.fbx.meta	2971	f29446eaf6d6bafe18d4420e20391ad4a23a1b37b8ecd82618ccfc613ca4fe31				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Furniture/Prefabs.meta	172	2edf36fcca72d66c85ee03118b4bd9b2fbcc234652138e4c7bba19ba1da95e68				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Furniture/Prefabs/P_RSG_StudentChair.prefab	4891	94e58882f380366227cee8ed9a9c4954972f80bce5068d276c4034089f5705d1				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Furniture/Prefabs/P_RSG_StudentChair.prefab.meta	154	17380e3dd135bb146fbe73e79063731a6f1257f8e28e3d7f29d07576bf468f33				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Furniture/Textures.meta	172	140adadbbdba5e3a86f0db03ec18144762c05b048e29260d03c1cdb6020fbe1f				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Furniture/Textures/T_RSG_StudentChair_BC.png	4378489	c154c53318e3900e20abde1d07c2f016879f4eca2f0bb5af69f876b613e08b77	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Furniture/Textures/T_RSG_StudentChair_BC.png.meta	2652	20cd2fcc61c5cad10535a883d835925432f31b0b4541e7518a0c3d978c630395				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Furniture/Textures/T_RSG_StudentChair_MAS.png	1492666	b3f11cafd98cbee1e7d44efabd2cf9acdb48cabd1ac70fc30b28b06dc94de1de	sim	sim		ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Furniture/Textures/T_RSG_StudentChair_MAS.png.meta	2652	b92ebb5771bb3d377c32b1f14966740e03b7641e942ac4e0e6d72c75e9dcae65				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Furniture/Textures/T_RSG_StudentChair_N.png	3212175	193dc169f20855ed4ac7afeb02bd105c5e201508a894b4bd9effa65d1a7ae7f2	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Furniture/Textures/T_RSG_StudentChair_N.png.meta	2652	a36aa1220c2fa6c47168efebfc71f988f8cb06fb36bba5b48680145aa02b4296				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Shared.meta	172	1e91aaac2ce7e7eed1f88058f9ee53b593338a3cbb5549fbb4ffd8bc2dcb1f0e				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Shared/Materials.meta	172	d879bd38dfb8bb86758f95ebe72dc718541906e562d9508aefbab343441e00f8				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Shared/Materials/M_RSG_Shared_Plaster.mat	5559	80716b6806c133c08d31cc4f45685c3f78fe6c8ec88d4aaa3205fadfe3f2d536	sim	sim		ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Shared/Materials/M_RSG_Shared_Plaster.mat.meta	188	a005287abe9516c4a5f31491873582688eda43dcc9370913bfe189316f6eee6d				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Shared/Textures.meta	172	499092f966ec4bcf156d173124490fbdaafd7c487b9ce8afd98b0281008603e5				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Shared/Textures/T_RSG_Shared_Plaster_BC.png	680957	2b38b848fa3cb3f6f58d3465d18f09dde039df47034b64f0da2897e0c5f2f07f	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Shared/Textures/T_RSG_Shared_Plaster_BC.png.meta	2652	489d61a1717ecefcf09024889318a48260d9d06bcf15f0439559eeccdfa5f3d1				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Shared/Textures/T_RSG_Shared_Plaster_MAS.png	390937	f6bd1a3f60bf0e43948b47f99a98ea06057285bf3b8e76b91a13bfaa22a2fb3c	sim	sim		ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Shared/Textures/T_RSG_Shared_Plaster_MAS.png.meta	2652	c9f99f677d884cd7629f7cf5bcd9e3c9634e7e4d0dbc9fbbece2989b3b8bc105				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Shared/Textures/T_RSG_Shared_Plaster_N.png	1255389	03fcf961c774f3953053a3aa53d7bfee0fcc61d8e9bd319bee8127090fc2814d	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/RetroStyleGames/HorrorSchool/Shared/Textures/T_RSG_Shared_Plaster_N.png.meta	2652	a78a0062ea72206a8256c1314dcfd694fda307e824afede8b975c0efce8057f6				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Run Pack.meta	172	d37bd4ac6b06aa6a456fb78a37d009da6e80f36c531823bc58bdb04b3df5f449				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Run Pack/Circus Madness.wav	32219090	2afbb99aae9874bcaba48d0b87529ade82e0615a6ddaaf30f917185923bddbf8				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/Run Pack/Circus Madness.wav.meta	485	1ee025bed81ac49c40c6048624faf6d6df039ce5ae39d8cf9885d498d0807ec1				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/TirgamesAssets.meta	172	05dc589e00456a6983a1bbf0ab0fe2f3f6b8aafea57f8b244b2933e7597c82fd				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/TirgamesAssets/Factory.meta	172	18e12b1da09b68ab316fa8cf9c17efe6c2021c68f1082a17fb91fe62879b2edd				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/TirgamesAssets/Factory/Models.meta	172	0d9ea0cc9219c3bb0240fdddd7b3bcbf2c28443c40f4531492b114f4a2a2b7e0				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/TirgamesAssets/Factory/Models/Debris01_3.FBX	48416	33613d20b225e62e2e74a676c84a7a2c3758c155b6d7f2c81a5e2416ba4d8edf	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/TirgamesAssets/Factory/Models/Debris01_3.FBX.meta	1834	f89c743490142b164ef5892920e46089da03438eb8e35dc0e3f7994f7665e342				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/TirgamesAssets/Factory/Models/Materials.meta	172	0b614d62be8d599e12ba7012e5e91fa7eb1b3c72362d8c00866f5f7c9166b155				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/TirgamesAssets/Factory/Models/Materials/Debris01.mat	3951	ef96bc1bf6a6952e2c22ca84aa6bf47c826774c04d63a4cd82af3ad556cc4b51				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/TirgamesAssets/Factory/Models/Materials/Debris01.mat.meta	188	05debf9ce98b300849a1428515724a5d58701beebfce4739ac142d312c609e90				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/TirgamesAssets/Factory/Models/Materials/MetalCabinet01.mat	3957	5ee78461c37f40d9f75d103993391a2255db09b38052a01b9c60247f910be313				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/TirgamesAssets/Factory/Models/Materials/MetalCabinet01.mat.meta	188	c86ff693187e4cbc8eddce43df7bb1ff27472d0bca596fa57e4c98fad7a6f569				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/TirgamesAssets/Factory/Models/Materials/PowerBox01_1.mat	3954	e66eeeb15d1e700ccf7d6b1f65365600bad58867b22d3b1899a3923f197523cd				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/TirgamesAssets/Factory/Models/Materials/PowerBox01_1.mat.meta	188	b1fffb06b72497e7778cf5d6a079175f56b3132823d61d2298e2620cf8ee0a68				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/TirgamesAssets/Factory/Models/MetalCabinet01.FBX	39824	c9fdad4268541d1cfeb058000270019846f3a0bb771d5d293eb1f2affd5b2ba2	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/TirgamesAssets/Factory/Models/MetalCabinet01.FBX.meta	2010	f7c7aec59774975e85a30c0d9dea8919fa20b5003c4e6299cc9a37d78ff017e8				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/TirgamesAssets/Factory/Models/PowerBox01.FBX	48512	d203d22d7a93c15578f56bc653c109407fe22b206cf7daad5e63a18dc255bb08	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/TirgamesAssets/Factory/Models/PowerBox01.FBX.meta	2172	c0e92e9f4a1b6b760866c2b41b874786453813c00226d4eb4c42d14601fe8efe				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/TirgamesAssets/Factory/Prefabs.meta	172	cb8c6ea6c71c998cec9a26599ccb080f792f0f69c7894efe8eb76e3da4c6c3fa				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/TirgamesAssets/Factory/Prefabs/Debris01_3.prefab	3167	3cd69f613b8e186468d95269a462076b97a1e41d1654bf5e118bddc3d825a6e8				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/TirgamesAssets/Factory/Prefabs/Debris01_3.prefab.meta	181	580b14ac1d3b613646cc3b61c0e378a12380f296222fa336289676dcd4bf0e35				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/TirgamesAssets/Factory/Prefabs/MetalCabinet01_1.prefab	7204	532c30e0d99b9cce6d121191622b4e31750be7d7c5b596f7c5be8c11de6e38ef				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/TirgamesAssets/Factory/Prefabs/MetalCabinet01_1.prefab.meta	181	4508a18f631c003de7906750d0e370a5bd985e94fe72cc147993779ed693028c				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/TirgamesAssets/Factory/Prefabs/PowerBox01_1.prefab	3697	32efe629956112116dc347f3fede77403d766e680b2a9196a4ac9c5e7f4757d5				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/TirgamesAssets/Factory/Prefabs/PowerBox01_1.prefab.meta	181	c684106c676fdec782b35d26acafff40de0d31e61d24c089bb503306297f2b68				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/TirgamesAssets/Factory/Textures.meta	172	69ad219848e29bdc44113e31396eaf305a0ee874bf538e622b3b5d5930616e3f				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/TirgamesAssets/Factory/Textures/Debris01.png	7700928	46c99310b3093c63fd4d1e4b91ffe9bc269e879dab0e927d75c771d8bf849087	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/TirgamesAssets/Factory/Textures/Debris01.png.meta	1209	4d145a4f6403a29e8ac192a4f8246cd07e221563d877222fa03870505311c8a3				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/TirgamesAssets/Factory/Textures/Debris01NM.png	5947688	ee00a76b844ccd33dca9f38eb3924f6d3b80c5e0c44379b03f41e24ca8c8923f	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/TirgamesAssets/Factory/Textures/Debris01NM.png.meta	1208	51850d6d7ae594a1c074a5a557c64398d5c7a13e1232bb04d51b77486be56198				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/TirgamesAssets/Factory/Textures/MetalCabinet01.png	5892142	2abeae83c49b889c0b0df9816928d66192320caee4055f2691339c1bfacdc565	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/TirgamesAssets/Factory/Textures/MetalCabinet01.png.meta	1209	cd31792c324ab1cc85af3a08ec78a089aabbe52f5e023f77504c799cf8ead10f				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/TirgamesAssets/Factory/Textures/MetalCabinet01NM.png	5197035	a0d5281e7d04227f332e52be8761481a6f6b567176a96fe92a1a07c8b74904ae	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/TirgamesAssets/Factory/Textures/MetalCabinet01NM.png.meta	1208	a928c74b12b73d71dcfbcedc7f6a3df77c00ffe61f82ec66ca38a8e2b3714273				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/TirgamesAssets/Factory/Textures/PowerBox01_1.png	4689454	76626e8f8d64872e184d6f1be056d4ff9d754a87e3a504d4752242d329ba1706	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/TirgamesAssets/Factory/Textures/PowerBox01_1.png.meta	1209	ee50fe5d2ed7c00e3855e0fff36b1b8ab9476d4fcc375fbf5479cedbbbd3cbba				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/TirgamesAssets/Factory/Textures/PowerBox01_1_NM.png	3043809	ac3a50a4a8a358f47426d608905138d2ee6611e5327201ca92b938920b52568d	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/TirgamesAssets/Factory/Textures/PowerBox01_1_NM.png.meta	1208	58172dc61257a08ead3eaa0ca824b02e01f5b2b9be3d7e83b5fdc9001d81134c				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/True_Horror.meta	172	d2d8fa59b1583816bb0c571509a7c40ea64a41d3b65e250d77b8ffa504591160				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/True_Horror/True_Clown.meta	172	ac88c1985f2833c99f8faa628c6d0601c4ef8421a0b2168afbdc857193f62365				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/True_Horror/True_Clown/Animations.meta	172	3f93234c0e9d34d0da7f25a70ed3f3e34096a64bbc520ddfbcbfda96592645b6				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/True_Horror/True_Clown/Animations/Materials.meta	172	e031eaad521d67313e391238fd97ac0a3c50520545d4aff55c3f85436bd8f3f5				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/True_Horror/True_Clown/Animations/Materials/clown_teeth_mat.mat	3857	b5af3eaef22aaf89c4ee30f401111be1d21780fb29462137bd43c6363c8e504f				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/True_Horror/True_Clown/Animations/Materials/clown_teeth_mat.mat.meta	188	115b762b21325fd026fc21ee940f5fdfdbaa24e8a2213689be484201ebfdd580				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/True_Horror/True_Clown/Animations/Materials/true_clown_diffuse1.mat	4001	ccb80795011581074fc5d41ba76809fc385eafa958399b7f80c402886a1fe0df				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/True_Horror/True_Clown/Animations/Materials/true_clown_diffuse1.mat.meta	188	d86b61359c9860e4677ee9b31a6e033476e1c2505eb3890916dd7abdafbc45d4				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/True_Horror/True_Clown/Animations/TC_attack1.fbm.meta	172	83350f87719fa2981d6ee943f5b5b722fcd90e0b415d3a76d27150846fe04d64				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/True_Horror/True_Clown/Animations/TC_attack1.fbx	683308	b169babc1cc9b2a84426d47607282fc48d4eeeee0e734723b0d3fb2cc449aa2e	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/True_Horror/True_Clown/Animations/TC_attack1.fbx.meta	24615	6d41e6af0155fd70391bdd847eb226f8eaa8fdf43d9ed795d474390caf737357				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/True_Horror/True_Clown/Materials.meta	172	067cf51a5c3ca69d0883116bfee868d95f7fcc016c94f0893eb835576f8f8f75				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/True_Horror/True_Clown/Materials/clown_teeth_mat.mat	3858	298f5dd6396a33d82d09aca4cb7ee95017669e65fd4d732eb3852a89962614e3				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/True_Horror/True_Clown/Materials/clown_teeth_mat.mat.meta	188	fb560d81d0e3ba79914ebd15c2ee886f20c676a7931179554a43b5fbf43a67f2				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/True_Horror/True_Clown/Materials/true_clown_diffuse1.mat	4001	aeab17c424aad759ac0313c16f8ccf64914eb4043162df179809a4b059afe509				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/True_Horror/True_Clown/Materials/true_clown_diffuse1.mat.meta	188	41483a2385ca8a29f045ec6a8c662e18d87799995e21f43630e3e87d3ab3bf38				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/True_Horror/True_Clown/Materials/true_clown_diffuse1.png	6433755	b79e5404947587387b3b6cafd84aec776632eb6e39afa5658053b2a3ebfba156	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/True_Horror/True_Clown/Materials/true_clown_diffuse1.png.meta	1190	c7eb50826b051203bf2979c93176aec92c0098672ee2304c96193c46ad030580				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/True_Horror/True_Clown/Materials/true_clown_normals.png	5278793	4ba33f3918bd4ff0b57c0df730ea614975ac397cc561953b90917bd7362c48fa	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/True_Horror/True_Clown/Materials/true_clown_normals.png.meta	1189	2ba0d9f15e24100c26b7f0242a8a0184ef845cfd9c79bd8c12c35b0512055282				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/True_Horror/True_Clown/true_clown.fbm.meta	172	16d32d5eb6a28ab4591f40b3257c63aef25e8781ebd05772d4c961b7994f8ee8				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/True_Horror/True_Clown/true_clown.fbx	504540	3b1863b7685fea6f114568f34621766d8d39a892b9a808df76b9cf956bb3e0cf	sim	sim	sim	ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/True_Horror/True_Clown/true_clown.fbx.meta	20029	37c67970ebdf8496f6be673ebb9f25759ce3a53cd0488eba9993645c5911e395				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/True_Horror/True_Dummy.meta	172	102a44727d5cc913026ca00476efab682d73d4ddecace43009626407f0332a1d				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/True_Horror/True_Dummy/dummy.fbx	11571852	f43acd61f479e9cf22a757a778cbdac200caf36426094e371dc2fe49abb15f69				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/True_Horror/True_Dummy/dummy.fbx.meta	194068	0804da758f47f2d06d5e2bb1d45247cebfdc0c8da4181507e8cc1bd26733aaed				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/True_Horror/True_Dummy/Materials.meta	172	d9f04c89a19eeb75acf25a1590fd9903b9eebb94b53360985592e7b8aeb20c41				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/True_Horror/True_Dummy/Materials/dummy_diffuse1.mat	4067	2072f77e9e5478b378b28b65a0b2d36473f9ccd7f5cfdc2ca2618eb1eab458f5				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/True_Horror/True_Dummy/Materials/dummy_diffuse1.mat.meta	188	a1f32c2f246263703b9bf701542ac46b786cfc7d215760c45372f6435bce395d				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/True_Horror/True_Dummy/Materials/dummy_diffuse1.png	8280527	97e1f61eb3b3d2f4503b00b7fe4289a9de47661968af2312a756b1f0db503ebb				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/True_Horror/True_Dummy/Materials/dummy_diffuse1.png.meta	1190	9d64c62264eef072108c7eaa25ed3f6021ea1ab8c683f89bdf1100a65f8acfc2				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/True_Horror/True_Dummy/Materials/dummy_normals.png	3696069	59da9e73328b921524a669189e4468e423241b65981471b9232c9776b531536e				ZIP — projeto Unity
+Assets/Quarto13Store/Vendors/True_Horror/True_Dummy/Materials/dummy_normals.png.meta	1189	76bf70868af57fde355678afd8850c2e01ce19a67bc1243dea8a3c53cea8fc78				ZIP — projeto Unity
+Assets/Samples.meta	172	48b6416ebc743e9a7b211069921a778df4b78711a8c280bee79c2b1e9119e1fa				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity.meta	172	517a4096849a69ded2805e98f30c69b7860097dc30f974d1580018992fc96b9d				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0.meta	172	8b6b974178b6a24450ead9e470c6b72cc2094ab39195c8ab32534cfb2ed910c4				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard.meta	172	d524b10010768672273bab1c94014ff2108d9d90d071645feac47a33d603a7aa				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Environments.meta	180	d9457e194f02030eb1f7d376e2e4185404e3b499667a4be4e84e9e80b0f4ad3b				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Environments/CubeRoom.obj	689684	495aa273a97afe3daa28d63a257492d7415991eed077b353c9ce713c1c7c9368				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Environments/CubeRoom.obj.meta	2498	c9793d0291a056d670161054707654d27f4ac01aaccdf2911e331d8ac65b664c				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Environments/CubeRoom.prefab	3728	3e7b56cf0ca2487fe066a0fb05d6099a848a7f51c553721ec3439f0b3ea50600				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Environments/CubeRoom.prefab.meta	161	f33730a51fc1a40bdf8bfb5e91e70ba57fff886666e7f111b9c0780d81a9f3ca				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Environments/CubeRoom_BakedDiffuse.png	748752	7a2517de98e3e7d12986118b11bbffe347c9e7987a98cb0674ba9479cea396e1				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Environments/CubeRoom_BakedDiffuse.png.meta	2120	996f1d78b1b237b2bf0eb8ed58658f2050773ce3d368d009162f0ad50910ecf9				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Environments/Materials.meta	180	8dedde0f477a6517b851a35ee6d3348b6460c9a739f6cdf03f53a40aad8e3629				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Environments/Materials/CubeRoomEnvMat.mat	783	68eaeaa7c15ced24cb5b1ae70db967f33ddfcf115d49c0ef8e08052d6a615316				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Environments/Materials/CubeRoomEnvMat.mat.meta	190	5f69fcd5e8d7daa360889a47e0aae47a5a9f6f35b52c3225cb4d24d55b18a6db				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Models.meta	180	89554040138e50d2eb0ff2528162d886f97f010b1e8a3596453e0e4a268152ed				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Models/Icosahedron.obj	17808	6f7eaf04ecd19643239e1848c07defb1b8c43c7061785d9fbe3dfbd7588f6a24				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Models/Icosahedron.obj.meta	2498	144a8c41d003ce8881c332dc82f166f71dc7a8add77efb5b438b7a8fb62cb62c				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Models/Materials.meta	180	09996b1ae9fa164ac8681fa84afc4f3adebb106e00ed2b4c8fca75d175ffb05c				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Models/Materials/IcosahedronBlue.mat	2322	56f59234b568bc3460d3c2595ed8d934e1b344f71183cec86cb04431288b657d				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Models/Materials/IcosahedronBlue.mat.meta	190	20f8e81579e705dc23c55aa22d9359efb1f611ddbef0abe4ce25901681ed4413				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Models/Materials/IcosahedronPink.mat	2322	c65c19a7b1e0cd709a869847c36b390e8bde9032b016ef72f3a2a98e3c6cbf56				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Models/Materials/IcosahedronPink.mat.meta	190	524650d6b499170343fd5f7172f1fff2876dd8027d3e7a2224939b1a2d770989				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Models/Materials/QuadSphereBlue.mat	2321	caac9c47c59ef67167aa382ccd940a7354718a0af3bddfe7101a70b147e738d9				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Models/Materials/QuadSphereBlue.mat.meta	190	505d0f62683219208c52914a9ffed9448c7d194afacb875e043ee6284db5012a				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Models/Materials/QuadSpherePink.mat	2321	626fe25bb773f1b59c41335d1b63fff1c05a34083ea0d01fec77f327049e4c1b				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Models/Materials/QuadSpherePink.mat.meta	190	f68b16ad502d7ac73ef7915e49c68f2fef510c3ab1a2db9880d12a5d3acb2060				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Models/Materials/TriSphereBlue.mat	2320	84495ba2ba05226bd3581fd1845db2e2ef1453a5c4ada5562be99b7fe94cfc6f				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Models/Materials/TriSphereBlue.mat.meta	190	ad28d4b69f2faddac0bffbf8948dee6899f8b1f29de7aaa73076a2e0283b3786				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Models/Materials/TriSpherePink.mat	2320	579c80f64603f93d497af29e50d1c76602d3ffe83a6a35eb0849a53d6a070ba8				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Models/Materials/TriSpherePink.mat.meta	190	a409688c04bfa011fde5424e51d74c37141d38c0bb5f06b1395ebce9e53b8221				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Models/QuadSphere.obj	52916	80d62f0aa66b8c8346e5e5c13266dab1a58a289a7695ef9ce5194237368024b7				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Models/QuadSphere.obj.meta	2498	eb1ff32605d62da132f395f2754e052382cf0ef0ae75203b7bec26c4a5a04908				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Models/TriSphere.obj	6459	30c6d5bb4d498dd840bbd1c4de827040b4694b45ba544b951f3c33054aff665f				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Models/TriSphere.obj.meta	2498	93f3c2f34ba15d0631ee4714886ca61a90fdcee5a9baf18904261cc12c2812a1				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Scenes.meta	180	ea31610994d43a0eb3894024086dfb5144bd52938a825c632fcb2e3e59ec3dbb				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Scenes/HelloCardboard.unity	34543	f66d7eb66c53b77ff68f0a4109e863d379801ac5441735a0c3cd9efa2cb641f9				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Scenes/HelloCardboard.unity.meta	162	e8e9252bfcd58dd548e54ccd976f92db89bd1e156b5e92751c26129808a1f97d				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Scenes/VrMode.unity	32849	12dac576a4a3ce6acc6a21af351d326691f1c5a15fd0c4f4785509fe878c3bcd				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Scenes/VrMode.unity.meta	162	647dc9b3cc06a35062ec6df57d1496feaff6b4c01aafbd940dac34ee77e17bc5				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Scripts.meta	180	f1c84909ec197a7ce7f414baabd960071c3a0e6662116d6025b80b61e62d47f5				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Scripts/CardboardSamples.asmdef	439	64b29a6169ff8a077746898ca80006b600efdca476d115fec178cbbd3aaef640				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Scripts/CardboardSamples.asmdef.meta	173	7f899592cc9afbcf423be4a82a3f8a358895fe8dc4934fae8042f5abd560e03b				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Scripts/CardboardStartup.cs	2194	6fd221f53afb27aa48dd3f3406346292a40fd4b5cfd89a0a901f2ac7188ef939			sim	ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Scripts/CardboardStartup.cs.meta	254	47fc55b6ea768f6b5ddda217c442ae1aaddb72e529f5cad0a9ad751361548af6				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Scripts/GraphicsAPITextController.cs	2026	485c827ba9bffbc36a7d39ea332a6f717732f0d6e861553930ff99f7fc30b788			sim	ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Scripts/GraphicsAPITextController.cs.meta	254	41c7f817ea4dade949068e94f088548261c91192911fc12223bbe3548ae8af81				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Scripts/ObjectController.cs	4330	55dc61c45e267b0b2d922f240ab882ca8aa9832f724bd8678284f59ca3644fcb			sim	ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Scripts/ObjectController.cs.meta	254	801ae0960f1f589283d73cdc10661a94c2fc7261aed0390e1b8b915f08338681				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Scripts/VrModeController.cs	6423	9374f704359a52638bb3ffa6faa3f86b7d0ae2aea639c65761d2e657c2cb3975			sim	ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Scripts/VrModeController.cs.meta	254	e87b762277e451103211dfa86da8319a2a193cec21f9e1f103ed10c1c369fd5e				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Textures.meta	180	62b14947d9689a6cf0b9ba3fd212a52452852a0764bf9f1cdf6332656e296963				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Textures/Icosahedron_Blue_BakedDiffuse.png	69438	d2765851e8e835b9af848c720fbca3b1c2339b9bef137c89936edb71c4b4fee0				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Textures/Icosahedron_Blue_BakedDiffuse.png.meta	2120	2cf9d331144c511cb844fb9d734d770c0c0aec2964948bbeb34215061a847f60				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Textures/Icosahedron_Pink_BakedDiffuse.png	73635	a504c1aed101b62b7f4f4d44cf8414bb98c75c85b915b54002f0c0585ce87ce2				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Textures/Icosahedron_Pink_BakedDiffuse.png.meta	2120	d72ea8ebd6708964d5d5a3e6eac91c4c135290ec664818792d8632e33733c345				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Textures/QuadSphere_Blue_BakedDiffuse.png	71343	4c613d5095584f29f43de688cb9d0baf0ae6ba054ccf65ced489f599103f395c				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Textures/QuadSphere_Blue_BakedDiffuse.png.meta	2120	449887e1a1481b69cc042f155bd67c5ee0b5a851cb62ee662bcb1ddb2a0d95e6				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Textures/QuadSphere_Pink_BakedDiffuse.png	69447	86cac9aaf1202098dcb9bb346f2b1a7c5a2a57b832656e9b1ad230a21a3495f8				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Textures/QuadSphere_Pink_BakedDiffuse.png.meta	2120	1ad0a27f7e65fc0d53cfc1a260d83c8f6985ab10c5bd42fb87f8e8e359a8b90d				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Textures/TriSphere_Blue_BakedDiffuse.png	88882	a2b07f281eaaa1cace4903b97d8235f5aae75eb8ed5c5aca5f65d31e967cab81				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Textures/TriSphere_Blue_BakedDiffuse.png.meta	2120	8a3369c834dd99bf409364b36a1db5ed4eb489edd6cbe04d377a7cb785260bf0				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Textures/TriSphere_Pink_BakedDiffuse.png	92242	54af66367b419ca22c0b534908e0aa0b6e8e1036d38f06d92cc0c4105141a1c7				ZIP — projeto Unity
+Assets/Samples/Google Cardboard XR Plugin for Unity/1.36.0/Hello Cardboard/Textures/TriSphere_Pink_BakedDiffuse.png.meta	2120	2a1d479b6164dbe198243e670e2a9398d7841f61774d053a14904532265758ee				ZIP — projeto Unity
+Assets/TextMesh Pro.meta	172	8529d84d190a68aeb1a16e0a90308081bd30a738dbcc63c63b2a93c53b9a11b3				ZIP — projeto Unity
+Assets/TextMesh Pro/Fonts.meta	172	11e80153fa39b86efadb8917ecde12a0402fe0729f2c88f6f8d1999f3fb04748				ZIP — projeto Unity
+Assets/TextMesh Pro/Fonts/LiberationSans - OFL.txt	4469	37f8552e9a874ec10710dc0ede6a9adf168e6609fbd02a507f35629373b85a48				ZIP — projeto Unity
+Assets/TextMesh Pro/Fonts/LiberationSans - OFL.txt.meta	177	5dbec32c014c17d94674af5f1494d49b42ba00edd50397f895f088c868ccbf86				ZIP — projeto Unity
+Assets/TextMesh Pro/Fonts/LiberationSans.ttf	350200	e5b0af421ea2bfbc1ac8d251d647268087ae82786234c57f757d1f0b90fa8b49	sim	sim	sim	ZIP — projeto Unity
+Assets/TextMesh Pro/Fonts/LiberationSans.ttf.meta	414	e2e35a015703584fb119355fa02631764d111c3e112d32519801d46bd697b596				ZIP — projeto Unity
+Assets/TextMesh Pro/Resources.meta	172	167448559db07c9857b206a0f5a0aedcd6a6dad900d618b35b0702d636573805				ZIP — projeto Unity
+Assets/TextMesh Pro/Resources/Fonts & Materials.meta	191	8917470a9265beb1ef55a28c6a3718eb12ec8004554499998cc345056247995f				ZIP — projeto Unity
+Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Drop Shadow.mat	2975	b6b65c34e4907dd3006c2217fc8a4cef81b6da24df0a3de8e2288199eb6c5a9d			sim	ZIP — projeto Unity
+Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Drop Shadow.mat.meta	179	ef2eee63b288d47823da38109e3e8c879f4717a82dc662ac2d5e2460dacde698				ZIP — projeto Unity
+Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset	9748	f53586850a70c4f308e7e71b99b63881a49f38de4bd40f4edb7fe7ae6ecf8a52	sim	sim	sim	ZIP — projeto Unity
+Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset.meta	179	d6d86504040cf6e736767fda9bdef494afb06d5304384243e2dd703eba3a4a3d				ZIP — projeto Unity
+Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Outline.mat	2889	25874340976d40e9f9e8abf731b7f32e5a478541dead9288140bd60c7a3287d9			sim	ZIP — projeto Unity
+Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Outline.mat.meta	179	a8cf0ee9888a163e892368b4660b9c62a7375e7f8afdb8ee02e5c91ca1cdb355				ZIP — projeto Unity
+Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset	2264674	cbf22f2c0e34ab489be4a3327424744ace07bb241daa4c1daf2252b09d406a20	sim	sim	sim	ZIP — projeto Unity
+Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset.meta	179	37233890984555987cb585551bc885069f2849a9b0d1c2191af073b9376aa10f				ZIP — projeto Unity
+Assets/TextMesh Pro/Resources/LineBreaking Following Characters.txt	269	3a73e5ffe2510756dd3c2e982fdc1218b4be82c6e21abde88070d6860e1bc8e6			sim	ZIP — projeto Unity
+Assets/TextMesh Pro/Resources/LineBreaking Following Characters.txt.meta	179	d5a86d8b7db6aa3ca6f4a63750eb94e0c42a64909b47d8c6c6f2565845534490				ZIP — projeto Unity
+Assets/TextMesh Pro/Resources/LineBreaking Leading Characters.txt	95	62d3f4d5f64aaf885692d2d13a8313f6918e6e4c5aeb3990a43f614652bfd89c			sim	ZIP — projeto Unity
+Assets/TextMesh Pro/Resources/LineBreaking Leading Characters.txt.meta	179	6a925814d5e251a0ced6de210db2bacf2de29b4f0dc2991e85c908632e9565e4				ZIP — projeto Unity
+Assets/TextMesh Pro/Resources/Sprite Assets.meta	191	5605affac803b81f876f35577f075c9b7e5ea73cf812fdfcc74277bf0f40140e				ZIP — projeto Unity
+Assets/TextMesh Pro/Resources/Sprite Assets/EmojiOne.asset	13441	155fff99f467baa93dd2d0886df466bd242cd5e3c8c60c9d43e9cdad269f7f54			sim	ZIP — projeto Unity
+Assets/TextMesh Pro/Resources/Sprite Assets/EmojiOne.asset.meta	179	097525b164260b0fb34b4e0c73b3187c693f4dfe2991f475b5b416dbf07dfbbc				ZIP — projeto Unity
+Assets/TextMesh Pro/Resources/Style Sheets.meta	191	1fdf0423552f46284fb97894f36adcd34d32e595aaf5c7cf1ce38a2349faaf89				ZIP — projeto Unity
+Assets/TextMesh Pro/Resources/Style Sheets/Default Style Sheet.asset	5539	93e073cdb91b7e3d2fa31e2dd13626d7b9d2f327904ba8c3c2b97a3eecfbabac			sim	ZIP — projeto Unity
+Assets/TextMesh Pro/Resources/Style Sheets/Default Style Sheet.asset.meta	181	b832663ca09ec7af8c8e816fd91a718b2af6c21ab4f126fa818871ad53bce763				ZIP — projeto Unity
+Assets/TextMesh Pro/Resources/TMP Settings.asset	1852	7be438062cdc296835a1258b68bcbeb8e9fdc4b01ea27c05a24a1074260f7424			sim	ZIP — projeto Unity
+Assets/TextMesh Pro/Resources/TMP Settings.asset.meta	179	a65193b095ec3606789a3191751a837704cf52d4f461993ae7903024c6d43f45				ZIP — projeto Unity
+Assets/TextMesh Pro/Shaders.meta	172	c109eb7e331affedb377f7051df3d4881f8529b65f9593234585713e6e94ed30				ZIP — projeto Unity
+Assets/TextMesh Pro/Shaders/SDFFunctions.hlsl	6021	88cf0f62e4000b71750c059d0886b19504cd1cf10f39bb61ddc11b77a882d417				ZIP — projeto Unity
+Assets/TextMesh Pro/Shaders/SDFFunctions.hlsl.meta	230	e1d0c5347b3c55930759f5bc0985e11611a4b2ff22eef24523eb108687bd1642				ZIP — projeto Unity
+Assets/TextMesh Pro/Shaders/TMP_Bitmap-Custom-Atlas.shader	3836	42892a52f22bdde6d482cf2da5f35e4b813063fc6fe42189eee5562080079494				ZIP — projeto Unity
+Assets/TextMesh Pro/Shaders/TMP_Bitmap-Custom-Atlas.shader.meta	204	91be1d5618a7da33c878e20cf2be3e13b897d4976c70bde0cda7a67dbd502cd2				ZIP — projeto Unity
+Assets/TextMesh Pro/Shaders/TMP_Bitmap-Mobile.shader	4071	b50afc7edc8a710f8b4159149b2391e7238b5e4076cc0ea2119090ed29e13b4a				ZIP — projeto Unity
+Assets/TextMesh Pro/Shaders/TMP_Bitmap-Mobile.shader.meta	204	7430f3e97ae1b46f34e1ca75508705bb7b944307c41dc568ea728011f327086d				ZIP — projeto Unity
+Assets/TextMesh Pro/Shaders/TMP_Bitmap.shader	3839	1d32f34c71276c1321aa0540a2410e15808743a38b2026923045a4dec4a79b58				ZIP — projeto Unity
+Assets/TextMesh Pro/Shaders/TMP_Bitmap.shader.meta	204	3d462e6f8ba57f45dc5e6000020db066c36ed5a1a24f74f749727812373c2325				ZIP — projeto Unity
+Assets/TextMesh Pro/Shaders/TMP_SDF Overlay.shader	11054	a0d318756cba0f95a7052c387e629d0add3e9a4125c8333f1d1ed591af5f17cb	sim	sim	sim	ZIP — projeto Unity
+Assets/TextMesh Pro/Shaders/TMP_SDF Overlay.shader.meta	204	fb8fc84b612e19c169cdf3596195b416e68d227a8987a0eaa90d8c137fb69797				ZIP — projeto Unity
+Assets/TextMesh Pro/Shaders/TMP_SDF SSD.shader	12438	2a991951b00b0c052363a1025f655450054325437b3d13c2623a987c8ec77c30				ZIP — projeto Unity
+Assets/TextMesh Pro/Shaders/TMP_SDF SSD.shader.meta	204	bea74d576f181a8bb04b8cf02eedd0136540325ecb2824928a3aa52c75adcb13				ZIP — projeto Unity
+Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP LIT.shadergraph	287427	bf68062f68b38b588abd1c354f64e905f824d9a2c47f92ebdd70a32989eb2097				ZIP — projeto Unity
+Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP LIT.shadergraph.meta	285	d1b70558e8b974d918e13c010db6d375fef815ba530bc2421ab031aa3a784ee8				ZIP — projeto Unity
+Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP UNLIT.shadergraph	279909	8a969c2d775079cce4e1c45d5eb6d3964b27d44dc884178363050c74fd5e9742				ZIP — projeto Unity
+Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP UNLIT.shadergraph.meta	285	8cd498ce8f6ed2e7c0560d605eb912455cd6fdaf09a4d545d9743f63b3426bd0				ZIP — projeto Unity
+Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Masking.shader	8273	41cff58473557bf760d03513a8c098f43a24e4eeb4c8ccd7d828c045a338a9ed				ZIP — projeto Unity
+Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Masking.shader.meta	204	3744d078f9a8b6d3c5d9bca51e43f9223544fcafaf9396e121f49ea84a0609d3				ZIP — projeto Unity
+Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Overlay.shader	8081	fb286386d0592ce6d63eb736f180b4b0f638ec538b0855aa54767a438ebd1173				ZIP — projeto Unity
+Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Overlay.shader.meta	204	1eeca1536c7506f79d4d877b866a5fb88db8f402634e091b6d78aa9d21c9d18b				ZIP — projeto Unity
+Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile SSD.shader	3064	8b30c140f6af9134392fe6ecf4c0676db73f873489ac52adfb47bbd288cb51b8				ZIP — projeto Unity
+Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile SSD.shader.meta	204	e3412891b9306b017e60cba4ae4f6d258ee8b161d986dcde9cefb3d60345514d				ZIP — projeto Unity
+Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile-2-Pass.shader	11795	4bc2db64befbd0e37e23539f21096ad2fcd9d61b36d2174d208a7d831a0883f7				ZIP — projeto Unity
+Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile-2-Pass.shader.meta	204	65ecbce6f1621f2d7ddc5e6004dda5e55e1f58ec6e01178f3691e1e81e01de55				ZIP — projeto Unity
+Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader	8074	44c39aabc7e88e7e1feffc1880df754f4adf86b62e9512aa89e9d2d65171aff4	sim	sim	sim	ZIP — projeto Unity
+Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader.meta	204	f2112f50c72762d4e6731391495ea11f76975d677b698e9bcfdd38275ea18f9d				ZIP — projeto Unity
+Assets/TextMesh Pro/Shaders/TMP_SDF-Surface-Mobile.shader	3523	f9fae5906dd37d89298338953294459975de58a5421e68dd9e82a79794b95509				ZIP — projeto Unity
+Assets/TextMesh Pro/Shaders/TMP_SDF-Surface-Mobile.shader.meta	204	95aa060f371ee503a22c0a0b018e029c0328bd82b9317feaa784432b0a787343				ZIP — projeto Unity
+Assets/TextMesh Pro/Shaders/TMP_SDF-Surface.shader	4353	5dadb68b56429547918b392626e9af8fd5173936d20bb43cfca58dfa00947257				ZIP — projeto Unity
+Assets/TextMesh Pro/Shaders/TMP_SDF-Surface.shader.meta	204	42439f5ac7491998f562e8ede73d64c3512953eb99fb1b49e833f5d9999a7660				ZIP — projeto Unity
+Assets/TextMesh Pro/Shaders/TMP_SDF-URP Lit.shadergraph	283866	e0148ce8e5904232a4e711376a45b7af2a007fb9690c5a69c1cb4952a696cdbf				ZIP — projeto Unity
+Assets/TextMesh Pro/Shaders/TMP_SDF-URP Lit.shadergraph.meta	285	4c36abf5f2611c9d2cb04e7da8c30e42077503a17cb218020e171b6d3ff664f7				ZIP — projeto Unity
+Assets/TextMesh Pro/Shaders/TMP_SDF-URP Unlit.shadergraph	277012	dc15b6819ad87a4b34ed888ae2c274624efc0ada902d1a9e7752d87922414dcc				ZIP — projeto Unity
+Assets/TextMesh Pro/Shaders/TMP_SDF-URP Unlit.shadergraph.meta	285	f1ef815e2672fd770f47ee424c64f7ecdbdc642b7475828c29db032586aa10b6				ZIP — projeto Unity
+Assets/TextMesh Pro/Shaders/TMP_SDF.shader	11027	10efe6d4728474a09970b857faf37913793e168dc13dbd4d7316b54b37615d97				ZIP — projeto Unity
+Assets/TextMesh Pro/Shaders/TMP_SDF.shader.meta	204	0897fb06d170043fffa2d28783b347bbaee87a3f09f08374ca44b2c3848697d6				ZIP — projeto Unity
+Assets/TextMesh Pro/Shaders/TMP_Sprite.shader	3446	af669bb9ae136c8099f8e0a94a6933fd2f1e1fb0a6842129939a319fab4b8dbb			sim	ZIP — projeto Unity
+Assets/TextMesh Pro/Shaders/TMP_Sprite.shader.meta	204	9609584c5249687f3765f0018a93dfd6445c7e35d5aee4e87556f111c8852819				ZIP — projeto Unity
+Assets/TextMesh Pro/Shaders/TMPro.cginc	2277	14edb7d7b88caf2b82cae68200abe895e5b5b3474c3fffbf0e9b4b09a4e2467e				ZIP — projeto Unity
+Assets/TextMesh Pro/Shaders/TMPro.cginc.meta	215	a9cf9d5431b809e36b8ffff4377b5ebda7d386a36d48838cd134bc09f3caec6c				ZIP — projeto Unity
+Assets/TextMesh Pro/Shaders/TMPro_Mobile.cginc	5453	d9d43ddd9810476162f21b42477d9ce2cdc4e6cc7571d354c3253aafc6673ead				ZIP — projeto Unity
+Assets/TextMesh Pro/Shaders/TMPro_Mobile.cginc.meta	204	2e16fa15ef884a60a402d8b696f8b09e5315cbb468ba223d256030c7fe2b0667				ZIP — projeto Unity
+Assets/TextMesh Pro/Shaders/TMPro_Properties.cginc	2707	66db1f03e8d7a413eba79bcb6602fdb2de710b586f34a6f2584ed6f68f028e90				ZIP — projeto Unity
+Assets/TextMesh Pro/Shaders/TMPro_Properties.cginc.meta	204	edace33591894d86d9a4144466fb3606e538d3341030fe22f908551755120ea5				ZIP — projeto Unity
+Assets/TextMesh Pro/Shaders/TMPro_Surface.cginc	3515	244b442520282a66363d121c8d2aeeb30bb1e72cbbadbf41ce68d9100322ade5				ZIP — projeto Unity
+Assets/TextMesh Pro/Shaders/TMPro_Surface.cginc.meta	204	247746f3a4e39dd24d1ad99e4fae03ae8976586307948b2846529a876dcb0a63				ZIP — projeto Unity
+Assets/TextMesh Pro/Sprites.meta	172	41e002b97ba2235689fba502d1ee4419f50ea0095cd3632cdc50bc90ca8a94de				ZIP — projeto Unity
+Assets/TextMesh Pro/Sprites/EmojiOne Attribution.txt	185	4b65f8960e4f4c5c8b35fd139e369265e9bb45667fc16461b2ba01188d464d93				ZIP — projeto Unity
+Assets/TextMesh Pro/Sprites/EmojiOne Attribution.txt.meta	158	9fffc8ac513116b8ac394d86d81ca9ac4ec52ee92c63c114d355808384ea16fc				ZIP — projeto Unity
+Assets/TextMesh Pro/Sprites/EmojiOne.json	3966	b85c4b3001b6ba82d175f4cd5dab83da467bbc2527d3d447b66919d2d20c4faf				ZIP — projeto Unity
+Assets/TextMesh Pro/Sprites/EmojiOne.json.meta	177	ac2c551b5bc7f7d636d54ded634dfc3493e249567283b2efc06d1299f9360061				ZIP — projeto Unity
+Assets/TextMesh Pro/Sprites/EmojiOne.png	112319	a87b965a701de3dc31d7401e542b1fc946587f912c51d7a26e46ade9f098bd1a			sim	ZIP — projeto Unity
+Assets/TextMesh Pro/Sprites/EmojiOne.png.meta	9784	eb63c0321658b980b138ce5f675d44689b8c7144df43976931e132e7706d1e1a				ZIP — projeto Unity
+Assets/UniversalRenderPipelineGlobalSettings.asset	25900	286c398188d5ad96fbc8dd12dda4cc56c0aaaab81078eed03eeab991cbaa93d4			sim	ZIP — projeto Unity
+Assets/UniversalRenderPipelineGlobalSettings.asset.meta	189	aab92400c43ab8c04d6767caecc6327b6f699df639af41c2949c0f3e9eefceff				ZIP — projeto Unity
+Assets/XR.meta	172	cb052c84c19d5ccc5dbecfc657cfe0dd9cf4f1c4c0e11b75489843658e8b477d				ZIP — projeto Unity
+Assets/XR/Loaders.meta	172	e3cca1408e2784bcbf9c7658754a5edfd4895e8dccda24a0159e0e8be75b446c				ZIP — projeto Unity
+Assets/XR/Loaders/XRLoader.asset	446	649c28c1dce0d772c3a00f9744a4550fb158fb405063703c409ff699edf59861			sim	ZIP — projeto Unity
+Assets/XR/Loaders/XRLoader.asset.meta	189	7aa82d1cd46a58614147fa365fb59e9e07b4c58cc9c5d2b111c5d8ccfffb998c				ZIP — projeto Unity
+Assets/XR/Settings.meta	172	0dc4bb3366673d415f7076725f9af76b03f626828a2ba14ddfab03ce5222ec89				ZIP — projeto Unity
+Assets/XR/Settings/XRGeneralSettingsPerBuildTarget.asset	1693	9a912a56fb15492782fa1ddf5d6179d561a7013273f00282b2c3c51cd629df4d			sim	ZIP — projeto Unity
+Assets/XR/Settings/XRGeneralSettingsPerBuildTarget.asset.meta	189	b6f2d60d8f20f942e8e53e08f3cedbf66945073e2cfd1644521aefd7e7f596ed				ZIP — projeto Unity
+Assets/XR/Settings/XRSettings.asset	450	8ca755b4c30827d836017e5c98823035ce7acf142cbbb91f8ae25233e097950f				ZIP — projeto Unity
+Assets/XR/Settings/XRSettings.asset.meta	189	8d003a485c3699c7d6cff64cbb6ca1f6517db4106a874585291589fad2b76490				ZIP — projeto Unity
+Docs/Assets_Quarto13.md	9299	9627fc3ab9effe9535dd258f2121d395865e14532e3560b90851e2294d035412				ZIP — projeto Unity
+Docs/Licenca_Google_Cardboard_Apache-2.0.txt	11558	1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6				ZIP — projeto Unity
+Docs/Licenca_Unity_uGUI.txt	457	a8e0cae87b2edb8c205ae6c308f20b89a09f32d62bd4a3ff0343bb4724a4201e				ZIP — projeto Unity
+Docs/Mapa_Quarto13.png	44224	bf057d5b997562f799463ce49491f21c84bd689ba5dfd096c2b7024993fc72ad				ZIP — projeto Unity
+Docs/MF_Dublagem.txt	4176	9df6765e36f1f3dfccff5f298fa82b028503b11f257d96d3a4c1ebb132883425				ZIP — projeto Unity
+Docs/MF_Producao.md	16816	374e00cf2159237f934c8bf0a47a2fcfeb2c2760a3d2f5a8f4d120e696ead178				ZIP — projeto Unity
+Docs/Tutorial_Quarto13.md	22565	31701468c8e6c2b75543580746b1dc418a53341cc1fac6908ffc32c0a613b010				ZIP — projeto Unity
+Packages/manifest.json	860	daca1dd5f79fa42c987b0f7ea9b35c8f424aee25dac55d1ee2ecfde908d39cc0				ZIP — projeto Unity
+Packages/packages-lock.json	7928	a69e2bce2f0dd242d2b3e4f5e5e7c475808a99126bcb11239c6a5c34b2dfb1f4				ZIP — projeto Unity
+ProjectSettings/AudioManager.asset	523	9543c41dbfc7d3951217c4dd9481ed026eb8e529b85ecf4463969a0fea747729				ZIP — projeto Unity
+ProjectSettings/ClusterInputManager.asset	114	40e65dd214bf254955d2c8829ca8ce2130fd3510485560ce012e9a1ddd93e623				ZIP — projeto Unity
+ProjectSettings/DynamicsManager.asset	1574	d102dd312ef330f5e5ca255c070fb34f68f59ec633d1e9fd67e2f2f6f88f66c8				ZIP — projeto Unity
+ProjectSettings/EditorBuildSettings.asset	412	ddb76c709248996053b6f65c64a9cd321752ca4dc8b9d95ff6c53c1fef326072				ZIP — projeto Unity
+ProjectSettings/EditorSettings.asset	1603	4a87c54b3541c7bd242aad68c3fc28661083db1117ec56149694ee592156415e				ZIP — projeto Unity
+ProjectSettings/GraphicsSettings.asset	2615	bbf99ace4f414aa4b94bad6e5ab4f370a4cbcd7f78766ad3eea80e9c09195e16				ZIP — projeto Unity
+ProjectSettings/InputManager.asset	9754	60c83ae48e29a782141f99032eb38e803d18475124ff5224fbd1fd81b233f051				ZIP — projeto Unity
+ProjectSettings/MemorySettings.asset	1226	2c9e2339b4fa50f4782840d37dde021508d411b99278614cba335d206edb1738				ZIP — projeto Unity
+ProjectSettings/MultiplayerManager.asset	232	ce4075d7a7dd8ac7ffe55de2427692c63f90dae398208bd80cec0f27cbe09f4b				ZIP — projeto Unity
+ProjectSettings/NavMeshAreas.asset	1361	7ebbf8f53b8033104e1878b95ca07a28d0954092d81c220f14196a42f651e658				ZIP — projeto Unity
+ProjectSettings/PackageManager.policy	120	a1aa8217972514684a1a62a18d2f72b439d19fd3d461bbbec8ec6cbfaf525bfb				ZIP — projeto Unity
+ProjectSettings/PackageManagerSettings.asset	1132	9242d317b9bb4d4d5e89b4fb9d9bae85ee4d48474129ce31c7035387d1840d42				ZIP — projeto Unity
+ProjectSettings/Physics2DSettings.asset	1862	1cfc0c8fbceec604fd7cd2a06c04ff05dddee6335b75c92b0f5715ad80ba9490				ZIP — projeto Unity
+ProjectSettings/PresetManager.asset	146	29c125923fe6e29f90190d4fce1c82d660e7051546e2c9d02908d18c9cf2436c				ZIP — projeto Unity
+ProjectSettings/ProjectSettings.asset	22457	e1e66b094abcf9b24bddcaef82956470c0bbe06ac448269cb0b14f60b9e0519f				ZIP — projeto Unity
+ProjectSettings/ProjectVersion.txt	85	f598dad8210f2ca73faac42741fee7aa259e75d979ba2e8515195c24a320e61a				ZIP — projeto Unity
+ProjectSettings/QualitySettings.asset	9858	a55a8badcb258b01a5627c3a32d8e9d7aa916f7894d20193674acd51e801777d				ZIP — projeto Unity
+ProjectSettings/SceneTemplateSettings.json	3535	bb9098b3bfcde78d93e264b96f7b77b5430e64e8c57a7aad7f5a5d9c3945e16a				ZIP — projeto Unity
+ProjectSettings/ShaderGraphSettings.asset	633	6fead5a816c4eed70f224d5472340ecf1ea0b4de4f87d5926bb17fa10ffb3dc9				ZIP — projeto Unity
+ProjectSettings/TagManager.asset	422	63efaf30ee98021dae9a18981bf5975ab952398413b6cd7053db7d74acf9f7ea				ZIP — projeto Unity
+ProjectSettings/TimeManager.asset	305	3396f52fdc16d445024e01d7a2d99db6f0a37569d1d73c0302e9ffb857d90287				ZIP — projeto Unity
+ProjectSettings/UnityConnectSettings.asset	1063	11251dae0356b6f43dd2c67bb511f6b7ecda4e5de425186bba3297e6f3dc1c6f				ZIP — projeto Unity
+ProjectSettings/URPProjectSettings.asset	557	68d75e5e1502dd7a4c18b7306430916b5ee8dadfdb0fbb588893fe38eaa2c056				ZIP — projeto Unity
+ProjectSettings/VersionControlSettings.asset	172	e199cdfa6a8f2bf33cfd47e549198f13e3eb2a5099e908fdb4e0f14d939ccc6b				ZIP — projeto Unity
+ProjectSettings/VFXManager.asset	525	2973a6af930e142f62cde00076beda8a3cc3a66d9bfcde7a58ba7d4be2251c26				ZIP — projeto Unity
+README.md	4707	122a5164f921df92af09f50e05a05b5db5925e2da80250f2f3fd16be6f037336				ZIP — projeto Unity
+Builds/MentalFear.apk	147945820	a8a8d1d8ba1fd12cb4f4d0975ca597ef0dfd8852d5249d36411d54a5a8d8b19d				APK separado

@@ -1,0 +1,143 @@
+﻿MentalFear 1.5.0 | Entrega acadêmica e inventário
+Projeto de Realidade Aumentada/Virtual do CST em Análise e Desenvolvimento de Sistemas, SENAI Ribeirão Preto.
+Autor: Pedro Henrique Mendes de Jesus.
+
+Tamanhos
+
+Projeto Unity extraído (1.139 arquivos): 0,835 GB · 0,777 GiB · 834.766.672 bytes
+APK ativo MentalFear.apk: 0,148 GB · 0,138 GiB · 147.945.820 bytes
+Projeto extraído + APK: 0,983 GB · 0,915 GiB · 982.712.492 bytes
+ZIP do projeto: 0,655 GB · 0,610 GiB · 655.470.535 bytes
+ZIP + APK, tamanho dos dois downloads: 0,803 GB · 0,748 GiB · 803.416.355 bytes
+Diretório de trabalho local no momento da coleta: 10,571 GB · 9,845 GiB · 10.571.270.016 bytes
+GB usa base decimal. GiB usa base binária. Os valores indicam tamanho lógico dos arquivos.
+
+Composição do projeto extraído
+- Arquivos da raiz: 2 arquivos, 0,000 GB · 0,000 GiB · 5.124 bytes
+- Assets: 1103 arquivos, 0,835 GB · 0,777 GiB · 834.581.379 bytes
+- Docs: 7 arquivos, 0,000 GB · 0,000 GiB · 109.095 bytes
+- Packages: 2 arquivos, 0,000 GB · 0,000 GiB · 8.788 bytes
+- ProjectSettings: 25 arquivos, 0,000 GB · 0,000 GiB · 62.286 bytes
+
+Pasta de trabalho local
+- Library: 9,456 GB · 8,806 GiB · 9.455.834.024 bytes
+- Assets: 0,835 GB · 0,777 GiB · 834.581.379 bytes
+- Builds: 0,242 GB · 0,225 GiB · 241.565.606 bytes
+- .git: 0,039 GB · 0,036 GiB · 38.968.206 bytes
+- Docs: 0,000 GB · 0,000 GiB · 109.095 bytes
+- Logs: 0,000 GB · 0,000 GiB · 79.000 bytes
+- ProjectSettings: 0,000 GB · 0,000 GiB · 62.286 bytes
+- UserSettings: 0,000 GB · 0,000 GiB · 56.508 bytes
+- Packages: 0,000 GB · 0,000 GiB · 8.788 bytes
+- README.md: 0,000 GB · 0,000 GiB · 4.707 bytes
+- .gitignore: 0,000 GB · 0,000 GiB · 417 bytes
+
+O ZIP contém todo o conteúdo de Assets, Packages, ProjectSettings e Docs, bem como README.md e .gitignore.
+Os arquivos .meta estão incluídos para preservar os GUIDs do Unity. O APK atual segue separado.
+A cópia de entrega deixa de fora o histórico Git, Library, logs, UserSettings, o APK legado Quarto13.apk e arquivos de diagnóstico do Burst.
+A Library é regenerada pelo Unity. Os pacotes listados em Packages são resolvidos na primeira abertura.
+O material de terceiros fica no pacote para uso local. Consulte as licenças antes de redistribuir o projeto ou o APK.
+
+Projeto e execução
+
+- Nome atual: MentalFear. Nome anterior: Quarto 13.
+- Engine: Unity 6.3 LTS, 6000.3.29f1 (96d2fe17529c), URP.
+- APK: Android ARM64, Android 8.0 ou superior, alvo API 35, versionCode 8.
+- Identificador Android: br.edu.projetorv.quarto13.
+- Realidade virtual: Google Cardboard e visores compatíveis. Visão estereoscópica e interação por retículo e toque.
+- Cena Android: Assets/Quarto13Store/Quarto13_AssetStore.unity.
+- Prévia monoscópica: Assets/Quarto13Store/Quarto13_AssetStore_Preview.unity.
+- No Unity: adicione a pasta MentalFear-Unity extraída ao Unity Hub. Abra MF → Abrir prévia atual e pressione Play.
+- Na prévia: segure o botão direito para olhar e use o esquerdo para interagir. A campainha inicia a visita.
+- Para recompilar: instale Android Build Support, Android SDK/NDK e OpenJDK pelo Unity Hub. Use MF → Gerar APK Cardboard.
+- Validação registrada: percurso completo no Unity e assinatura do APK verificada. APK instalado no emulador Android em teste anterior, que apresentou aviso de hardware. Fluidez em celular físico ainda sem validação.
+
+Roteiro e conteúdo
+
+- Recepção: Hospital São Gabriel de Sertãozinho, campainha, mensagem de Vó Helena, Carla sentada e Nathan em ronda.
+- Corredor: ronda de Nathan, sangue nas paredes, cadeiras de rodas, carrinhos, iluminação e som ambiente.
+- Rouparia: aparição da Creepy Teen Girl e pista do casaco azul.
+- Consultório: Horror Girl com animação importada e batida original.
+- Pediatria: palhaço animado, móveis escolares e trilha de perseguição.
+- Enfermaria: camas, biombo, carrinho e manequim.
+- Raio-X: TV de tubo e Murder the Clown, com salto em direção à câmera.
+- Necrotério: maca, gaveta, braços 3D originais nas paredes e máscara que avança para o centro do olhar.
+- Quarto 13: cama vazia, monitor, pulseira e a revelação de que o paciente é o protagonista.
+
+Pacotes Unity declarados
+
+- com.google.xr.cardboard: https://github.com/googlevr/cardboard-xr-plugin.git#v1.36.0
+- com.unity.inputsystem: 1.20.1
+- com.unity.render-pipelines.universal: 17.3.0
+- com.unity.ugui: 2.0.0
+- com.unity.xr.management: 4.6.1
+- com.unity.modules.androidjni: 1.0.0
+- com.unity.modules.animation: 1.0.0
+- com.unity.modules.audio: 1.0.0
+- com.unity.modules.imageconversion: 1.0.0
+- com.unity.modules.imgui: 1.0.0
+- com.unity.modules.jsonserialize: 1.0.0
+- com.unity.modules.particlesystem: 1.0.0
+- com.unity.modules.physics: 1.0.0
+- com.unity.modules.screencapture: 1.0.0
+- com.unity.modules.ui: 1.0.0
+- com.unity.modules.uielements: 1.0.0
+- com.unity.modules.unitywebrequest: 1.0.0
+- com.unity.modules.xr: 1.0.0
+
+Pacotes de modelos, props e áudio importados
+
+A última coluna conta caminhos de arquivos que constam no relatório local do último build Android. O total de arquivos inclui .meta.
+Um pacote com zero pode estar guardado sem referência no APK. O inventário identifica cada arquivo individualmente.
+
+- Freeprops/carla-rigged-001-rigged-3d-business-women: 14 arquivos, 92.67 MB, 3 caminhos no relatório
+- Freeprops/creepy-teen-girl: 10 arquivos, 14.52 MB, 2 caminhos no relatório
+- Freeprops/doctor-horror-hospital: 26 arquivos, 28.05 MB, 0 caminhos no relatório
+- Freeprops/horror-girl: 26 arquivos, 11.74 MB, 13 caminhos no relatório
+- Freeprops/horrormask: 6 arquivos, 32.37 MB, 3 caminhos no relatório
+- Freeprops/hospital-door-old-free: 14 arquivos, 39.08 MB, 3 caminhos no relatório
+- Freeprops/hospital-stuff: 4 arquivos, 0.29 MB, 1 caminhos no relatório
+- Freeprops/medical-cart: 10 arquivos, 6.68 MB, 3 caminhos no relatório
+- Freeprops/murder-the-clown-jumpscare: 6 arquivos, 3.99 MB, 3 caminhos no relatório
+- Freeprops/nathan-animated-003-walking-3d-man: 8 arquivos, 44.47 MB, 4 caminhos no relatório
+- Freeprops/vintage-wheelchair: 8 arquivos, 12.37 MB, 4 caminhos no relatório
+- Vendors/BathroomPack: 56 arquivos, 46.42 MB, 16 caminhos no relatório
+- Vendors/DeadBody LITE: 46 arquivos, 34.82 MB, 7 caminhos no relatório
+- Vendors/Dnk_Dev: 73 arquivos, 241.96 MB, 28 caminhos no relatório
+- Vendors/Flashlight: 3 arquivos, 0.11 MB, 1 caminhos no relatório
+- Vendors/Mutant1: 16 arquivos, 50.60 MB, 0 caminhos no relatório
+- Vendors/Paranormal Horror Music Pack Vol 1 - Exploration - Unity: 2 arquivos, 17.52 MB, 1 caminhos no relatório
+- Vendors/RetroStyleGames: 64 arquivos, 20.25 MB, 11 caminhos no relatório
+- Vendors/Run Pack: 2 arquivos, 32.22 MB, 0 caminhos no relatório
+- Vendors/TirgamesAssets: 35 arquivos, 32.65 MB, 9 caminhos no relatório
+- Vendors/True_Horror: 32 arquivos, 36.71 MB, 4 caminhos no relatório
+
+Props e recursos criados ou montados no próprio projeto
+
+- Arquitetura do hospital, balcão, placas, piso e paredes, corredor, portas interativas, luminárias, corrimãos e dutos.
+- Braços do Necrotério, manchas de sangue, porta azul, estática da TV, monitor cardíaco, pulseira e objetos de Vó Helena.
+- Efeitos de campainha, passos ou impactos, porta, estática, sustos, respiração, tosses, batida da dança e bipe, gerados no projeto quando aplicável. O inventário distingue importações, arquivos gerados e referências.
+- Modelos reaproveitados e convertidos, texturas, materiais URP, controladores de animação, sons WAV e vozes estão no inventário.
+
+Como ler o inventário
+
+Uma linha por arquivo e respectivo SHA-256. As colunas de cena rastreiam GUIDs nas cenas e nos assets serializados em texto.
+A coluna de build marca caminhos de origem presentes no relatório binário local do build de 30/11/2026. É evidência de referência, não uma listagem dos nomes internos do APK.
+.meta, scripts, recursos de configuração, bibliotecas e dependências resolvidas por pacote podem ser tratados separadamente pelo Unity.
+Assets importados e protótipos que não aparecem nas cenas seguem no projeto para edição, entre eles Doctor, Mutant 1 e a dança provisória da Carla.
+
+Créditos e documentação
+
+- Docs/Assets_Quarto13.md: créditos, fontes dos modelos e props, notas dos pacotes e licenças.
+- Docs/MF_Producao.md: história, direção de arte e referências de produção. Algumas entradas são propostas de etapas anteriores.
+- Docs/MF_Dublagem.txt: roteiro e nomes de arquivos de dublagem.
+- Docs/Tutorial_Quarto13.md e Docs/Mapa_Quarto13.png: configuração e mapa.
+- Horror Girl: CC BY-NC 4.0. Máscara do Necrotério e Murder the Clown: licença de distribuição pendente de confirmação.
+- A pasta Vendors inclui modelos da Unity Asset Store. Consulte os termos dos pacotes antes de compartilhar os arquivos-fonte.
+
+Integridade
+
+APK SHA-256: a8a8d1d8ba1fd12cb4f4d0975ca597ef0dfd8852d5249d36411d54a5a8d8b19d
+ZIP SHA-256: cb9dd780592be5b85faea50484480d9da5615e9ea76438146bfc585261dda6a8
+ZIP verificado: 1139 entradas e leitura integral com conferência de CRC.
+Inventário: 1140 linhas de arquivos, incluindo o APK separado.

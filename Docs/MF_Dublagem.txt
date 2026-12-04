@@ -1,0 +1,66 @@
+MF (Mental Fear) — Roteiro completo de dublagem
+
+Grave um arquivo por trecho, com os nomes abaixo. WAV mono, 44,1 ou 48 kHz, de preferência. Deixe um pouco de silêncio antes e depois da fala. Grave a voz limpa, sem música ou efeitos. Você pode guardar os arquivos em Área de Trabalho\freeprops\Dublagem ou anexá-los no chat.
+
+Os arquivos recado.wav, ocupado.wav, avo.wav, protagonista_chegada.wav, protagonista_corredor.wav e protagonista_final_revelacao.wav já têm pontos de reprodução no jogo. Os demais trechos estão em tela ou no cenário. Seus arquivos serão ligados aos respectivos momentos quando as gravações chegarem.
+
+FALAS E PENSAMENTOS
+
+recado.wav — Vó Helena, recado de celular. Carinhosa, como quem pede um favor do dia a dia.
+“Ô, meu bem. Traz meu casaquinho azul? Tem uma bala de hortelã no bolso. Pode pegar. Beijo da vó.”
+
+protagonista_chegada.wav — Protagonista, depois do recado. Pouco fôlego, com um toque de culpa.
+“Adiei a visita duas vezes. Hoje eu vim, vó.”
+
+protagonista_corredor.wav — Protagonista, ao acordar no corredor. A primeira frase é uma lembrança que volta.
+“O bolso direito… Ela sempre guardava a bala ali.”
+
+ocupado.wav — Voz atrás da porta do almoxarifado. Curta e seca.
+“Tá ocupado!”
+
+avo.wav — Vó Helena no Quarto 13. Baixinho, como quem espera alguém abrir os olhos. Pausa antes da última frase.
+“Achou a balinha, meu bem? Eu trouxe seu casaco. Dessa vez eu espero você acordar. A vó tá aqui.”
+
+protagonista_final_revelacao.wav — Protagonista. Começa com surpresa contida. Faça uma pausa antes da última frase.
+“A cama está vazia. A pulseira tem meu nome. Quarto 13. Três dias em coma. O paciente sou eu.”
+
+LEGENDAS DE NAVEGAÇÃO
+
+interface_local.wav — “Hospital São Gabriel. Sertãozinho, São Paulo. Quarto treze.”
+interface_campainha.wav — “Mire na campainha e toque.”
+interface_rota.wav — “Rota liberada. Mire na seta verde do corredor.”
+sala_01_rouparia.wav — “Rouparia. Elevador interditado. Siga as setas.”
+sala_02_consultorio.wav — “Consultório. Plantão noturno. Sem atendimento.”
+sala_03_pediatria.wav — “Pediatria. A festa já devia ter acabado.”
+sala_04_enfermaria.wav — “Enfermaria. Não acorde os pacientes.”
+sala_05_raio_x.wav — “Raio-X. O aparelho foi desligado.”
+sala_06_necroterio.wav — “Necrotério. Você também ouviu isso?”
+sala_13_quarto.wav — “Quarto treze. O som vem de dentro.”
+
+Os números e as setas das seis primeiras legendas são elementos gráficos. Os nomes das salas já estão incluídos nessas tomadas.
+
+PISTAS DO PLANTÃO
+
+pista_01_ficha.wav — “Ficha zero treze. Casaco azul. Bolso direito costurado à mão.”
+pista_02_plantao.wav — “Plantão, uma hora e treze. Terceira noite sem resposta.”
+pista_03_visitas.wav — “Registro de visitas. Helena trouxe balas de hortelã. De novo.”
+pista_04_enfermaria.wav — “Enfermaria. Ela chamou pelo neto de novo.”
+pista_05_imagem.wav — “Registro de imagem. Paciente zero treze. Mesmo rosto.”
+pista_06_remocao.wav — “Sem remoção programada. O coração ainda bate. Siga o som.”
+pista_13_paciente.wav — “Paciente zero treze. Internação, dia três.”
+
+PLACAS E INSCRIÇÕES
+
+placa_recepcao.wav — “Recepção. Plantão noturno.”
+placa_visitas.wav — “Hospital São Gabriel. Visitas e informações.”
+placa_andares.wav — “Térreo, recepção. Primeiro andar, internação.”
+placa_ala_internacao.wav — “Ala de internação.”
+placa_ala_isolamento.wav — “Ala de isolamento.”
+placa_balcao.wav — “Toque para ser atendido.”
+placa_sanitario.wav — “Sanitário interditado.”
+placa_acompanhantes.wav — “Acompanhantes. Aguarde no corredor.”
+placa_incendio.wav — “Incêndio.”
+placa_almoxarifado.wav — “Almoxarifado.”
+etiqueta_helena.wav — “Helena.”
+
+O cabeçalho “Mensagem salva · Vó Helena” e o crédito “Rostos: Infinite, Lee Perry-Smith · CC BY 3.0 · triplegangers.com” são textos de identificação na tela. O recado começa em “Ô, meu bem”.

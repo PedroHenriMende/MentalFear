@@ -1,0 +1,32 @@
+# Unity: arquivos regenerados pelo Editor
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/[Bb]uild/
+/Builds/*
+!/Builds/.gitkeep
+!/Builds/*.apk
+
+# IDE
+/.vs/
+/.idea/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.unityproj
+.vsconfig
+
+# Android e dados locais
+.gradle/
+local.properties
+*.aab
+*.jks
+*.keystore
+.env
+.DS_Store
+Thumbs.db
