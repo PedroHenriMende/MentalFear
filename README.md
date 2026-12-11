@@ -1,8 +1,10 @@
 # MentalFear 1.5.0
 
+**[Baixar o APK para Android](https://github.com/PedroHenriMende/MentalFear/releases/download/v1.5.0/MentalFear.apk)**
+
 Projeto acadêmico de realidade virtual para Android e Google Cardboard, desenvolvido por Pedro Henrique Mendes de Jesus no SENAI Ribeirão Preto.
 
-O APK da entrega está disponível nos lançamentos do repositório. O projeto Unity inclui as cenas, os arquivos Assets e seus metadados, os pacotes declarados e a configuração do Editor.
+O projeto Unity inclui as cenas, os arquivos Assets e seus metadados, os pacotes declarados e a configuração do Editor.
 
 - [Ficha técnica, assets, props e créditos](Docs/MentalFear-Informacoes-e-Assets.txt)
 - [Inventário arquivo por arquivo](Docs/MentalFear-Inventario-Arquivo-por-Arquivo.tsv)
